@@ -568,4 +568,14 @@ OPERATORS = {
         "email": None,
         "website": None,
     },
+        "GOLD": {
+        "operator": "Goldenergy",
+        "code3": "GLD",
+        "operator:wikidata": None,
+        "brand": "Goldenergy",
+        "brand:wikidata": None,
+        "phone": "+351 259 348 634",
+        "email": None,
+        "website": "https://goldenergy.pt/",
+    },
 }
