@@ -29,8 +29,8 @@ jobs:
 
     - name: Get the NAP dynamic
       run: |
-        chmod +x ./get_dynamic.sh
-        ./get_dynamic.sh
+        chmod +x ./get_dynamic3.sh
+        ./get_dynamic3.sh
       shell: bash
     - name: Processa dinâmicos XML para JSON
       run: |
