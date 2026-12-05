@@ -30,8 +30,8 @@ jobs:
      
     - name: Get the NAP static data
       run: |
-        chmod +x ./get_static.sh
-        ./get_static.sh
+        chmod +x ./get_static3.sh
+        ./get_static3.sh
       shell: bash
     - name: Processa estaticos XML para JSON
       run: |
