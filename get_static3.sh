@@ -22,7 +22,7 @@ for ((attempt=1; attempt<=MAX_ATTEMPTS; attempt++)); do
     echo "A descarregar $LATEST (tentativa $attempt/$MAX_ATTEMPTS)..."
     rm -f "$TMP"
 
-    wget --tries=1 --timeout=90 --limit-rate=3000k --no-check-certificate -O "$TMP" "$URL"
+    wget --tries=1 --timeout=120 --limit-rate=3000k --no-check-certificate -O "$TMP" "$URL"
     rc=$?
 
     if [ "$rc" -eq 0 ] && validate_xml "$TMP"; then
