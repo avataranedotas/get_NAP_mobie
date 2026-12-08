@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-07T09:26:05Z",
-    "timestamp_areas_base": "2026-12-07T03:10:03Z",
+    "timestamp_osm_base": "2026-12-08T03:02:04Z",
+    "timestamp_areas_base": "2026-12-07T20:00:03Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4741,7 +4741,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "08:00-23:00",
@@ -4759,7 +4761,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -18347,13 +18349,13 @@
     "access": "yes",
     "addr:city": "Vila do Porto",
     "addr:street": "Pedras de São Pedro",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Mobiletric",
     "capacity": "2",
     "charging_station:output": "93 kW",
+    "disused:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -37199,16 +37201,18 @@
     "access": "yes",
     "addr:city": "Fernão Ferro",
     "addr:street": "Avenida 10 de Junho",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Mobiletric",
     "capacity": "2",
     "charging_station:output": "93 kW",
+    "disused:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -37232,8 +37236,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "socket:type2_combo:voltage": "500"
   }
 },
 {
@@ -66235,7 +66238,9 @@
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_operator": "KLC",
@@ -66255,7 +66260,7 @@
     "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -66799,7 +66804,6 @@
     "capacity": "2",
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
-    "location": "underground",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "OER-00063",
@@ -75311,7 +75315,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.wowplug.com/"
   }
 },
 {
@@ -87491,7 +87495,7 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000"
   }
@@ -92605,18 +92609,21 @@
 {
   "type": "node",
   "id": 9649768010,
-  "lat": 41.1853338,
-  "lon": -8.4488628,
+  "lat": 41.1853303,
+  "lon": -8.4488769,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "1",
-    "charge_point:output": "50 kW",
+    "charge_point:output": "100 kW",
     "fee": "yes",
+    "fixme": "Confirmar o modelo do carregador na chapa de características",
     "man_made": "charge_point",
+    "manufacturer": "Circutor",
     "maxstay": "unlimited",
+    "model": "Raption 100",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -92633,17 +92640,16 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "1000"
   }
 },
 {
   "type": "node",
   "id": 9649768011,
-  "lat": 41.1853014,
-  "lon": -8.4488678,
+  "lat": 41.1852979,
+  "lon": -8.4488819,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -92652,7 +92658,9 @@
     "capacity": "2",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Circutor",
     "maxstay": "unlimited",
+    "model": "eVolve Smart",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -92667,8 +92675,7 @@
     "socket:type2_cable": "2",
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
-    "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_cable:voltage": "400"
   }
 },
 {
@@ -103033,7 +103040,6 @@
   "lon": -9.2312069,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -103795,7 +103801,9 @@
     "charging_station:output": "90 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 90",
     "motorcar": "yes",
     "name": "SXL-00030",
     "network": "Mobi.E",
@@ -103811,10 +103819,10 @@
     "ref": "SXL-00030",
     "ref:EU:EVSE": "PT*GLP*ESXL*00030*01;PT*GLP*ESXL*00030*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "90 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -104741,7 +104749,9 @@
     "disused:man_made": "charge_point",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -104759,7 +104769,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -104778,7 +104788,9 @@
     "disused:man_made": "charge_point",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -104796,7 +104808,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -104827,7 +104839,9 @@
     "charging_station:output": "60 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "OER-00131",
     "network": "Mobi.E",
@@ -104846,7 +104860,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -105970,7 +105984,9 @@
     "email": "geral.pt@helexia.eu",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "i-charging",
     "maxstay": "unlimited",
+    "model": "blueberry",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -110147,7 +110163,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -110168,7 +110184,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -110186,7 +110204,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -113043,7 +113061,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -113061,7 +113081,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -113081,7 +113101,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -113099,7 +113121,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -113735,7 +113757,9 @@
     "indoor": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "LSB-00551",
@@ -113755,10 +113779,10 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -114250,7 +114274,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "CLD-00011",
@@ -114269,7 +114295,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -117231,7 +117257,9 @@
     "charging_station:output": "60 kW",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "name": "TVD-00040",
     "network": "Mobi.E",
@@ -117252,10 +117280,10 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -124529,8 +124557,8 @@
 {
   "type": "node",
   "id": 10740139203,
-  "lat": 40.8585156,
-  "lon": -7.7158273,
+  "lat": 40.8585283,
+  "lon": -7.7158736,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -124543,7 +124571,9 @@
     "charging_station:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "name": "VNP-00002",
     "network": "Mobi.E",
@@ -124562,10 +124592,10 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "500",
+    "website": "https://www.prio.pt/"
   }
 },
 {
@@ -128971,8 +129001,8 @@
 {
   "type": "node",
   "id": 10828049590,
-  "lat": 39.8684337,
-  "lon": -8.9170495,
+  "lat": 39.8683925,
+  "lon": -8.9170669,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -128985,7 +129015,9 @@
     "charging_station:output": "60 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "MGR-00010",
     "network": "Mobi.E",
@@ -129004,7 +129036,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -129939,8 +129971,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "375",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "1000"
   }
 },
 {
@@ -130562,7 +130593,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Delta",
     "maxstay": "unlimited",
+    "model": "Slim 100",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "07:00-18:30",
@@ -130588,7 +130621,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "49 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -130650,7 +130683,9 @@
     "charging_station:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "name": "MGR-00009",
     "network": "Mobi.E",
@@ -130669,10 +130704,10 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "500",
+    "website": "https://www.prio.pt/"
   }
 },
 {
@@ -132468,7 +132503,9 @@
     "charging_station:output": "82 kW",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "name": "MAI-00046",
     "network": "Mobi.E",
@@ -132493,10 +132530,10 @@
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -132634,13 +132671,13 @@
   "lon": -8.6993603,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "edp Charge",
     "brand:wikidata": "Q1341222",
     "capacity": "2",
-    "disused:amenity": "charging_station",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
@@ -137894,8 +137931,8 @@
 {
   "type": "node",
   "id": 11033968438,
-  "lat": 39.8423585,
-  "lon": -8.7108978,
+  "lat": 39.8423456,
+  "lon": -8.7109152,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -137908,7 +137945,9 @@
     "charging_station:output": "72 kW",
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
+    "manufacturer": "Delta",
     "maxstay": "unlimited",
+    "model": "Slim 100",
     "motorcar": "yes",
     "name": "PBL-00017",
     "network": "Mobi.E",
@@ -137923,19 +137962,15 @@
     "phone": "+351 800 180 292",
     "ref": "PBL-00017",
     "ref:EU:EVSE": "PT*HRZ*E*PBL*00017*01;PT*HRZ*E*PBL*00017*02;PT*HRZ*E*PBL*00017*03",
-    "socket:chademo": "1",
-    "socket:chademo:current": "120",
-    "socket:chademo:output": "49 kW",
-    "socket:chademo:voltage": "500",
     "socket:type2_cable": "1",
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
     "socket:type2_cable:voltage": "400",
-    "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "49 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -138767,7 +138802,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Kempower",
     "maxstay": "unlimited",
+    "model": "Station Charger C501",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -138793,7 +138830,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "49 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -140225,7 +140262,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -140243,7 +140282,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -142817,10 +142856,12 @@
     "brand": "Atlante",
     "brand:wikidata": "Q126913632",
     "capacity": "1",
-    "charging_station:output": "30 kW",
+    "charging_station:output": "60 kW",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
+    "manufacturer": "wallbox",
     "maxstay": "unlimited",
+    "model": "SN 60",
     "motorcar": "yes",
     "name": "PFR-00012",
     "network": "Mobi.E",
@@ -142841,10 +142882,10 @@
     "socket:chademo:output": "30 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "30 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -148297,7 +148338,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -148315,7 +148358,7 @@
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -148571,8 +148614,8 @@
 {
   "type": "node",
   "id": 11301244257,
-  "lat": 41.7245494,
-  "lon": -8.8593862,
+  "lat": 41.7245434,
+  "lon": -8.8593896,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -148582,7 +148625,9 @@
     "capacity": "2",
     "charging_station:output": "82 kW",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "name": "VCT-00042",
     "network": "Mobi.E",
@@ -148604,10 +148649,9 @@
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "socket:type2_combo:voltage": "500"
   }
 },
 {
@@ -149123,7 +149167,9 @@
     "capacity": "2",
     "charging_station:output": "82 kW",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "name": "CMN-00022",
     "network": "Mobi.E",
@@ -149145,10 +149191,9 @@
     "socket:type2_cable:output": "22 kW",
     "socket:type2_cable:voltage": "400",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "socket:type2_combo:voltage": "500"
   }
 },
 {
@@ -149776,7 +149821,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -149794,7 +149841,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -152475,8 +152522,7 @@
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -156897,7 +156943,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -157254,7 +157300,9 @@
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "ST36STAT",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "PNF-00010",
@@ -157274,10 +157322,10 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "125",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -159356,7 +159404,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -177370,7 +177418,9 @@
     "charging_station:output": "82 kW",
     "email": "geral@dte.pt",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "CVL-00021",
     "network": "Mobi.E",
@@ -177558,7 +177608,7 @@
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "90 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -177597,7 +177647,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -177637,7 +177687,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -178152,7 +178202,9 @@
     "charging_station:output": "82 kW",
     "email": "geral@dte.pt",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "CVL-00020",
     "network": "Mobi.E",
@@ -179883,7 +179935,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -179901,7 +179955,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -179941,7 +179995,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -179981,7 +180035,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -180021,7 +180075,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -183163,8 +183217,8 @@
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "charge_point:output": "72 kW",
+    "disused:man_made": "charge_point",
     "fee": "yes",
-    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -189507,7 +189561,9 @@
     "charging_station:output": "82 kW",
     "email": "geral@dte.pt",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "CVL-00023",
     "network": "Mobi.E",
@@ -204635,8 +204691,8 @@
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "charge_point:output": "120 kW",
+    "disused:man_made": "charge_point",
     "fee": "yes",
-    "man_made": "charge_point",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
     "model": "Titan V3",
@@ -214158,7 +214214,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -215991,7 +216047,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216009,7 +216067,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216029,7 +216087,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216047,7 +216107,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216067,7 +216127,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216085,7 +216147,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216105,7 +216167,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216123,7 +216187,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216143,7 +216207,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216161,7 +216227,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216181,7 +216247,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216199,7 +216267,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216219,7 +216287,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216237,7 +216307,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216257,7 +216327,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216275,7 +216347,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216295,7 +216367,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216313,7 +216387,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -216334,7 +216408,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -216352,7 +216428,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -232844,7 +232920,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.wowplug.com/"
   }
 },
 {
@@ -244137,7 +244213,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -244155,7 +244233,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -246117,7 +246195,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -252741,7 +252819,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "08:00-23:00",
@@ -252759,7 +252839,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -252958,13 +253038,13 @@
   "lon": -8.7955701,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "edp Charge",
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "charging_station:output": "120 kW",
+    "disused:amenity": "charging_station",
     "fee": "yes",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
@@ -254269,7 +254349,6 @@
   "lon": -9.2311536,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -259922,7 +260001,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Delta",
     "maxstay": "unlimited",
+    "model": "Slim 100",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "07:00-18:30",
@@ -259948,7 +260029,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "49 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -284859,7 +284940,9 @@
     "charging_station:output": "82 kW",
     "email": "geral@dte.pt",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "CVL-00035",
     "network": "Mobi.E",
@@ -300771,7 +300854,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -303606,7 +303689,9 @@
     "email": "geral.pt@helexia.eu",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Single Pro-Line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -303643,7 +303728,9 @@
     "email": "geral.pt@helexia.eu",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Single Pro-Line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -321175,7 +321262,9 @@
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -321193,7 +321282,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -413151,9 +413240,9 @@
     "brand": "KLC",
     "brand:wikidata": "Q127504745",
     "capacity": "1",
+    "disused:man_made": "charge_point",
     "email": "apoio.cliente@kmlowcost.com",
     "fee": "yes",
-    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -416445,8 +416534,8 @@
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "charge_point:output": "120 kW",
+    "disused:man_made": "charge_point",
     "fee": "yes",
-    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -418363,7 +418452,9 @@
     "charging_station:output": "82 kW",
     "email": "geral@dte.pt",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 60",
     "motorcar": "yes",
     "name": "CVL-00059",
     "network": "Mobi.E",
@@ -439565,6 +439656,122 @@
   }
 },
 {
+  "type": "node",
+  "id": 14461342709,
+  "lat": 41.8234425,
+  "lon": -7.7904307,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Prio",
+    "brand:wikidata": "Q62530421",
+    "capacity": "2",
+    "construction:amenity": "charging_station",
+    "email": "electric@prioenergy.com",
+    "fee": "yes",
+    "manufacturer": "ABB",
+    "maxstay": "unlimited",
+    "model": "Terra 184",
+    "motorcar": "yes",
+    "name": "MTR-?????",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Prio.E",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 100 303",
+    "ref": "MTR-?????",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "400",
+    "socket:type2_combo:output": "180 kW",
+    "socket:type2_combo:voltage": "1000"
+  }
+},
+{
+  "type": "node",
+  "id": 14461602883,
+  "lat": 38.9643957,
+  "lon": -8.9839533,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "charge_point:output": "120 kW",
+    "construction:man_made": "charge_point",
+    "fee": "yes",
+    "manufacturer": "Starcharge",
+    "maxstay": "unlimited",
+    "model": "Titan V3",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "VFX-?????",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "300",
+    "socket:type2_combo:output": "120 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.edp.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14461602884,
+  "lat": 38.9643564,
+  "lon": -8.9839784,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "charge_point:output": "82 kW",
+    "construction:man_made": "charge_point",
+    "fee": "yes",
+    "manufacturer": "Starcharge",
+    "maxstay": "unlimited",
+    "model": "Jupiter V3",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "VFX-?????",
+    "socket:type2": "1",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "200",
+    "socket:type2_combo:output": "60 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.edp.pt/"
+  }
+},
+{
   "type": "way",
   "id": 731556033,
   "nodes": [
@@ -442009,7 +442216,8 @@
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
     "parking:fee": "yes",
-    "ref": "LRS-00077;LRS-00078;LRS-00079;LRS-00080;LRS-00081;LRS-00082;LRS-00083;LRS-00084"
+    "ref": "LRS-00077;LRS-00078;LRS-00079;LRS-00080;LRS-00081;LRS-00082;LRS-00083;LRS-00084",
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -444973,7 +445181,8 @@
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
-    "ref": "VFX-00061;VFX-00062;VFX-00064;VFX-00070"
+    "ref": "VFX-00061;VFX-00062;VFX-00064;VFX-00070",
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -447867,7 +448076,7 @@
     "parking:fee": "no",
     "phone": "+351 800 180 292",
     "ref": "VIS-00048;VIS-00049",
-    "website": "https://www.mobie.pt"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -451149,7 +451358,8 @@
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
-    "ref": "VFX-00056;VFX-00057;VFX-00060;VFX-00072"
+    "ref": "VFX-00056;VFX-00057;VFX-00060;VFX-00072",
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -453567,7 +453777,7 @@
     "parking:fee": "no",
     "phone": "+351 800 249 249",
     "ref": "TVD-00026;TVD-00027",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -458117,7 +458327,7 @@
     "parking:fee": "yes",
     "phone": "+351 800 296 929;+351 234 246 050",
     "ref": "LSB-00649;LSB-00659;LSB-00660",
-    "website": "https://www.mobie.pt/"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -462292,7 +462502,7 @@
     "parking:fee": "yes",
     "phone": "+351 800 180 292",
     "ref": "LSB-00606;LSB-00607;LSB-00608",
-    "website": "https://www.mobie.pt/"
+    "website": "https://powerdot.eu/"
   }
 },
 {
@@ -472365,7 +472575,7 @@
     "parking:fee": "yes",
     "phone": "+351 800 249 249",
     "ref": "LRA-00086;LRA-00087",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -477498,7 +477708,7 @@
     "parking:fee": "no",
     "phone": "+351 800 296 929;+351 234 246 050",
     "ref": "PNF-00022;PNF-00042",
-    "website": "https://www.mobie.pt"
+    "website": "https://atlante.energy/"
   }
 },
 {
@@ -477554,8 +477764,7 @@
     "opening_hours": "24/7",
     "operator": "Circuitos Energy Solutions",
     "parking:fee": "no",
-    "ref": "PRD-00006;PRD-00007",
-    "website": "https://www.mobie.pt/"
+    "ref": "PRD-00006;PRD-00007"
   }
 },
 {
@@ -481248,7 +481457,7 @@
     "parking:fee": "no",
     "phone": "+351 800 249 249",
     "ref": "VFX-00042;VFX-00043;VFX-00044",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -483750,8 +483959,7 @@
     "operator": "Logical Gravity",
     "parking:fee": "no",
     "phone": "+351 210 939 606;+351 224 801 080",
-    "ref": "CSC-00125;CSC-00126;CSC-00177",
-    "website": "https://www.mobie.pt/"
+    "ref": "CSC-00125;CSC-00126;CSC-00177"
   }
 },
 {
@@ -485520,7 +485728,7 @@
     "parking:fee": "no",
     "phone": "+351 800 249 249",
     "ref": "AMD-00055;AMD-00056",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -501773,6 +501981,38 @@
     "operator": "Powerdot",
     "parking:fee": "no",
     "ref": "OVR-?????"
+  }
+},
+{
+  "type": "way",
+  "id": 1590814044,
+  "nodes": [
+    14461602877,
+    14461602875,
+    14461602881,
+    14461602879,
+    14461602872,
+    14461602878,
+    14461602880,
+    14461602874,
+    14461602885,
+    14461602877
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "4",
+    "motorcar": "yes",
+    "name": "VFX-?????",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "ref": "VFX-?????",
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -526911,6 +527151,60 @@
 },
 {
   "type": "node",
+  "id": 14461602872,
+  "lat": 38.9643140,
+  "lon": -8.9839338
+},
+{
+  "type": "node",
+  "id": 14461602874,
+  "lat": 38.9644178,
+  "lon": -8.9839454
+},
+{
+  "type": "node",
+  "id": 14461602875,
+  "lat": 38.9643745,
+  "lon": -8.9838963
+},
+{
+  "type": "node",
+  "id": 14461602877,
+  "lat": 38.9643946,
+  "lon": -8.9838839
+},
+{
+  "type": "node",
+  "id": 14461602878,
+  "lat": 38.9643336,
+  "lon": -8.9839857
+},
+{
+  "type": "node",
+  "id": 14461602879,
+  "lat": 38.9643342,
+  "lon": -8.9839214
+},
+{
+  "type": "node",
+  "id": 14461602880,
+  "lat": 38.9643373,
+  "lon": -8.9839957
+},
+{
+  "type": "node",
+  "id": 14461602881,
+  "lat": 38.9643544,
+  "lon": -8.9839088
+},
+{
+  "type": "node",
+  "id": 14461602885,
+  "lat": 38.9644141,
+  "lon": -8.9839357
+},
+{
+  "type": "node",
   "id": 13930735356,
   "lat": 38.9651268,
   "lon": -8.9832236
@@ -548092,26 +548386,26 @@
 {
   "type": "node",
   "id": 13378405997,
-  "lat": 41.1853450,
-  "lon": -8.4488628
+  "lat": 41.1853415,
+  "lon": -8.4488769
 },
 {
   "type": "node",
   "id": 13378405998,
-  "lat": 41.1852795,
-  "lon": -8.4488730
+  "lat": 41.1852760,
+  "lon": -8.4488871
 },
 {
   "type": "node",
   "id": 13378406000,
-  "lat": 41.1852737,
-  "lon": -8.4488077
+  "lat": 41.1852702,
+  "lon": -8.4488218
 },
 {
   "type": "node",
   "id": 13378476006,
-  "lat": 41.1853392,
-  "lon": -8.4487975
+  "lat": 41.1853357,
+  "lon": -8.4488116
 },
 {
   "type": "node",
