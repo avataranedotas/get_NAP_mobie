@@ -1,4 +1,104 @@
 {
+    "BBG-AJZPUB1": {
+        "name": "AJZ-PUB-1",
+        "lastUpdated": "2026-12-09T14:41:27.648Z",
+        "city": "Odeceixe",
+        "street": "Herdade do Pego Amarelo",
+        "postcode": "8670-320",
+        "latitude": "37.406624",
+        "longitude": "-8.74761",
+        "latlon": "37.406624 -8.74761",
+        "opc": "BBGE",
+        "opc_name": "Morenergy",
+        "stations": [
+            {
+                "station_id": "BBG-AJZPUB1",
+                "payment": [
+                    "apps"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "AJZPUB11",
+                        "evse_id": "PT*BBG*EAJZPUB00101",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "AJZPUB12",
+                        "evse_id": "PT*BBG*EAJZPUB00102",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "CNT-1984PR0003": {
+        "name": "1984PR0003",
+        "lastUpdated": "2026-12-09T16:00:01.331Z",
+        "city": "Matosinhos",
+        "street": "Avenida Villagarcia de Arosa 993",
+        "postcode": "4450-016",
+        "latitude": "41.17936",
+        "longitude": "-8.680681",
+        "latlon": "41.17936 -8.680681",
+        "opc": "N§A",
+        "opc_name": "N§A",
+        "stations": [
+            {
+                "station_id": "CNT-1984PR0003",
+                "payment": [
+                    "apps"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "1984PR0003.01",
+                        "evse_id": "PT*CNT*E1984PR0003*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "1984PR0003.02",
+                        "evse_id": "PT*CNT*E1984PR0003*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
     "CNT-7984PR0001": {
         "name": "7984PR0001",
         "lastUpdated": "2026-12-07T17:09:53.936Z",
@@ -106,6 +206,1422 @@
                                 "max_power": "120000.0",
                                 "voltage": "1000.0",
                                 "max_current": "200.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "CNT-A0104PR0001": {
+        "name": "A0104PR0001",
+        "lastUpdated": "2026-12-09T08:20:22.278Z",
+        "city": "Portimão",
+        "street": "Av. São Lourenço da Barrosa",
+        "postcode": "8500-524",
+        "latitude": "37.148384",
+        "longitude": "-8.547937",
+        "latlon": "37.148384 -8.547937",
+        "opc": "N§A",
+        "opc_name": "N§A",
+        "stations": [
+            {
+                "station_id": "CNT-A0104PR0001",
+                "payment": [
+                    "apps"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "A0104PR0001.01",
+                        "evse_id": "PT*CNT*EA0104PR0001*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "A0104PR0001.02",
+                        "evse_id": "PT*CNT*EA0104PR0001*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EDP-PTM-00063": {
+        "name": "Hotel RR Club Amarilis 2",
+        "lastUpdated": "2026-12-09T18:08:18.000Z",
+        "city": "Portimão",
+        "street": "AV DAS COMUNIDADES LUSÍADAS",
+        "postcode": "8500-801",
+        "latitude": "37.120335",
+        "longitude": "-8.544406",
+        "latlon": "37.120335 -8.544406",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-PTM-00063",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "PT-EDP-EPTM-00063-1",
+                        "evse_id": "PT*EDP*EPTM*00063*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "7400.0",
+                                "voltage": "400.0",
+                                "max_current": "11.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-EPTM-00063-2",
+                        "evse_id": "PT*EDP*EPTM*00063*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "7400.0",
+                                "voltage": "400.0",
+                                "max_current": "11.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EDP-TBC-00003": {
+        "name": "Hotel Rural Quinta do Pégo",
+        "lastUpdated": "2026-12-10T02:58:08.232Z",
+        "city": "Tabuaço",
+        "street": "Estrada Nacional222SN 1",
+        "postcode": "5120-493",
+        "latitude": "41.162647",
+        "longitude": "-7.570301",
+        "latlon": "41.162647 -7.570301",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-TBC-00003",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "TBC-00003-01",
+                        "evse_id": "PT*EDP*E*TBC*00003*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "TBC-00003-02",
+                        "evse_id": "PT*EDP*E*TBC*00003*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EDP-VNG-00268": {
+        "name": "AS Repsol VN Gaia SN",
+        "lastUpdated": "2026-12-09T15:02:29.000Z",
+        "city": "Vila Nova de Gaia",
+        "street": "A1, Km 295 10",
+        "postcode": "4430-129",
+        "latitude": "41.135895",
+        "longitude": "-8.63318",
+        "latlon": "41.135895 -8.63318",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-VNG-00268",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "PT-EDP-EVNG-00268-1",
+                        "evse_id": "PT*EDP*EVNG*00268*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-EVNG-00268-2",
+                        "evse_id": "PT*EDP*EVNG*00268*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EDP-VNG-00272": {
+        "name": "AS Repsol VN Gaia NS",
+        "lastUpdated": "2026-12-09T14:33:07.000Z",
+        "city": "Vila Nova de Gaia",
+        "street": "A1 Km 295 11",
+        "postcode": "4430-129",
+        "latitude": "41.135895",
+        "longitude": "-8.63318",
+        "latlon": "41.135895 -8.63318",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-VNG-00272",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "PT-EDP-EVNG-00272-1",
+                        "evse_id": "PT*EDP*EVNG*00272*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-EVNG-00272-2",
+                        "evse_id": "PT*EDP*EVNG*00272*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "ENB-MAI-00095": {
+        "name": "Enable Mobility UltraFast Charging Station",
+        "lastUpdated": "2026-12-10T02:58:29.118Z",
+        "city": "Maia",
+        "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
+        "postcode": "4470-518",
+        "latitude": "41.25857",
+        "longitude": "-8.63364",
+        "latlon": "41.25857 -8.63364",
+        "opc": "ENBL",
+        "opc_name": "Enable Mobility Solutions, S.A.",
+        "stations": [
+            {
+                "station_id": "ENB-MAI-00095",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MAI-00095-01",
+                        "evse_id": "PT*ENB*E*MAI*00095*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "375.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MAI-00095-02",
+                        "evse_id": "PT*ENB*E*MAI*00095*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "375.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "ENB-MAI-00096": {
+        "name": "Enable Mobility UltraFast Charging Station",
+        "lastUpdated": "2026-12-10T02:59:26.655Z",
+        "city": "Maia",
+        "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
+        "postcode": "4470-158",
+        "latitude": "41.25857",
+        "longitude": "-8.63364",
+        "latlon": "41.25857 -8.63364",
+        "opc": "ENBL",
+        "opc_name": "Enable Mobility Solutions, S.A.",
+        "stations": [
+            {
+                "station_id": "ENB-MAI-00096",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MAI-00096-01",
+                        "evse_id": "PT*ENB*E*MAI*00096*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MAI-00096-02",
+                        "evse_id": "PT*ENB*E*MAI*00096*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "ENB-MAI-00097": {
+        "name": "Enable Mobility UltraFast Charging Station",
+        "lastUpdated": "2026-12-10T02:59:05.256Z",
+        "city": "Maia",
+        "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
+        "postcode": "4470-158",
+        "latitude": "41.25857",
+        "longitude": "-8.63364",
+        "latlon": "41.25857 -8.63364",
+        "opc": "ENBL",
+        "opc_name": "Enable Mobility Solutions, S.A.",
+        "stations": [
+            {
+                "station_id": "ENB-MAI-00097",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MAI-00097-01",
+                        "evse_id": "PT*ENB*E*MAI*00097*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MAI-00097-02",
+                        "evse_id": "PT*ENB*E*MAI*00097*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "ENB-MAI-00098": {
+        "name": "Enable Mobility UltraFast Charging Station",
+        "lastUpdated": "2026-12-10T02:58:22.081Z",
+        "city": "Maia",
+        "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
+        "postcode": "4470-158",
+        "latitude": "41.25857",
+        "longitude": "-8.63364",
+        "latlon": "41.25857 -8.63364",
+        "opc": "ENBL",
+        "opc_name": "Enable Mobility Solutions, S.A.",
+        "stations": [
+            {
+                "station_id": "ENB-MAI-00098",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MAI-00098-01",
+                        "evse_id": "PT*ENB*E*MAI*00098*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MAI-00098-02",
+                        "evse_id": "PT*ENB*E*MAI*00098*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-LSB-01568": {
+        "name": "LSB-01568",
+        "lastUpdated": "2026-12-09T19:35:39.901Z",
+        "city": "Lisboa",
+        "street": "Rua Francisco Stromp",
+        "postcode": "1600-464",
+        "latitude": "38.762802",
+        "longitude": "-9.15869",
+        "latlon": "38.762802 -9.15869",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-LSB-01568",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01568-01",
+                        "evse_id": "PT*GLP*ELSB*01568*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "40000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01568-02",
+                        "evse_id": "PT*GLP*ELSB*01568*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "40000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-LSB-01569": {
+        "name": "LSB-01569",
+        "lastUpdated": "2026-12-09T16:27:39.474Z",
+        "city": "Lisboa",
+        "street": "Rua Francisco Stromp",
+        "postcode": "1600-464",
+        "latitude": "38.762802",
+        "longitude": "-9.15869",
+        "latlon": "38.762802 -9.15869",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-LSB-01569",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01569-01",
+                        "evse_id": "PT*GLP*ELSB*01569*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01569-02",
+                        "evse_id": "PT*GLP*ELSB*01569*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-LSB-01570": {
+        "name": "LSB-01570",
+        "lastUpdated": "2026-12-09T16:28:01.060Z",
+        "city": "Lisboa",
+        "street": "Rua Francisco Stromp",
+        "postcode": "1600-464",
+        "latitude": "38.762802",
+        "longitude": "-9.15869",
+        "latlon": "38.762802 -9.15869",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-LSB-01570",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01570-01",
+                        "evse_id": "PT*GLP*ELSB*01570*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01570-02",
+                        "evse_id": "PT*GLP*ELSB*01570*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-VNG-00269": {
+        "name": "VNG-00269",
+        "lastUpdated": "2026-12-09T15:41:24.157Z",
+        "city": "Vila Nova de Gaia",
+        "street": "RUA PRINCIPAL",
+        "postcode": "4410-120",
+        "latitude": "41.01853",
+        "longitude": "-8.640204",
+        "latlon": "41.01853 -8.640204",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-VNG-00269",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "VNG-00269-01",
+                        "evse_id": "PT*GLP*EVNG*00269*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "VNG-00269-02",
+                        "evse_id": "PT*GLP*EVNG*00269*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-FNC-00077": {
+        "name": "Decathlon - Funchal",
+        "lastUpdated": "2026-12-10T02:59:23.420Z",
+        "city": "Funchal",
+        "street": "Azinhaga do Poço Barral nº 14",
+        "postcode": "9000-638",
+        "latitude": "32.653515",
+        "longitude": "-16.9426",
+        "latlon": "32.653515 -16.9426",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-FNC-00077",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "FNC-00077-01",
+                        "evse_id": "PT*HRZ*E*FNC*00077*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "100000.0",
+                                "voltage": "920.0",
+                                "max_current": "400.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "FNC-00077-02",
+                        "evse_id": "PT*HRZ*E*FNC*00077*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "FNC-00077-03",
+                        "evse_id": "PT*HRZ*E*FNC*00077*03",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "100000.0",
+                                "voltage": "920.0",
+                                "max_current": "400.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "KLS-OBD-00029": {
+        "name": "OPC3089 TEATRO ANTIGO",
+        "lastUpdated": "2026-12-09T16:19:27.678Z",
+        "city": "Óbidos",
+        "street": "Estr. da Capeleira nº44",
+        "postcode": "2510-018",
+        "latitude": "39.34708",
+        "longitude": "-9.148236",
+        "latlon": "39.34708 -9.148236",
+        "opc": "KLCS",
+        "opc_name": "KLC",
+        "stations": [
+            {
+                "station_id": "KLS-OBD-00029",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "OBD-00029-01",
+                        "evse_id": "PT*KLS*E*OBD*00029*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "cableMode3",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "KLS-OBD-00030": {
+        "name": "OPC3089 TEATRO ANTIGO",
+        "lastUpdated": "2026-12-10T02:58:38.100Z",
+        "city": "Óbidos",
+        "street": "Estr. da Capeleira nº44",
+        "postcode": "2510-018",
+        "latitude": "39.34708",
+        "longitude": "-9.148236",
+        "latlon": "39.34708 -9.148236",
+        "opc": "KLCS",
+        "opc_name": "KLC",
+        "stations": [
+            {
+                "station_id": "KLS-OBD-00030",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "OBD-00030-01",
+                        "evse_id": "PT*KLS*E*OBD*00030*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "cableMode3",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-TVD-00058": {
+        "name": "TVD-00058",
+        "lastUpdated": "2026-12-10T02:58:41.616Z",
+        "city": "Torres Vedras",
+        "street": "Lg Rogério Figueiroa Rego",
+        "postcode": "2565-221",
+        "latitude": "39.037106",
+        "longitude": "-9.182103",
+        "latlon": "39.037106 -9.182103",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-TVD-00058",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "TVD-00058-01",
+                        "evse_id": "PT*MOT*E*TVD*00058*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "90000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "TVD-00058-02",
+                        "evse_id": "PT*MOT*E*TVD*00058*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "90000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "REP-LRA-00231": {
+        "name": "AS A17 MONTE REDONDO B - 01",
+        "lastUpdated": "2026-12-09T20:11:53.837Z",
+        "city": "Leiria",
+        "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
+        "postcode": "2425-623",
+        "latitude": "39.90906",
+        "longitude": "-8.802138",
+        "latlon": "39.90906 -8.802138",
+        "opc": "REPS",
+        "opc_name": "REPSOL Portuguesa Lda",
+        "stations": [
+            {
+                "station_id": "REP-LRA-00231",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRA-00231-01",
+                        "evse_id": "PT*REP*E18870*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "800.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRA-00231-02",
+                        "evse_id": "PT*REP*E18870*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "800.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "REP-LRA-00232": {
+        "name": "AS A17 MONTE REDONDO B - 02",
+        "lastUpdated": "2026-12-09T19:02:41.804Z",
+        "city": "Leiria",
+        "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
+        "postcode": "2425-623",
+        "latitude": "39.90906",
+        "longitude": "-8.802138",
+        "latlon": "39.90906 -8.802138",
+        "opc": "REPS",
+        "opc_name": "REPSOL Portuguesa Lda",
+        "stations": [
+            {
+                "station_id": "REP-LRA-00232",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRA-00232-01",
+                        "evse_id": "PT*REP*E18871*1",
+                        "connectors": [
+                            {
+                                "connector_type": "chademo",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "400.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRA-00232-02",
+                        "evse_id": "PT*REP*E18871*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "120000.0",
+                                "voltage": "800.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "REP-LRA-00233": {
+        "name": "AS A17 MONTE REDONDO B - 03",
+        "lastUpdated": "2026-12-09T16:21:21.316Z",
+        "city": "Leiria",
+        "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
+        "postcode": "2425-623",
+        "latitude": "39.90906",
+        "longitude": "-8.802138",
+        "latlon": "39.90906 -8.802138",
+        "opc": "REPS",
+        "opc_name": "REPSOL Portuguesa Lda",
+        "stations": [
+            {
+                "station_id": "REP-LRA-00233",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRA-00233-01",
+                        "evse_id": "PT*REP*E18872*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "800.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRA-00233-02",
+                        "evse_id": "PT*REP*E18872*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "800.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-CSC-00432": {
+        "name": "WOW-CSC-00619",
+        "lastUpdated": "2026-12-09T16:15:25.272Z",
+        "city": "Cascais",
+        "street": "Av. António Azevedo Coutinho",
+        "postcode": "2750-642",
+        "latitude": "38.70778",
+        "longitude": "-9.420528",
+        "latlon": "38.70778 -9.420528",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-CSC-00432",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "CSC-00432-01",
+                        "evse_id": "PT*TRK*E*CSC*00432*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "CSC-00432-02",
+                        "evse_id": "PT*TRK*E*CSC*00432*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01342": {
+        "name": "WOW-LSB-00958",
+        "lastUpdated": "2026-12-09T16:15:48.978Z",
+        "city": "Lisboa",
+        "street": "Av. Eng. Arantes e Oliveira, 20",
+        "postcode": "1900-223",
+        "latitude": "38.74066",
+        "longitude": "-9.12381",
+        "latlon": "38.74066 -9.12381",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01342",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01342-01",
+                        "evse_id": "PT*TRK*E*LSB*01342*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01342-02",
+                        "evse_id": "PT*TRK*E*LSB*01342*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01343": {
+        "name": "WOW-LSB-00959",
+        "lastUpdated": "2026-12-09T16:16:13.994Z",
+        "city": "Lisboa",
+        "street": "R. Manuel dos Santos, 33A",
+        "postcode": "1900-317",
+        "latitude": "38.74249",
+        "longitude": "-9.12407",
+        "latlon": "38.74249 -9.12407",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01343",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01343-01",
+                        "evse_id": "PT*TRK*E*LSB*01343*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01343-02",
+                        "evse_id": "PT*TRK*E*LSB*01343*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01344": {
+        "name": "WOW-LSB-00960",
+        "lastUpdated": "2026-12-09T16:16:59.674Z",
+        "city": "Lisboa",
+        "street": "R. Manuel dos Santos, 21",
+        "postcode": "1900-317",
+        "latitude": "38.7417",
+        "longitude": "-9.12404",
+        "latlon": "38.7417 -9.12404",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01344",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01344-01",
+                        "evse_id": "PT*TRK*E*LSB*01344*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01344-02",
+                        "evse_id": "PT*TRK*E*LSB*01344*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01404": {
+        "name": "WOW-LSB-00966",
+        "lastUpdated": "2026-12-09T16:17:22.843Z",
+        "city": "Lisboa",
+        "street": "R. Bento Gonçalves, 725",
+        "postcode": "1950-338",
+        "latitude": "38.74634",
+        "longitude": "-9.12047",
+        "latlon": "38.74634 -9.12047",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01404",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01404-01",
+                        "evse_id": "PT*TRK*E*LSB*01404*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01404-02",
+                        "evse_id": "PT*TRK*E*LSB*01404*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01408": {
+        "name": "WOW-LSB-00973",
+        "lastUpdated": "2026-12-09T16:17:44.278Z",
+        "city": "Lisboa",
+        "street": "Av. Vergílio Ferreira, 765",
+        "postcode": "1950-342",
+        "latitude": "38.74521",
+        "longitude": "-9.11917",
+        "latlon": "38.74521 -9.11917",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01408",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01408-01",
+                        "evse_id": "PT*TRK*E*LSB*01408*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01408-02",
+                        "evse_id": "PT*TRK*E*LSB*01408*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-LSB-01423": {
+        "name": "WOW-LSB-00961",
+        "lastUpdated": "2026-12-09T16:18:06.943Z",
+        "city": "Lisboa",
+        "street": "R. Cidade de Nova Lisboa",
+        "postcode": "1800-073",
+        "latitude": "38.76733",
+        "longitude": "-9.11207",
+        "latlon": "38.76733 -9.11207",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-LSB-01423",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LSB-01423-01",
+                        "evse_id": "PT*TRK*E*LSB*01423*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LSB-01423-02",
+                        "evse_id": "PT*TRK*E*LSB*01423*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "TRK-VNT-00007": {
+        "name": "WOW-VNT-00951",
+        "lastUpdated": "2026-12-09T16:18:33.804Z",
+        "city": "Viana do Alentejo",
+        "street": "Av. Alexandre Herculano",
+        "postcode": "7090-068",
+        "latitude": "38.39293",
+        "longitude": "-8.15708",
+        "latlon": "38.39293 -8.15708",
+        "opc": "TRUE",
+        "opc_name": "WOWPLUG",
+        "stations": [
+            {
+                "station_id": "TRK-VNT-00007",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "VNT-00007-01",
+                        "evse_id": "PT*TRK*E*VNT*00007*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "VNT-00007-02",
+                        "evse_id": "PT*TRK*E*VNT*00007*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
                             }
                         ]
                     }
