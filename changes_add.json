@@ -51,7 +51,7 @@
     },
     "CNT-1984PR0003": {
         "name": "1984PR0003",
-        "lastUpdated": "2026-12-09T16:00:01.331Z",
+        "lastUpdated": "2026-12-10T21:55:07.476Z",
         "city": "Matosinhos",
         "street": "Avenida Villagarcia de Arosa 993",
         "postcode": "4450-016",
@@ -215,7 +215,7 @@
     },
     "CNT-A0104PR0001": {
         "name": "A0104PR0001",
-        "lastUpdated": "2026-12-09T08:20:22.278Z",
+        "lastUpdated": "2026-12-10T17:17:37.403Z",
         "city": "Portimão",
         "street": "Av. São Lourenço da Barrosa",
         "postcode": "8500-524",
@@ -256,6 +256,57 @@
                                 "max_power": "50000.0",
                                 "voltage": "500.0",
                                 "max_current": "120.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EDP-ABF-00199": {
+        "name": "CM Albufeira - Rua 25 Abril Olhos Água",
+        "lastUpdated": "2026-12-10T15:15:08.000Z",
+        "city": "Albufeira",
+        "street": "Rua 25 Abril Olhos Água",
+        "postcode": "8200-647",
+        "latitude": "37.093166",
+        "longitude": "-8.1878",
+        "latlon": "37.093166 -8.1878",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-ABF-00199",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "PT-EDP-EABF-00199-1",
+                        "evse_id": "PT*EDP*EABF*00199*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "cableMode3",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-EABF-00199-2",
+                        "evse_id": "PT*EDP*EABF*00199*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "cableMode3",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
                             }
                         ]
                     }
@@ -316,7 +367,7 @@
     },
     "EDP-TBC-00003": {
         "name": "Hotel Rural Quinta do Pégo",
-        "lastUpdated": "2026-12-10T02:58:08.232Z",
+        "lastUpdated": "2026-12-11T02:58:27.117Z",
         "city": "Tabuaço",
         "street": "Estrada Nacional222SN 1",
         "postcode": "5120-493",
@@ -333,6 +384,34 @@
                     "rfid"
                 ],
                 "evses": [
+                    {
+                        "evse_code": "PT-EDP-ETBC-00003-1",
+                        "evse_id": "N§A",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-ETBC-00003-2",
+                        "evse_id": "N§A",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
                     {
                         "evse_code": "TBC-00003-01",
                         "evse_id": "PT*EDP*E*TBC*00003*01",
@@ -469,7 +548,7 @@
     },
     "ENB-MAI-00095": {
         "name": "Enable Mobility UltraFast Charging Station",
-        "lastUpdated": "2026-12-10T02:58:29.118Z",
+        "lastUpdated": "2026-12-11T02:59:05.348Z",
         "city": "Maia",
         "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
         "postcode": "4470-518",
@@ -520,7 +599,7 @@
     },
     "ENB-MAI-00096": {
         "name": "Enable Mobility UltraFast Charging Station",
-        "lastUpdated": "2026-12-10T02:59:26.655Z",
+        "lastUpdated": "2026-12-11T03:00:02.341Z",
         "city": "Maia",
         "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
         "postcode": "4470-158",
@@ -571,7 +650,7 @@
     },
     "ENB-MAI-00097": {
         "name": "Enable Mobility UltraFast Charging Station",
-        "lastUpdated": "2026-12-10T02:59:05.256Z",
+        "lastUpdated": "2026-12-11T02:59:45.446Z",
         "city": "Maia",
         "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
         "postcode": "4470-158",
@@ -622,7 +701,7 @@
     },
     "ENB-MAI-00098": {
         "name": "Enable Mobility UltraFast Charging Station",
-        "lastUpdated": "2026-12-10T02:58:22.081Z",
+        "lastUpdated": "2026-12-11T02:58:57.680Z",
         "city": "Maia",
         "street": "VIA DR. FRANCISCO SÁ CARNEIRO, ZONA INDUSTRIA",
         "postcode": "4470-158",
@@ -671,9 +750,478 @@
             }
         ]
     },
+    "FCT-STR-00081": {
+        "name": "Santarém - Várzea #2",
+        "lastUpdated": "2026-12-11T02:04:27.170Z",
+        "city": "Santarém",
+        "street": "N114 12",
+        "postcode": "2005-021",
+        "latitude": "39.262653",
+        "longitude": "-8.733539",
+        "latlon": "39.262653 -8.733539",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-STR-00081",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "828",
+                        "evse_id": "PT*FCT*E*STR*00081*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "829",
+                        "evse_id": "PT*FCT*E*STR*00081*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-STR-00082": {
+        "name": "Santarém - Várzea #3",
+        "lastUpdated": "2026-12-11T02:15:18.913Z",
+        "city": "Santarém",
+        "street": "N114 12",
+        "postcode": "2005-021",
+        "latitude": "39.262653",
+        "longitude": "-8.733539",
+        "latlon": "39.262653 -8.733539",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-STR-00082",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "830",
+                        "evse_id": "PT*FCT*E*STR*00082*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "831",
+                        "evse_id": "PT*FCT*E*STR*00082*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-STR-00083": {
+        "name": "Santarém - Várzea #4",
+        "lastUpdated": "2026-12-11T02:16:13.157Z",
+        "city": "Santarém",
+        "street": "N114 12",
+        "postcode": "2005-021",
+        "latitude": "39.262653",
+        "longitude": "-8.733539",
+        "latlon": "39.262653 -8.733539",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-STR-00083",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "832",
+                        "evse_id": "PT*FCT*E*STR*00083*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "833",
+                        "evse_id": "PT*FCT*E*STR*00083*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-STR-00084": {
+        "name": "Santarém - Várzea #5",
+        "lastUpdated": "2026-12-11T02:15:23.489Z",
+        "city": "Santarém",
+        "street": "N114 12",
+        "postcode": "2005-021",
+        "latitude": "39.262653",
+        "longitude": "-8.733539",
+        "latlon": "39.262653 -8.733539",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-STR-00084",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "834",
+                        "evse_id": "PT*FCT*E*STR*00084*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "835",
+                        "evse_id": "PT*FCT*E*STR*00084*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-STR-00085": {
+        "name": "Santarém - Várzea #6",
+        "lastUpdated": "2026-12-11T02:15:14.731Z",
+        "city": "Santarém",
+        "street": "N114 12",
+        "postcode": "2005-021",
+        "latitude": "39.262653",
+        "longitude": "-8.733539",
+        "latlon": "39.262653 -8.733539",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-STR-00085",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "836",
+                        "evse_id": "PT*FCT*E*STR*00085*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "837",
+                        "evse_id": "PT*FCT*E*STR*00085*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "400000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-BRG-00174": {
+        "name": "BRG-00174",
+        "lastUpdated": "2026-12-10T14:31:12.043Z",
+        "city": "Braga",
+        "street": "RUA QUINTA DA ARMADA",
+        "postcode": "4710-340",
+        "latitude": "41.56655",
+        "longitude": "-8.397965",
+        "latlon": "41.56655 -8.397965",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-BRG-00174",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "BRG-00174-01",
+                        "evse_id": "PT*GLP*EBRG*00174*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "BRG-00174-02",
+                        "evse_id": "PT*GLP*EBRG*00174*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-BRG-00175": {
+        "name": "BRG-00175",
+        "lastUpdated": "2026-12-10T16:19:12.043Z",
+        "city": "Braga",
+        "street": "RUA NOVA DA ESTAÇÃO",
+        "postcode": "4700-234",
+        "latitude": "41.54941",
+        "longitude": "-8.434484",
+        "latlon": "41.54941 -8.434484",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-BRG-00175",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "BRG-00175-01",
+                        "evse_id": "PT*GLP*EBRG*00175*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "BRG-00175-02",
+                        "evse_id": "PT*GLP*EBRG*00175*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-BRG-00176": {
+        "name": "BRG-00176",
+        "lastUpdated": "2026-12-10T17:55:03.041Z",
+        "city": "Braga",
+        "street": "AVENIDA DE LAMAS, Nº 100",
+        "postcode": "4700-068",
+        "latitude": "41.578945",
+        "longitude": "-8.430331",
+        "latlon": "41.578945 -8.430331",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-BRG-00176",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "BRG-00176-01",
+                        "evse_id": "PT*GLP*EBRG*00176*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "BRG-00176-02",
+                        "evse_id": "PT*GLP*EBRG*00176*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "GLP-BRG-00177": {
+        "name": "BRG-00177",
+        "lastUpdated": "2026-12-10T17:55:12.042Z",
+        "city": "Braga",
+        "street": "AVENIDA DE LAMAS, Nº 100",
+        "postcode": "4700-068",
+        "latitude": "41.578945",
+        "longitude": "-8.430331",
+        "latlon": "41.578945 -8.430331",
+        "opc": "GLPP",
+        "opc_name": "Galp Power OPC",
+        "stations": [
+            {
+                "station_id": "GLP-BRG-00177",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "BRG-00177-01",
+                        "evse_id": "PT*GLP*EBRG*00177*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "BRG-00177-02",
+                        "evse_id": "PT*GLP*EBRG*00177*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
     "GLP-LSB-01568": {
         "name": "LSB-01568",
-        "lastUpdated": "2026-12-09T19:35:39.901Z",
+        "lastUpdated": "2026-12-10T17:43:36.250Z",
         "city": "Lisboa",
         "street": "Rua Francisco Stromp",
         "postcode": "1600-464",
@@ -775,7 +1323,7 @@
     },
     "GLP-LSB-01570": {
         "name": "LSB-01570",
-        "lastUpdated": "2026-12-09T16:28:01.060Z",
+        "lastUpdated": "2026-12-10T18:28:56.089Z",
         "city": "Lisboa",
         "street": "Rua Francisco Stromp",
         "postcode": "1600-464",
@@ -826,7 +1374,7 @@
     },
     "GLP-VNG-00269": {
         "name": "VNG-00269",
-        "lastUpdated": "2026-12-09T15:41:24.157Z",
+        "lastUpdated": "2026-12-11T00:27:46.062Z",
         "city": "Vila Nova de Gaia",
         "street": "RUA PRINCIPAL",
         "postcode": "4410-120",
@@ -877,7 +1425,7 @@
     },
     "HRZ-FNC-00077": {
         "name": "Decathlon - Funchal",
-        "lastUpdated": "2026-12-10T02:59:23.420Z",
+        "lastUpdated": "2026-12-11T02:59:41.637Z",
         "city": "Funchal",
         "street": "Azinhaga do Poço Barral nº 14",
         "postcode": "9000-638",
@@ -979,7 +1527,7 @@
     },
     "KLS-OBD-00030": {
         "name": "OPC3089 TEATRO ANTIGO",
-        "lastUpdated": "2026-12-10T02:58:38.100Z",
+        "lastUpdated": "2026-12-11T02:59:07.256Z",
         "city": "Óbidos",
         "street": "Estr. da Capeleira nº44",
         "postcode": "2510-018",
@@ -1014,9 +1562,64 @@
             }
         ]
     },
+    "MOT-MLG-00011": {
+        "name": "MLG-00011",
+        "lastUpdated": "2026-12-11T02:58:40.339Z",
+        "city": "Melgaço",
+        "street": "Rua de Castro Laboreiro",
+        "postcode": "4960-521",
+        "latitude": "42.02773",
+        "longitude": "-8.160293",
+        "latlon": "42.02773 -8.160293",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-MLG-00011",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "pinpad",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MLG-00011-01",
+                        "evse_id": "PT*MOT*E*MLG*00011*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MLG-00011-02",
+                        "evse_id": "PT*MOT*E*MLG*00011*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
     "MOT-TVD-00058": {
         "name": "TVD-00058",
-        "lastUpdated": "2026-12-10T02:58:41.616Z",
+        "lastUpdated": "2026-12-11T02:59:26.611Z",
         "city": "Torres Vedras",
         "street": "Lg Rogério Figueiroa Rego",
         "postcode": "2565-221",
@@ -1070,7 +1673,7 @@
     },
     "REP-LRA-00231": {
         "name": "AS A17 MONTE REDONDO B - 01",
-        "lastUpdated": "2026-12-09T20:11:53.837Z",
+        "lastUpdated": "2026-12-11T00:10:28.113Z",
         "city": "Leiria",
         "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
         "postcode": "2425-623",
@@ -1121,7 +1724,7 @@
     },
     "REP-LRA-00232": {
         "name": "AS A17 MONTE REDONDO B - 02",
-        "lastUpdated": "2026-12-09T19:02:41.804Z",
+        "lastUpdated": "2026-12-11T00:10:57.615Z",
         "city": "Leiria",
         "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
         "postcode": "2425-623",
@@ -1172,7 +1775,7 @@
     },
     "REP-LRA-00233": {
         "name": "AS A17 MONTE REDONDO B - 03",
-        "lastUpdated": "2026-12-09T16:21:21.316Z",
+        "lastUpdated": "2026-12-11T00:10:58.633Z",
         "city": "Leiria",
         "street": "A17, km 21,5, Ribeira da Bajouca, Monte Re...",
         "postcode": "2425-623",
@@ -1223,7 +1826,7 @@
     },
     "TRK-CSC-00432": {
         "name": "WOW-CSC-00619",
-        "lastUpdated": "2026-12-09T16:15:25.272Z",
+        "lastUpdated": "2026-12-11T00:10:02.695Z",
         "city": "Cascais",
         "street": "Av. António Azevedo Coutinho",
         "postcode": "2750-642",
