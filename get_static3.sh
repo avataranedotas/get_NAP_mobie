@@ -45,12 +45,12 @@ for ((attempt=1; attempt<=MAX_ATTEMPTS; attempt++)); do
     fi
 done
 
-echo "AVISO: Falharam as $MAX_ATTEMPTS tentativas de $LATEST."
+echo "ERRO: Falharam as $MAX_ATTEMPTS tentativas de $LATEST." >&2
 if [ -f "$LATEST" ]; then
-    echo "Mantido o ficheiro atual em $LATEST para o script principal continuar."
+    echo "Mantido o ficheiro atual em $LATEST." >&2
 elif [ -f "$PREVIOUS" ]; then
     cp -f "$PREVIOUS" "$LATEST"
-    echo "Restaurado $PREVIOUS para $LATEST."
+    echo "Restaurado $PREVIOUS para $LATEST." >&2
 fi
 
-exit 0
+exit 1
