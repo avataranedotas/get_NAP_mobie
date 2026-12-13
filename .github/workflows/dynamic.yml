@@ -35,9 +35,6 @@ jobs:
     - name: Processa dinâmicos XML para JSON
       run: |
         python u1.py
-    - name: Cria lista de postos em uso
-      run: |
-        python u1_inuse.py        
 
     - name: Actualiza lista last_charging
       run: |
