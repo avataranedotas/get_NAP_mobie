@@ -27,6 +27,10 @@ for ((attempt=1; attempt<=MAX_ATTEMPTS; attempt++)); do
 
     if [ "$rc" -eq 0 ] && validate_xml "$TMP"; then
         mv -f "$TMP" "$LATEST"
+        
+        rm -f "PREVIOUS_dynamic.json"
+        [ -f "LATEST_dynamic.json" ] && mv -f "LATEST_dynamic.json" "PREVIOUS_dynamic.json"
+        
         echo "OK: $LATEST atualizado."
         exit 0
     fi
