@@ -1,5 +1,9 @@
 name: Obter dados dinamicos
 
+concurrency:
+  group: nap-data-updates
+  cancel-in-progress: false
+
 on:
   #push:
   workflow_dispatch:
@@ -21,10 +25,10 @@ jobs:
       shell: bash
       
     - name: setup python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
-         python-version: '3.8' # install the python needed    
-         cache: 'pip' # caching pip dependencies
+        python-version: '3.12'   # 3.8 está EOL desde outubro 2024
+        cache: 'pip'
     - run: pip install -r requirements.txt
 
     - name: Get the NAP dynamic
