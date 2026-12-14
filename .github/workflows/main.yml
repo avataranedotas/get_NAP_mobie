@@ -1,5 +1,9 @@
 name: Obter dados estaticos
 
+concurrency:
+  group: nap-data-updates
+  cancel-in-progress: false
+
 on:
   #push:
   workflow_dispatch:
