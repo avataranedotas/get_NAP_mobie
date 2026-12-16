@@ -4779,3 +4779,3051 @@ Modificados:
         }
     }
 }
+2026-12-16 09:38:32
+Adicionados:
+{
+    "CNT-6174PR0003": {
+        "name": "6174PR0003",
+        "lastUpdated": "2026-12-15T11:28:00.259Z",
+        "city": "N§A",
+        "street": "R. da Bela Vista 85",
+        "postcode": null,
+        "latitude": "38.66693",
+        "longitude": "-9.192671",
+        "latlon": "38.66693 -9.192671",
+        "opc": "N§A",
+        "opc_name": "N§A",
+        "stations": [
+            {
+                "station_id": "CNT-6174PR0003",
+                "payment": [
+                    "apps"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "6174PR0003.01",
+                        "evse_id": "PT*CNT*E6174PR0003*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "6174PR0003.02",
+                        "evse_id": "PT*CNT*E6174PR0003*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "500.0",
+                                "max_current": "120.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "KLS-CSC-00582": {
+        "name": "FLT751 Dicas e Adivinhas",
+        "lastUpdated": "2026-12-15T17:43:07.353Z",
+        "city": "Cascais",
+        "street": "Rua Alfredo da Silva, 103",
+        "postcode": "2785-656",
+        "latitude": "38.729378",
+        "longitude": "-9.337271",
+        "latlon": "38.729378 -9.337271",
+        "opc": "KLCS",
+        "opc_name": "KLC",
+        "stations": [
+            {
+                "station_id": "KLS-CSC-00582",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "CSC-00582-01",
+                        "evse_id": "PT*KLS*E*CSC*00582*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "30000.0",
+                                "voltage": "400.0",
+                                "max_current": "75.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+Removidos:
+[
+    "CNT-0001PL0002",
+    "CNT-0001PL0003",
+    "CNT-E071PL0002",
+    "CNT-E071PL0003",
+    "CNT-E071PL0004",
+    "CNT-E071PL0006",
+    "CNT-E071PL0007",
+    "CNT-E071PL0008",
+    "CNT-E071PL0009",
+    "CNT-E071PL0010",
+    "CNT-E071PL0011",
+    "CNT-E071PL0012",
+    "EDP-VNG-00073",
+    "MOO-AZB-00016",
+    "MOO-AZB-00021"
+]
+Modificados:
+{
+    "ATL-CBR-00174": {
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Portugal"
+        }
+    },
+    "ATL-GDM-00055": {
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Infra Portugal, S.A"
+        }
+    },
+    "ATL-LLE-00177": {
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Infra Portugal, S.A"
+        }
+    },
+    "ATL-MRA-00005": {
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Infra Portugal, S.A"
+        }
+    },
+    "ATL-TNV-00031": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Infra Portugal, S.A"
+        }
+    },
+    "ATL-TNV-00032": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "ATL-TNV-00033": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "300.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "opc_name": {
+            "old": "Atlante",
+            "new": "Atlante Infra Portugal, S.A"
+        }
+    },
+    "CNT-0001PR0030": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0002PR0009": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0002PR0020": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0002PR0030": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0002PR0031": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0203PR0005": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0205PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0213PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0215PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0223PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0230PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0230PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0234PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0235PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0241PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0242PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0246PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0247PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0250PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0255PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0255PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0258PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0261PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0262PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0269PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0270PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0275PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0277PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0278PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0281PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0284PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0289PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0291PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0291PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0293PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0294PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0295PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0333PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0333PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0333PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0375PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0379PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0379PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0389PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0439PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0439PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0439PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0439PR0006": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0446PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0005": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0459PR0006": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0460PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0460PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0461PR0005": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0461PR0006": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc",
+                        "pinpad"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0480PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0480PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0842PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0927PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0940PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0940PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-0940PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1056PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1057PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1059PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1352PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1498PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1501PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1504PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1505PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1617PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1691PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1700PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1700PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1704PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1704PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1704PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1902PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1905PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1908PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1908PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1910PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1943PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1981PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-1984PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2082PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2085PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2086PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2087PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2143PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2393PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2402PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2402PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2403PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2409PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2608PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2754PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0005": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0006": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0007": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0008": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-2864PR0009": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3191PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3366PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3386PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3386PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3466PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3466PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3589PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3589PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3590PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3603PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3605PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3605PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3696PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3739PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3776PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3778PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-3886PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4290PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4321PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4321PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4552PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4578PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4578PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4828PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4828PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4873PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-4961PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5152PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5739PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5743PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5745PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5750PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5750PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5755PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5766PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5767PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-5767PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-6091PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-6173PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-6174PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-6318PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-6891PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7031PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7031PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7320PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7588PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7678PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7679PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7679PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7695PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7771PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7922PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-7940PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8442PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8467PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8467PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8736PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8765PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-8863PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9369PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9586PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9586PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9587PR0004": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9622PR0003": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9648PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9665PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-9665PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-A0103PR0001": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "CNT-A0115PR0002": {
+        "stations": {
+            "0": {
+                "payment": {
+                    "added_items": [
+                        "creditCard",
+                        "debitCard",
+                        "nfc"
+                    ]
+                }
+            }
+        }
+    },
+    "EDP-EVR-00063": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "evse_code": {
+                            "old": "EVR-00063-01",
+                            "new": "EVR-00063-02"
+                        },
+                        "evse_id": {
+                            "old": "PT*EDP*E*EVR*00063*01",
+                            "new": "PT*EDP*E*EVR*00063*02"
+                        }
+                    },
+                    "1": {
+                        "evse_code": {
+                            "old": "EVR-00063-02",
+                            "new": "PT-EDP-EEVR-00063-1"
+                        },
+                        "evse_id": {
+                            "old": "PT*EDP*E*EVR*00063*02",
+                            "new": "PT*EDP*EEVR*00063*1"
+                        }
+                    },
+                    "added_items": [
+                        {
+                            "evse_code": "PT-EDP-EEVR-00063-2",
+                            "evse_id": "PT*EDP*EEVR*00063*2",
+                            "connectors": [
+                                {
+                                    "connector_type": "iec62196T2",
+                                    "charging_mode": "mode3AC3p",
+                                    "connector_format": "socket",
+                                    "max_power": "22000.0",
+                                    "voltage": "400.0",
+                                    "max_current": "32.0"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "postcode": {
+            "old": "7005-636",
+            "new": "7005-797"
+        },
+        "street": {
+            "old": "Quinta Tapada Matias Horta das Figueiras",
+            "new": "Caminho Municipal 1094"
+        }
+    },
+    "EDP-TBC-00003": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "added_items": [
+                        {
+                            "evse_code": "TBC-00003-02",
+                            "evse_id": "PT*EDP*E*TBC*00003*02",
+                            "connectors": [
+                                {
+                                    "connector_type": "iec62196T2",
+                                    "charging_mode": "mode3AC3p",
+                                    "connector_format": "socket",
+                                    "max_power": "22000.0",
+                                    "voltage": "400.0",
+                                    "max_current": "32.0"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "GLG-VVR-00002": {
+        "street": {
+            "old": "A23 Km 80 - Fratel (S/N)",
+            "new": "A23 Km 80 - Fratel (N/S)"
+        }
+    },
+    "GLG-VVR-00003": {
+        "street": {
+            "old": "A23 Km 80 - Fratel (N/S)",
+            "new": "A23 Km 80 - Fratel (S/N)"
+        }
+    },
+    "GLP-AMD-00055": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-CLD-00022": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LLE-00099": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LLE-00107": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LRA-00087": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LRS-00077": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LRS-00078": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-MGR-00010": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-MTS-00053": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-MTS-00074": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-OER-00131": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-TVD-00026": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-TVD-00028": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFR-00065": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "32.0",
+                                    "new": "16.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00042": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00053": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00054": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00056": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00057": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00061": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00062": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFX-00065": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "REP-VLG-00050": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "connector_type": {
+                                    "old": "chademo",
+                                    "new": "iec62196T2"
+                                },
+                                "max_current": {
+                                    "old": "125.0",
+                                    "new": "63.0"
+                                },
+                                "max_power": {
+                                    "old": "50000.0",
+                                    "new": "43000.0"
+                                },
+                                "charging_mode": {
+                                    "old": "mode4DC",
+                                    "new": "mode3AC3p"
+                                },
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "230.0"
+                                }
+                            }
+                        }
+                    },
+                    "2": {
+                        "connectors": {
+                            "0": {
+                                "connector_type": {
+                                    "old": "iec62196T2",
+                                    "new": "chademo"
+                                },
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "125.0"
+                                },
+                                "max_power": {
+                                    "old": "43000.0",
+                                    "new": "50000.0"
+                                },
+                                "charging_mode": {
+                                    "old": "mode3AC3p",
+                                    "new": "mode4DC"
+                                },
+                                "voltage": {
+                                    "old": "230.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
