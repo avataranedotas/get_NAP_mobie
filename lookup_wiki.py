@@ -47,7 +47,7 @@ OPERATORS = {
         "operator:wikidata": None,
         "brand": "wowplug",
         "brand:wikidata": None,
-        "phone": None,
+        "phone": "+351 800 210 201;+351 937 647 462",
         "email": "suporte@wowplug.com",
         "website": "https://www.wowplug.com/",
     },
