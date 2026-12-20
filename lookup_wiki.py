@@ -122,7 +122,7 @@ OPERATORS = {
         "website": "https://www.prio.pt/",
     },
     "FCTO": {
-        "operator": "Charging Together",
+        "operator": "Fast Charging Together",
         "code3": "FCT",
         "operator:wikidata": None,
         "brand": "Iberdrola bp pulse",
