@@ -2,6 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
+    "timestamp_osm_base": "2026-12-20T06:05:16Z",
+    "timestamp_areas_base": "2026-12-20T01:44:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -7545,7 +7547,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC50",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -7571,7 +7575,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -7591,7 +7595,9 @@
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC50",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -7617,7 +7623,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -19196,8 +19202,8 @@
 {
   "type": "node",
   "id": 8082231552,
-  "lat": 37.1494526,
-  "lon": -7.8934354,
+  "lat": 37.1494211,
+  "lon": -7.8934166,
   "tags": {
     "access": "yes",
     "addr:city": "São Brás de Alportel",
@@ -19212,7 +19218,9 @@
     "charging_station:output": "93 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "name": "SBA-00010",
     "network": "Mobi.E",
@@ -19241,7 +19249,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -36649,6 +36657,7 @@
     "charging_station:output": "90 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "fixme": "Verificar se o TPA funciona",
     "manufacturer": "Hellonext",
     "maxstay": "unlimited",
     "model": "H2 90",
@@ -36661,7 +36670,7 @@
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q1492739",
-    "panoramax": "ecb294d5-2884-4680-b3a2-5b873a76bc8a",
+    "panoramax": "53158f44-a713-427a-a062-dc0d888c5855",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -36673,7 +36682,8 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000"
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -41851,6 +41861,7 @@
     "access": "yes",
     "addr:city": "Arcozelo",
     "addr:street": "Avenida João Paulo II",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -41858,7 +41869,6 @@
     "brand:wikidata": "Q135275372",
     "capacity": "2",
     "charging_station:output": "200 kW",
-    "disused:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "manufacturer": "Siemens",
@@ -41875,7 +41885,7 @@
     "operator:wikidata": "Q1492739",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
@@ -67854,15 +67864,17 @@
   "lon": -9.1358859,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "E-Plug",
     "capacity": "2",
-    "disused:amenity": "charging_station",
     "email": "geral@eplug.pt",
     "fee": "yes",
+    "manufacturer": "Circutor",
     "maxstay": "unlimited",
+    "model": "Urban T22",
     "motorcar": "yes",
     "name": "ARV-00005",
     "network": "Mobi.E",
@@ -67879,8 +67891,7 @@
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -69011,7 +69022,9 @@
     "capacity": "1",
     "disused:man_made": "charge_point",
     "fee": "yes",
+    "manufacturer": "ABB",
     "maxstay": "unlimited",
+    "model": "Terra AC W22",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "CTM-00003",
@@ -69027,8 +69040,7 @@
     "socket:type2_cable": "1",
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
-    "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt"
+    "socket:type2_cable:voltage": "400"
   }
 },
 {
@@ -70152,7 +70164,9 @@
     "charge_point:output": "93 kW",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -70178,7 +70192,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -97390,7 +97404,9 @@
     "capacity": "2",
     "charging_station:output": "122 kW",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC120",
     "motorcar": "yes",
     "name": "VFX-00029",
     "network": "Mobi.E",
@@ -97405,19 +97421,15 @@
     "phone": "+351 800 222 222",
     "ref": "VFX-00029",
     "ref:EU:EVSE": "PT*EDP*EVFX*00029*1;PT*EDP*EVFX*00029*2;PT*EDP*EVFX*00029*3",
-    "socket:chademo": "1",
-    "socket:chademo:current": "125",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "90 kW",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -97518,8 +97530,8 @@
 {
   "type": "node",
   "id": 9847807942,
-  "lat": 41.1782910,
-  "lon": -8.1519529,
+  "lat": 41.1782885,
+  "lon": -8.1519717,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -97531,7 +97543,9 @@
     "capacity": "2",
     "charging_station:output": "112 kW",
     "fee": "yes",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC120",
     "motorcar": "yes",
     "name": "MCN-00004",
     "network": "Mobi.E",
@@ -97546,19 +97560,15 @@
     "phone": "+351 800 222 222",
     "ref": "MCN-00004",
     "ref:EU:EVSE": "PT*EDP*EMCN*00004*1;PT*EDP*EMCN*00004*2;PT*EDP*EMCN*00004*3",
-    "socket:chademo": "1",
-    "socket:chademo:current": "125",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "90 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -101241,11 +101251,13 @@
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
     "capacity": "1",
-    "charge_point:output": "43 kW",
+    "charge_point:output": "50 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -101261,13 +101273,13 @@
     "ref:EU:EVSE": "PT*GLG*ETVD*00025*01;PT*GLG*ETVD*00025*02",
     "socket:chademo": "1",
     "socket:chademo:current": "120",
-    "socket:chademo:output": "43 kW",
+    "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
-    "socket:type2_combo:output": "43 kW",
+    "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -101283,11 +101295,13 @@
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
     "capacity": "1",
-    "charge_point:output": "43 kW",
+    "charge_point:output": "50 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -101303,13 +101317,13 @@
     "ref:EU:EVSE": "PT*GLG*ETVD*00024*01;PT*GLG*ETVD*00024*02",
     "socket:chademo": "1",
     "socket:chademo:current": "120",
-    "socket:chademo:output": "43 kW",
+    "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
-    "socket:type2_combo:output": "43 kW",
+    "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -101871,12 +101885,15 @@
     "capacity": "2",
     "email": "geral@luzigas.pt",
     "fee": "yes",
+    "manufacturer": "Circutor",
     "maxstay": "unlimited",
+    "model": "Urban T22",
     "motorcar": "yes",
     "name": "TVR-00014",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Luzigás",
+    "panoramax": "3c8e036b-da59-4d95-bd66-db2bdd63837b",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -105622,11 +105639,14 @@
     "capacity": "2",
     "email": "comercial@iberdrola.pt",
     "fee": "yes",
+    "manufacturer": "Circutor",
     "maxstay": "unlimited",
+    "model": "Urban T22",
     "motorcar": "yes",
     "opening_hours": "24/7",
     "operator": "Iberdrola",
     "operator:wikidata": "Q1437502",
+    "panoramax": "039fdb09-f7fc-4197-8182-3260c93148ea",
     "parking:fee": "no",
     "payment:app": "no",
     "payment:cards": "no",
@@ -105993,6 +106013,7 @@
     "opening_hours": "24/7",
     "operator": "Helexia II",
     "operator:wikidata": "Q137294295",
+    "panoramax": "5033d478-84e4-4ee1-829c-259d47c4ba10",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -106005,7 +106026,7 @@
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://helexia.pt/"
   }
 },
 {
@@ -106689,12 +106710,14 @@
   "lon": -9.2268004,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "1",
+    "disused:amenity": "charging_station",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "DMTC22",
     "motorcar": "yes",
     "name": "AMD-00051",
     "network": "Mobi.E",
@@ -118237,19 +118260,15 @@
     "phone": "+351 800 222 222",
     "ref": "VVD-00012",
     "ref:EU:EVSE": "PT*EDP*EVVD*00012*1;PT*EDP*EVVD*00012*2;PT*EDP*EVVD*00012*3",
-    "socket:chademo": "1",
-    "socket:chademo:current": "125",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "90 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -121723,7 +121742,6 @@
   "lon": -9.1181456,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -121731,9 +121749,12 @@
     "brand:wikidata": "Q151954",
     "capacity": "2",
     "charging_station:output": "72 kW",
+    "disused:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "ABB",
     "maxstay": "unlimited",
+    "model": "Terra 54",
     "motorcar": "yes",
     "name": "SXL-00072",
     "network": "Mobi.E",
@@ -121762,7 +121783,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -138857,7 +138878,7 @@
     "socket:type2:voltage": "400",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
-    "socket:type2_combo:output": "49 kW",
+    "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://powerdot.eu/"
   }
@@ -152049,19 +152070,15 @@
     "phone": "+351 800 222 222",
     "ref": "PNF-00021",
     "ref:EU:EVSE": "PT*EDP*EPNF*00021*1;PT*EDP*EPNF*00021*2;PT*EDP*EPNF*00021*3",
-    "socket:chademo": "1",
-    "socket:chademo:current": "125",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
     "socket:type2:voltage": "400",
-    "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "90 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "250",
+    "socket:type2_combo:output": "120 kW",
     "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -172046,13 +172063,11 @@
     "amenity": "charging_station",
     "authentication:none": "yes",
     "capacity": "2",
-    "fee": "yes",
-    "fixme": "Confirma se está ao serviço",
+    "fee": "no",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "no:network": "yes",
     "opening_hours": "24/7",
-    "operator": "unknown",
     "parking:fee": "no",
     "socket:type2": "1",
     "socket:type2:current": "32",
@@ -190394,35 +190409,6 @@
 },
 {
   "type": "node",
-  "id": 12132803536,
-  "lat": 38.6612067,
-  "lon": -27.2462901,
-  "tags": {
-    "access": "yes",
-    "addr:country": "PT",
-    "authentication:app": "yes",
-    "authentication:none": "no",
-    "capacity": "2",
-    "construction:man_made": "charge_point",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "unknown",
-    "opening_hours": "24/7",
-    "operator": "SEGMA",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "no",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400"
-  }
-},
-{
-  "type": "node",
   "id": 12132803537,
   "lat": 37.0923495,
   "lon": -8.0266255,
@@ -204203,8 +204189,8 @@
 {
   "type": "node",
   "id": 12385071085,
-  "lat": 37.1390105,
-  "lon": -7.6044793,
+  "lat": 37.1391334,
+  "lon": -7.6018209,
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
@@ -204213,12 +204199,15 @@
     "authentication:none": "no",
     "capacity": "1",
     "fee": "yes",
+    "manufacturer": "Volt-E",
     "maxstay": "unlimited",
+    "model": "AC22STAT",
     "motorcar": "yes",
     "name": "TVR-00024",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Green Evolut",
+    "panoramax": "c363e6f3-af14-4114-b899-e1fc94c37443",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -204229,8 +204218,7 @@
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -217587,10 +217575,10 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "level": "0",
     "location": "underground",
-    "man_made": "charge_point",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
     "opening_hours": "09:00-21:00",
@@ -217626,10 +217614,10 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "level": "0",
     "location": "underground",
-    "man_made": "charge_point",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
     "opening_hours": "09:00-21:00",
@@ -217665,10 +217653,10 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "level": "0",
     "location": "underground",
-    "man_made": "charge_point",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
     "opening_hours": "09:00-21:00",
@@ -217704,10 +217692,10 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "level": "0",
     "location": "underground",
-    "man_made": "charge_point",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
     "opening_hours": "09:00-21:00",
@@ -217743,10 +217731,10 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "level": "0",
     "location": "underground",
-    "man_made": "charge_point",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
     "opening_hours": "09:00-21:00",
@@ -225727,7 +225715,7 @@
     "authentication:none": "no",
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
-    "capacity": "2",
+    "capacity": "4",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -227913,8 +227901,7 @@
     "socket:type2": "1",
     "socket:type2:current": "16",
     "socket:type2:output": "11 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -271604,7 +271591,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -281389,35 +281376,6 @@
 },
 {
   "type": "node",
-  "id": 12846934580,
-  "lat": 38.6612025,
-  "lon": -27.2463184,
-  "tags": {
-    "access": "yes",
-    "addr:country": "PT",
-    "authentication:app": "yes",
-    "authentication:none": "no",
-    "capacity": "2",
-    "construction:man_made": "charge_point",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "unknown",
-    "opening_hours": "24/7",
-    "operator": "SEGMA",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "no",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400"
-  }
-},
-{
-  "type": "node",
   "id": 12847227488,
   "lat": 38.6395057,
   "lon": -9.1607322,
@@ -282259,7 +282217,6 @@
     "motorcar": "yes",
     "motorcycle": "yes",
     "opening_hours": "24/7",
-    "operator": "unknown",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -291366,7 +291323,6 @@
     "motorcar": "yes",
     "motorcycle": "yes",
     "opening_hours": "24/7",
-    "operator": "unknown",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -291394,7 +291350,6 @@
     "motorcar": "yes",
     "motorcycle": "yes",
     "opening_hours": "24/7",
-    "operator": "unknown",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -291422,7 +291377,6 @@
     "motorcar": "yes",
     "motorcycle": "yes",
     "opening_hours": "24/7",
-    "operator": "unknown",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -304128,7 +304082,7 @@
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
     "socket:type2:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "website": "https://helexia.pt/"
   }
 },
 {
@@ -308921,9 +308875,9 @@
     "brand:wikidata": "Q174747",
     "capacity": "2",
     "charge_point:output": "160 kW",
-    "construction:man_made": "charge_point",
     "email": "crc.mobilidade.eletrica.pt@repsol.com",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Power Electronics",
     "maxstay": "unlimited",
     "model": "NB 160",
@@ -315344,7 +315298,9 @@
     "charge_point:output": "93 kW",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "QC45",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -315370,7 +315326,7 @@
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
     "socket:type2_combo:voltage": "500",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -332070,7 +332026,9 @@
     "capacity": "1",
     "disused:man_made": "charge_point",
     "fee": "yes",
+    "manufacturer": "ABB",
     "maxstay": "unlimited",
+    "model": "Terra AC W22",
     "motorcar": "yes",
     "network": "Mobi.E",
     "old_ref": "CTM-00003",
@@ -332086,8 +332044,7 @@
     "socket:type2_cable": "1",
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "22 kW",
-    "socket:type2_cable:voltage": "400",
-    "website": "https://www.mobie.pt"
+    "socket:type2_cable:voltage": "400"
   }
 },
 {
@@ -373123,8 +373080,7 @@
     "socket:type2_cable": "1",
     "socket:type2_cable:current": "32",
     "socket:type2_cable:output": "7.4 kW",
-    "socket:type2_cable:voltage": "230",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_cable:voltage": "230"
   }
 },
 {
@@ -385116,15 +385072,17 @@
   "lon": -9.2688105,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Renewing",
     "capacity": "2",
     "charging_station:output": "120 kW",
-    "construction:amenity": "charging_station",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
+    "manufacturer": "Ekoenergetyka",
     "maxstay": "unlimited",
+    "model": "Axon Easy 120",
     "motorcar": "yes",
     "name": "TVD-00082",
     "network": "Mobi.E",
@@ -385142,8 +385100,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "400",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
-    "website": "https://www.mobie.pt/"
+    "socket:type2_combo:voltage": "1000"
   }
 },
 {
@@ -385252,7 +385209,7 @@
     "ref": "TVD-00073",
     "ref:EU:EVSE": "PT*MOT*E*TVD*00073*01;PT*MOT*E*TVD*00073*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "250",
+    "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://me-remo.com/"
@@ -385861,7 +385818,7 @@
     "ref": "TVD-00068",
     "ref:EU:EVSE": "PT*MOT*E*TVD*00068*01;PT*MOT*E*TVD*00068*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "250",
+    "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://www.mobie.pt/"
@@ -391364,13 +391321,13 @@
   "lon": -7.0042958,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "wowplug",
     "brand:wikidata": "Q137294207",
     "capacity": "2",
-    "construction:amenity": "charging_station",
     "email": "suporte@wowplug.com",
     "fee": "yes",
     "manufacturer": "wowplug",
@@ -399489,8 +399446,8 @@
 {
   "type": "node",
   "id": 13981450551,
-  "lat": 41.1753915,
-  "lon": -8.5656122,
+  "lat": 41.1753943,
+  "lon": -8.5656099,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -399513,6 +399470,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "3B",
+    "ref:EU:EVSE": "PT*TSL*EWTZPT6",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -399555,8 +399514,8 @@
 {
   "type": "node",
   "id": 13981450553,
-  "lat": 41.1753559,
-  "lon": -8.5656482,
+  "lat": 41.1753614,
+  "lon": -8.5656437,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -399579,6 +399538,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "3D",
+    "ref:EU:EVSE": "PT*TSL*EWTZPT4",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -399621,8 +399582,8 @@
 {
   "type": "node",
   "id": 13981450556,
-  "lat": 41.1754078,
-  "lon": -8.5655958,
+  "lat": 41.1754024,
+  "lon": -8.5656010,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -399645,6 +399606,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "3A",
+    "ref:EU:EVSE": "PT*TSL*EWTZPT5",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -399654,8 +399617,8 @@
 {
   "type": "node",
   "id": 13981450559,
-  "lat": 41.1753737,
-  "lon": -8.5656303,
+  "lat": 41.1753705,
+  "lon": -8.5656340,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -399678,6 +399641,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "3C",
+    "ref:EU:EVSE": "PT*TSL*EWTZPYD",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -400050,9 +400015,9 @@
     "brand": "Iberdrola bp pulse",
     "capacity": "2",
     "charge_point:output": "400 kW",
-    "construction:man_made": "charge_point",
     "email": "suporte@chargingtogether.pt",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_400",
@@ -408885,8 +408850,8 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -409179,8 +409144,7 @@
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -409194,8 +409158,8 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -409211,8 +409175,7 @@
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.mobie.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -417208,8 +417171,8 @@
 {
   "type": "node",
   "id": 14131348392,
-  "lat": 41.1754542,
-  "lon": -8.5657188,
+  "lat": 41.1754581,
+  "lon": -8.5657153,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417232,6 +417195,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "1C",
+    "ref:EU:EVSE": "PT*TSL*EWTZPQX",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417241,8 +417206,8 @@
 {
   "type": "node",
   "id": 14131348393,
-  "lat": 41.1754189,
-  "lon": -8.5657554,
+  "lat": 41.1754246,
+  "lon": -8.5657500,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417265,6 +417230,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "1A",
+    "ref:EU:EVSE": "PT*TSL*EWTZPQW",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417274,8 +417241,8 @@
 {
   "type": "node",
   "id": 14131348394,
-  "lat": 41.1754703,
-  "lon": -8.5657021,
+  "lat": 41.1754660,
+  "lon": -8.5657071,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417298,6 +417265,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "1D",
+    "ref:EU:EVSE": "PT*TSL*EWTZPQY",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417307,8 +417276,8 @@
 {
   "type": "node",
   "id": 14131348395,
-  "lat": 41.1754365,
-  "lon": -8.5657371,
+  "lat": 41.1754347,
+  "lon": -8.5657394,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417331,6 +417300,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "1B",
+    "ref:EU:EVSE": "PT*TSL*EWTZPY8",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417340,8 +417311,8 @@
 {
   "type": "node",
   "id": 14131348396,
-  "lat": 41.1754245,
-  "lon": -8.5656633,
+  "lat": 41.1754259,
+  "lon": -8.5656621,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417364,6 +417335,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "2C",
+    "ref:EU:EVSE": "PT*TSL*EWTZPT0",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417373,8 +417346,8 @@
 {
   "type": "node",
   "id": 14131348397,
-  "lat": 41.1753890,
-  "lon": -8.5657000,
+  "lat": 41.1753930,
+  "lon": -8.5656968,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417397,6 +417370,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "2A",
+    "ref:EU:EVSE": "PT*TSL*EWTZPSX",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417406,8 +417381,8 @@
 {
   "type": "node",
   "id": 14131348398,
-  "lat": 41.1754405,
-  "lon": -8.5656468,
+  "lat": 41.1754342,
+  "lon": -8.5656540,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417430,6 +417405,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "2D",
+    "ref:EU:EVSE": "PT*TSL*EWTZPSZ",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -417439,8 +417416,8 @@
 {
   "type": "node",
   "id": 14131348399,
-  "lat": 41.1754067,
-  "lon": -8.5656818,
+  "lat": 41.1754027,
+  "lon": -8.5656867,
   "tags": {
     "access": "yes",
     "authentication:none": "no",
@@ -417463,6 +417440,8 @@
     "payment:cards": "yes",
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
+    "ref": "2B",
+    "ref:EU:EVSE": "PT*TSL*EWTZPSY",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -425018,11 +424997,11 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "50 kW",
+    "disused:man_made": "charge_point",
     "fee": "yes",
     "indoor": "yes",
     "level": "-1",
     "location": "underground",
-    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "model": "HYC_50",
     "motorcar": "yes",
@@ -427259,9 +427238,9 @@
     "brand": "Iberdrola bp pulse",
     "capacity": "2",
     "charge_point:output": "400 kW",
-    "construction:man_made": "charge_point",
     "email": "suporte@chargingtogether.pt",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_400",
@@ -427414,8 +427393,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "120 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
@@ -427456,8 +427435,8 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "iskraemeco",
     "maxstay": "unlimited",
     "model": "PublicBox",
@@ -427497,8 +427476,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "50 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
@@ -427823,7 +427802,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 210 181 157",
     "ref": "FLG-00035",
-    "ref:EU:EVSE": "PT*HLX*E*VNF*00051*01;PT*HLX*E*VNF*00051*02",
+    "ref:EU:EVSE": "PT*HLX*E*FLG*00035*01;PT*HLX*E*FLG*00035*02",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "80 kW",
@@ -430450,6 +430429,7 @@
   "lon": -8.4753229,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -430457,7 +430437,6 @@
     "brand:wikidata": "Q137294295",
     "capacity": "2",
     "charging_station:output": "80 kW",
-    "construction:amenity": "charging_station",
     "email": "geral.pt@helexia.eu",
     "fee": "yes",
     "manufacturer": "Hellonext",
@@ -432276,10 +432255,10 @@
     "brand": "Atlante",
     "brand:wikidata": "Q126913632",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "fixme": "Mover para a localização exacta",
+    "man_made": "charge_point",
     "manufacturer": "Qovoltis",
     "maxstay": "unlimited",
     "model": "Qobox E",
@@ -433514,8 +433493,8 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Continente Plug&Charge",
@@ -435272,14 +435251,16 @@
     "construction:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "name": "VRS-00027",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
-    "panoramax": "c00fa13e-c2c3-4f2c-8e8e-8bca908ceb99",
+    "panoramax": "34c474db-100d-4595-8c35-22f928d56838",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -435310,7 +435291,9 @@
     "construction:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "name": "VRS-00030",
     "network": "Mobi.E",
@@ -435320,7 +435303,7 @@
     "panoramax": "295a84e9-f957-48f9-ac14-9504bbe29ba9",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
@@ -435384,17 +435367,19 @@
     "construction:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "name": "VRS-00029",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
-    "panoramax": "3474cf20-9091-4edc-9935-10768ea5497f",
+    "panoramax": "25313dba-4844-408c-b099-0b775f7f6833",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
@@ -436020,7 +436005,9 @@
     "construction:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "name": "VRS-?????",
     "network": "Mobi.E",
@@ -436065,6 +436052,7 @@
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
+    "panoramax": "75c7e86f-ffca-4d70-bd95-cb3a79993a11",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -436094,13 +436082,16 @@
     "construction:amenity": "charging_station",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Alfen",
     "maxstay": "unlimited",
+    "model": "Eve Double Pro-line",
     "motorcar": "yes",
     "name": "VRS-?????",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
+    "panoramax": "4276275d-05a4-456e-915d-3b8c9c06dfe7",
     "parking:fee": "no",
     "payment:app": "yes",
     "payment:cards": "no",
@@ -439877,8 +439868,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "50 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_50",
@@ -439918,8 +439909,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "120 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Efacec",
     "maxstay": "unlimited",
     "model": "QC120",
@@ -442244,11 +442235,11 @@
   "lon": -8.2245250,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Luzigás",
     "capacity": "2",
-    "construction:amenity": "charging_station",
     "email": "geral@luzigas.pt",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -442660,11 +442651,11 @@
   "lon": -9.1079870,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "REMO",
     "capacity": "2",
-    "construction:amenity": "charging_station",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -442997,6 +442988,217 @@
   }
 },
 {
+  "type": "node",
+  "id": 14503739202,
+  "lat": 39.4622342,
+  "lon": -7.9335002,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "construction:amenity": "charging_station",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "GAV-00003",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:ref": "EDP-GAV-00003",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "GAV-00003",
+    "ref:EU:EVSE": "PT*EDP*EGAV*00003*1;PT*EDP*EGAV*00003*2",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.edp.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14503739203,
+  "lat": 39.4639962,
+  "lon": -7.9377086,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "edp Charge",
+    "brand:wikidata": "Q1341222",
+    "capacity": "2",
+    "construction:amenity": "charging_station",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "GAV-00002",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:ref": "EDP-GAV-00002",
+    "operator:wikidata": "Q1341222",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 222 222",
+    "ref": "GAV-00002",
+    "ref:EU:EVSE": "PT*EDP*EGAV*00002*1;PT*EDP*EGAV*00002*2",
+    "socket:type2": "2",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
+    "website": "https://www.edp.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14504247360,
+  "lat": 38.7022286,
+  "lon": -9.1764610,
+  "tags": {
+    "access": "private",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "1",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "yes",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "MOBI-LSB-00501",
+    "ref:EU:EVSE": "PT*GLP*EMOBI*LSB*00501*01",
+    "socket:type2": "1",
+    "socket:type2:current": "32",
+    "socket:type2:output": "7.4 kW",
+    "socket:type2:voltage": "230"
+  }
+},
+{
+  "type": "node",
+  "id": 14504247361,
+  "lat": 38.7022378,
+  "lon": -9.1764436,
+  "tags": {
+    "access": "private",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "1",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "yes",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "MOBI-LSB-00482",
+    "ref:EU:EVSE": "PT*GLP*EMOBI*LSB*00482*01",
+    "socket:type2": "1",
+    "socket:type2:current": "32",
+    "socket:type2:output": "7.4 kW",
+    "socket:type2:voltage": "230"
+  }
+},
+{
+  "type": "node",
+  "id": 14504256602,
+  "lat": 37.1283831,
+  "lon": -8.1548329,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Repsol",
+    "brand:wikidata": "Q174747",
+    "capacity": "2",
+    "construction:amenity": "charging_station",
+    "email": "crc.mobilidade.eletrica.pt@repsol.com",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "LLE-00265",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Repsol",
+    "operator:ref": "REP-LLE-00265",
+    "operator:wikidata": "Q174747",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 226 624",
+    "ref": "LLE-00265",
+    "ref:EU:EVSE": "PT*REP*E18336*1;PT*REP*E18336*2;PT*REP*E18336*3",
+    "socket:chademo": "1",
+    "socket:chademo:current": "125",
+    "socket:chademo:output": "50 kW",
+    "socket:chademo:voltage": "400",
+    "socket:type2_cable": "1",
+    "socket:type2_cable:current": "63",
+    "socket:type2_cable:output": "43 kW",
+    "socket:type2_cable:voltage": "230",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:current": "125",
+    "socket:type2_combo:output": "50 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://www.repsol.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14504670073,
+  "lat": 37.1391774,
+  "lon": -7.6022289,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "capacity": "2",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "no:network": "yes",
+    "operator": "Pedras da Rainha",
+    "socket:type2_cable": "2",
+    "socket:type2_cable:current": "32",
+    "socket:type2_cable:output": "22 kW",
+    "socket:type2_cable:voltage": "400"
+  }
+},
+{
   "type": "way",
   "id": 731556033,
   "nodes": [
@@ -443027,25 +443229,6 @@
     "phone": "+351 800 180 292",
     "ref": "LSB-90016",
     "website": "https://www.mobie.pt"
-  }
-},
-{
-  "type": "way",
-  "id": 988129861,
-  "nodes": [
-    9133436123,
-    13081727060,
-    9133436193,
-    9133436238,
-    9133436197,
-    9133436123
-  ],
-  "tags": {
-    "amenity": "charging_station",
-    "bicycle": "no",
-    "capacity": "2",
-    "fixme": "Please provide details about beeing publicly accessible or only for customers, and how to activate and pay",
-    "manufacturer": "Efacec"
   }
 },
 {
@@ -444206,6 +444389,7 @@
     "operator": "Tesla",
     "operator:ref": "TSL-eddf8de0-ea2f-4d4a-90d4-f0e5639662a1",
     "operator:wikidata": "Q478214",
+    "panoramax": "a82390ea-3a8f-437a-a869-5b3d7db25656",
     "parking:fee": "no",
     "phone": "+351 300 527 476",
     "ref": "eddf8de0-ea2f-4d4a-90d4-f0e5639662a1",
@@ -451699,7 +451883,6 @@
     "brand": "telpark",
     "capacity": "19",
     "fee": "yes",
-    "fixme": "verificar em que andar subterrâneo se encontra",
     "level": "-1",
     "location": "underground",
     "maxstay": "unlimited",
@@ -456358,29 +456541,6 @@
 },
 {
   "type": "way",
-  "id": 1387790563,
-  "nodes": [
-    12846934582,
-    12846934584,
-    12846934581,
-    12846934583,
-    12846934582
-  ],
-  "tags": {
-    "access": "yes",
-    "amenity": "charging_station",
-    "capacity": "6",
-    "fixme": "Move to exact location",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "SEGMA",
-    "parking:fee": "no",
-    "ref": "AGH-?????"
-  }
-},
-{
-  "type": "way",
   "id": 1387794690,
   "nodes": [
     12846983107,
@@ -459061,7 +459221,6 @@
     "brand:wikidata": "Q1341222",
     "capacity": "4",
     "fee": "yes",
-    "fixme": "Move to exact location",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -459119,7 +459278,6 @@
     "access": "yes",
     "amenity": "charging_station",
     "capacity": "8",
-    "fixme": "Verificar qual a marca e qual a referência de cada posto",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -462224,7 +462382,7 @@
     "parking:fee": "no",
     "phone": "+351 210 181 157",
     "ref": "OBD-00013;OBD-00014;OBD-00015",
-    "website": "https://www.mobie.pt/"
+    "website": "https://helexia.pt/"
   }
 },
 {
@@ -464511,7 +464669,7 @@
     "parking:fee": "no",
     "phone": "+351 800 222 222",
     "ref": "PRT-00074;PRT-00075",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.edp.pt/"
   }
 },
 {
@@ -469981,6 +470139,7 @@
     "old_ref": "CTM-00003",
     "opening_hours": "24/7",
     "operator": "High Green Power",
+    "panoramax": "c16cc1c6-8c17-4d5c-aa20-b6f23ea023a5",
     "parking:fee": "no",
     "ref": "CTM-00005;CTM-00006",
     "website": "https://www.mobie.pt"
@@ -470304,7 +470463,6 @@
     "charging_station:output": "144 kW",
     "email": "comercial@iberdrola.pt",
     "fee": "yes",
-    "fixme": "Verificar se o acesso aos postos é público e qual o horário",
     "manufacturer": "Ingeteam",
     "maxstay": "unlimited",
     "motorcar": "yes",
@@ -470402,7 +470560,6 @@
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "fee": "yes",
-    "fixme": "Verificar se o acesso aos postos é público e qual a localização exacta",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "GMR-00010/11",
@@ -470658,7 +470815,6 @@
     "amenity": "charging_station",
     "brand": "Continente Plug&Charge",
     "capacity": "6",
-    "fixme": "Verificar quantidade e tipo de tomadas e localização exacta",
     "motorcar": "yes",
     "name": "Continente Modelo Guarda",
     "network": "Continente Plug&Charge",
@@ -474671,7 +474827,6 @@
     "charging_station:output": "624 kW",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
-    "fixme": "Move to exact location",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "VCD-00067…78",
@@ -474737,7 +474892,6 @@
     "amenity": "charging_station",
     "brand": "Continente Plug&Charge",
     "capacity": "6",
-    "fixme": "Verificar quantidade e tipo de tomadas e localização exacta",
     "motorcar": "yes",
     "name": "Continente Modelo Barcelos",
     "network": "Continente Plug&Charge",
@@ -474796,7 +474950,6 @@
     "amenity": "charging_station",
     "brand": "Continente Plug&Charge",
     "capacity": "4",
-    "fixme": "Verificar quantidade e tipo de tomadas e localização exacta",
     "motorcar": "yes",
     "name": "Continente Bom Dia Oiã",
     "network": "Continente Plug&Charge",
@@ -476763,7 +476916,6 @@
     "capacity": "2",
     "email": "emacom-me@eem.pt",
     "fee": "yes",
-    "fixme": "Move to correct location",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "name": "PST-00008/9",
@@ -479019,7 +479171,6 @@
     "access": "yes",
     "amenity": "charging_station",
     "capacity": "2",
-    "fixme": "Verificar qual o operador e forma de activação do posto",
     "motorcar": "yes"
   }
 },
@@ -484087,7 +484238,7 @@
     "parking:fee": "no",
     "phone": "+351 800 249 249",
     "ref": "TVD-00008;TVD-00024",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -484119,7 +484270,7 @@
     "parking:fee": "no",
     "phone": "+351 800 249 249",
     "ref": "TVD-00007;TVD-00025",
-    "website": "https://www.mobie.pt"
+    "website": "https://www.galp.com/"
   }
 },
 {
@@ -489836,7 +489987,7 @@
     "amenity": "charging_station",
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
-    "capacity": "2",
+    "capacity": "3",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -489847,8 +489998,7 @@
     "operator:wikidata": "Q135275372",
     "parking:fee": "yes",
     "phone": "+351 800 249 249",
-    "ref": "MOBI-LSB-01051;MOBI-LSB-01177",
-    "website": "https://www.mobie.pt/"
+    "ref": "MOBI-LSB-01051;MOBI-LSB-01177;MOBI-LSB-00482;MOBI-LSB-00501"
   }
 },
 {
@@ -498739,7 +498889,6 @@
     "brand": "Continente Plug&Charge",
     "brand:wikidata": "Q2995683",
     "capacity": "4",
-    "fixme": "Move to exact location",
     "motorcar": "yes",
     "name": "Continente Bom Dia Alijó",
     "network": "Continente Plug&Charge",
@@ -499529,8 +499678,7 @@
     "opening_hours": "24/7",
     "operator": "unknown",
     "parking:fee": "no",
-    "ref": "MFR-00062;MFR-000068",
-    "website": "https://www.mobie.pt/"
+    "ref": "MFR-00062;MFR-000068"
   }
 },
 {
@@ -500642,6 +500790,7 @@
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:ref": "EDP-ALM-00186",
+    "panoramax": "811dd435-8600-45da-9320-fba6a06c5b37",
     "parking:fee": "no",
     "ref": "ALM-00186"
   }
@@ -503747,6 +503896,7 @@
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Electric",
+    "panoramax": "5fdfdd9c-f53b-4f93-9fe4-9161f8498c91",
     "parking:fee": "no",
     "ref": "VRS-?????"
   }
@@ -505884,30 +506034,6 @@
 },
 {
   "type": "node",
-  "id": 12846934581,
-  "lat": 38.6611663,
-  "lon": -27.2462516
-},
-{
-  "type": "node",
-  "id": 12846934582,
-  "lat": 38.6612428,
-  "lon": -27.2463570
-},
-{
-  "type": "node",
-  "id": 12846934583,
-  "lat": 38.6611544,
-  "lon": -27.2463367
-},
-{
-  "type": "node",
-  "id": 12846934584,
-  "lat": 38.6612547,
-  "lon": -27.2462719
-},
-{
-  "type": "node",
   "id": 13788249400,
   "lat": 39.0737779,
   "lon": -28.0129886
@@ -506337,36 +506463,6 @@
   "id": 13357752516,
   "lat": 32.6445989,
   "lon": -16.8543389
-},
-{
-  "type": "node",
-  "id": 9133436123,
-  "lat": 32.6419710,
-  "lon": -16.8325879
-},
-{
-  "type": "node",
-  "id": 9133436193,
-  "lat": 32.6419302,
-  "lon": -16.8325426
-},
-{
-  "type": "node",
-  "id": 9133436197,
-  "lat": 32.6419349,
-  "lon": -16.8326346
-},
-{
-  "type": "node",
-  "id": 9133436238,
-  "lat": 32.6418932,
-  "lon": -16.8325902
-},
-{
-  "type": "node",
-  "id": 13081727060,
-  "lat": 32.6419543,
-  "lon": -16.8325693
 },
 {
   "type": "node",
@@ -521173,26 +521269,26 @@
 {
   "type": "node",
   "id": 13665475292,
-  "lat": 38.7022439,
-  "lon": -9.1764381
+  "lat": 38.7022252,
+  "lon": -9.1764750
 },
 {
   "type": "node",
   "id": 13665475293,
-  "lat": 38.7022700,
-  "lon": -9.1763912
+  "lat": 38.7022705,
+  "lon": -9.1763911
 },
 {
   "type": "node",
   "id": 13665475295,
-  "lat": 38.7022287,
-  "lon": -9.1763534
+  "lat": 38.7022288,
+  "lon": -9.1763541
 },
 {
   "type": "node",
   "id": 13665475296,
-  "lat": 38.7022026,
-  "lon": -9.1764003
+  "lat": 38.7021835,
+  "lon": -9.1764380
 },
 {
   "type": "node",
