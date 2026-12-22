@@ -17134,3 +17134,2608 @@ Modificados:
         }
     }
 }
+2026-12-22 07:19:44
+Adicionados:
+{
+    "EDP-SEI-00021": {
+        "name": "McDonald's - Seia",
+        "lastUpdated": "2026-12-21T15:21:24.000Z",
+        "city": "Seia",
+        "street": "Av. Dr. Afonso Costa sn",
+        "postcode": "6270-481",
+        "latitude": "40.420788",
+        "longitude": "-7.704857",
+        "latlon": "40.420788 -7.704857",
+        "opc": "EDPC",
+        "opc_name": "EDP Comercial",
+        "stations": [
+            {
+                "station_id": "EDP-SEI-00021",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "PT-EDP-ESEI-00021-1",
+                        "evse_id": "PT*EDP*ESEI*00021*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "120000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-ESEI-00021-2",
+                        "evse_id": "PT*EDP*ESEI*00021*2",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "120000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "PT-EDP-ESEI-00021-3",
+                        "evse_id": "PT*EDP*ESEI*00021*3",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-AND-00036": {
+        "name": "Anadia - Mogofores #4",
+        "lastUpdated": "2026-12-22T02:03:54.978Z",
+        "city": "Anadia",
+        "street": "IC2 Malaposta, Aveiro",
+        "postcode": "3780-294",
+        "latitude": "40.454987",
+        "longitude": "-8.453494",
+        "latlon": "40.454987 -8.453494",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | BP Pulse",
+        "stations": [
+            {
+                "station_id": "FCT-AND-00036",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "898",
+                        "evse_id": "PT*FCT*E*AND*00036*02",
+                        "connectors": [
+                            {
+                                "connector_type": "chademo",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "80000.0",
+                                "voltage": "500.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "899",
+                        "evse_id": "PT*FCT*E*AND*00036*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "900",
+                        "evse_id": "PT*FCT*E*AND*00036*03",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "300000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-CBR-00173": {
+        "name": "Coimbra - Eiras - Retail Park #6",
+        "lastUpdated": "2026-12-21T12:32:59.624Z",
+        "city": "Coimbra",
+        "street": "Retail Park",
+        "postcode": "3020-497",
+        "latitude": "40.25229",
+        "longitude": "-8.43035",
+        "latlon": "40.25229 -8.43035",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | BP Pulse",
+        "stations": [
+            {
+                "station_id": "FCT-CBR-00173",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "911",
+                        "evse_id": "PT*FCT*E397*1",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "912",
+                        "evse_id": "PT*FCT*E*CBR*00173*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-MOBI-LSB-02454": {
+        "name": "Amoreiras Square - Lisboa",
+        "lastUpdated": "2026-12-22T02:59:27.319Z",
+        "city": "Lisboa",
+        "street": "Rua Carlos Alberto da Mota Pinto, n.º17",
+        "postcode": "1250-252",
+        "latitude": "38.721367",
+        "longitude": "-9.1611",
+        "latlon": "38.721367 -9.1611",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-MOBI-LSB-02454",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MOBI-LSB-02454-01",
+                        "evse_id": "PT*HRZ*E*MOBI*LSB*02454*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode2AC1p",
+                                "connector_format": "cableMode3",
+                                "max_power": "7400.0",
+                                "voltage": "230.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00062": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T02:59:20.482Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00062",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00062-01",
+                        "evse_id": "PT*HRZ*E*ODV*00062*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00062-02",
+                        "evse_id": "PT*HRZ*E*ODV*00062*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00063": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T02:58:20.907Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00063",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00063-01",
+                        "evse_id": "PT*HRZ*E*ODV*00063*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00063-02",
+                        "evse_id": "PT*HRZ*E*ODV*00063*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00064": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T03:00:00.948Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00064",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00064-01",
+                        "evse_id": "PT*HRZ*E*ODV*00064*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00064-02",
+                        "evse_id": "PT*HRZ*E*ODV*00064*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00065": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T02:58:16.912Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00065",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00065-01",
+                        "evse_id": "PT*HRZ*E*ODV*00065*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00065-02",
+                        "evse_id": "PT*HRZ*E*ODV*00065*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00067": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T02:58:46.853Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00067",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00067-01",
+                        "evse_id": "PT*HRZ*E*ODV*00067*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00067-02",
+                        "evse_id": "PT*HRZ*E*ODV*00067*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00067-03",
+                        "evse_id": "PT*HRZ*E*ODV*00067*03",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00067-04",
+                        "evse_id": "PT*HRZ*E*ODV*00067*04",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-ODV-00068": {
+        "name": "Strada Outlet",
+        "lastUpdated": "2026-12-22T02:58:16.950Z",
+        "city": "Odivelas",
+        "street": "Casal do Troca, Estr. da Paiã Lisboa",
+        "postcode": "2675-626",
+        "latitude": "38.782722",
+        "longitude": "-9.192186",
+        "latlon": "38.782722 -9.192186",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-ODV-00068",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ODV-00068-01",
+                        "evse_id": "PT*HRZ*E*ODV*00068*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00068-02",
+                        "evse_id": "PT*HRZ*E*ODV*00068*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "300.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00068-03",
+                        "evse_id": "PT*HRZ*E*ODV*00068*03",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ODV-00068-04",
+                        "evse_id": "PT*HRZ*E*ODV*00068*04",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "200000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-VGS-00013": {
+        "name": "Quinta do Eden",
+        "lastUpdated": "2026-12-22T02:58:29.946Z",
+        "city": "Vagos",
+        "street": "EN 109 - CALVÃO",
+        "postcode": "3840-061",
+        "latitude": "40.459213",
+        "longitude": "-8.7015915",
+        "latlon": "40.459213 -8.7015915",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-VGS-00013",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "VGS-00013-01",
+                        "evse_id": "PT*HRZ*E*VGS*00013*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "160000.0",
+                                "voltage": "800.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "VGS-00013-02",
+                        "evse_id": "PT*HRZ*E*VGS*00013*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "160000.0",
+                                "voltage": "800.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "HRZ-VGS-00014": {
+        "name": "Quinta do Eden",
+        "lastUpdated": "2026-12-22T02:58:39.902Z",
+        "city": "Vagos",
+        "street": "EN 109 - CALVÃO",
+        "postcode": "3840-061",
+        "latitude": "40.459213",
+        "longitude": "-8.7015915",
+        "latlon": "40.459213 -8.7015915",
+        "opc": "HORZ",
+        "opc_name": "Powerdot, S.A",
+        "stations": [
+            {
+                "station_id": "HRZ-VGS-00014",
+                "payment": [
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "VGS-00014-01",
+                        "evse_id": "PT*HRZ*E*VGS*00014*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "160000.0",
+                                "voltage": "800.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "VGS-00014-02",
+                        "evse_id": "PT*HRZ*E*VGS*00014*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "160000.0",
+                                "voltage": "800.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-ALM-00111": {
+        "name": "ALM-00111",
+        "lastUpdated": "2026-12-22T02:59:52.314Z",
+        "city": "Almada",
+        "street": " PRACA 9 DE JULHO 9930 VE COSTA DA CAPARICA 2",
+        "postcode": "2825-380",
+        "latitude": "38.644093",
+        "longitude": "-9.23198",
+        "latlon": "38.644093 -9.23198",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-ALM-00111",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "ALM-00111-01",
+                        "evse_id": "PT*MOT*E*ALM*00111*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "375.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "ALM-00111-02",
+                        "evse_id": "PT*MOT*E*ALM*00111*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "375.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-LRS-00168": {
+        "name": "LRS-00168",
+        "lastUpdated": "2026-12-22T02:58:27.838Z",
+        "city": "Loures",
+        "street": "Rua Alexandre ONeill, 2685-311 Prior Velho",
+        "postcode": "2685-311",
+        "latitude": "38.793232",
+        "longitude": "-9.119747",
+        "latlon": "38.793232 -9.119747",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-LRS-00168",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRS-00168-01",
+                        "evse_id": "PT*MOT*E*LRS*00168*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRS-00168-02",
+                        "evse_id": "PT*MOT*E*LRS*00168*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-LRS-00183": {
+        "name": "LRS-00183",
+        "lastUpdated": "2026-12-22T02:59:21.515Z",
+        "city": "Loures",
+        "street": "R. Beatriz Costa Loures, Lisboa",
+        "postcode": "2670-000",
+        "latitude": "38.84264",
+        "longitude": "-9.197556",
+        "latlon": "38.84264 -9.197556",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-LRS-00183",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "pinpad",
+                    "rfid",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRS-00183-01",
+                        "evse_id": "PT*MOT*E*LRS*00183*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRS-00183-02",
+                        "evse_id": "PT*MOT*E*LRS*00183*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-LRS-00192": {
+        "name": "LRS-00192",
+        "lastUpdated": "2026-12-22T02:58:59.027Z",
+        "city": "Loures",
+        "street": "R. Rómulo de Carvalho Santo António dos Caval",
+        "postcode": "2660-000",
+        "latitude": "38.819305",
+        "longitude": "-9.166861",
+        "latlon": "38.819305 -9.166861",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-LRS-00192",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "LRS-00192-01",
+                        "evse_id": "PT*MOT*E*LRS*00192*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "LRS-00192-02",
+                        "evse_id": "PT*MOT*E*LRS*00192*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2",
+                                "charging_mode": "mode3AC3p",
+                                "connector_format": "socket",
+                                "max_power": "22000.0",
+                                "voltage": "400.0",
+                                "max_current": "32.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-MFR-00065": {
+        "name": "MFR-00065",
+        "lastUpdated": "2026-12-22T02:58:58.703Z",
+        "city": "Mafra",
+        "street": "R. A. V. Valadas, Qta. Pevides",
+        "postcode": "2640-402",
+        "latitude": "38.944084",
+        "longitude": "-9.351747",
+        "latlon": "38.944084 -9.351747",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-MFR-00065",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "pinpad",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "MFR-00065-01",
+                        "evse_id": "PT*MOT*E*MFR*00065*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "MFR-00065-02",
+                        "evse_id": "PT*MOT*E*MFR*00065*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "150000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-TVD-00055": {
+        "name": "TVD-00055",
+        "lastUpdated": "2026-12-22T02:59:08.442Z",
+        "city": "Torres Vedras",
+        "street": "R. Comércio 35,  A dos Cunhados",
+        "postcode": "2560-046",
+        "latitude": "39.145428",
+        "longitude": "-9.360477",
+        "latlon": "39.145428 -9.360477",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-TVD-00055",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "TVD-00055-01",
+                        "evse_id": "PT*MOT*E*TVD*00055*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "90000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "TVD-00055-02",
+                        "evse_id": "PT*MOT*E*TVD*00055*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "90000.0",
+                                "voltage": "1000.0",
+                                "max_current": "250.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "MOT-TVD-00071": {
+        "name": "TVD-00071",
+        "lastUpdated": "2026-12-22T02:58:41.371Z",
+        "city": "Torres Vedras",
+        "street": "R. Vítor Cesário da Fonseca",
+        "postcode": "2560-689",
+        "latitude": "39.093098",
+        "longitude": "-9.264",
+        "latlon": "39.093098 -9.264",
+        "opc": "MOTA",
+        "opc_name": "Mota-Engil Renewing",
+        "stations": [
+            {
+                "station_id": "MOT-TVD-00071",
+                "payment": [
+                    "nfc",
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "TVD-00071-01",
+                        "evse_id": "PT*MOT*E*TVD*00071*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "60000.0",
+                                "voltage": "1000.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "TVD-00071-02",
+                        "evse_id": "PT*MOT*E*TVD*00071*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "60000.0",
+                                "voltage": "1000.0",
+                                "max_current": "200.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+Removidos:
+[
+    "GLP-NIS-90001",
+    "PRI-VIS-00003"
+]
+Modificados:
+{
+    "CNT-0001PL0014": {
+        "city": {
+            "old": "N§A",
+            "new": "Matosinhos"
+        }
+    },
+    "CNT-0261PL0001": {
+        "postcode": {
+            "old": null,
+            "new": "3720-256"
+        },
+        "street": {
+            "old": "N§A",
+            "new": "Avenida Ferreira de Castro 3720"
+        },
+        "city": {
+            "old": "N§A",
+            "new": "Oliveira de Azeméis"
+        }
+    },
+    "CNT-0261PR0002": {
+        "postcode": {
+            "old": null,
+            "new": "3720-256"
+        },
+        "street": {
+            "old": "N§A",
+            "new": "Avenida Ferreira de Castro 3720"
+        },
+        "city": {
+            "old": "N§A",
+            "new": "Oliveira de Azeméis"
+        }
+    },
+    "CNT-0319PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "Rua João de Barros 265"
+        }
+    },
+    "CNT-0319PR0002": {
+        "street": {
+            "old": "N§A",
+            "new": "Rua João de Barros 265"
+        }
+    },
+    "CNT-1055PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "R. de Lousada"
+        },
+        "city": {
+            "old": "Régua",
+            "new": "Peso da Régua"
+        }
+    },
+    "CNT-1055PR0002": {
+        "street": {
+            "old": "R. de Lousada Quinta dos Montes",
+            "new": "R. de Lousada"
+        },
+        "city": {
+            "old": "Régua",
+            "new": "Peso da Régua"
+        }
+    },
+    "CNT-1505PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "Rua Dr. Gaspar Rebelo"
+        }
+    },
+    "CNT-1618PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "Rua da Laje Heralda"
+        },
+        "city": {
+            "old": "Alcains",
+            "new": "Castelo Branco"
+        }
+    },
+    "CNT-1691PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "Estrada Nacional 116-4 "
+        },
+        "city": {
+            "old": "Bucelas",
+            "new": "Lisboa"
+        }
+    },
+    "CNT-1691PR0002": {
+        "street": {
+            "old": "N§A",
+            "new": "Estrada Nacional 116-4 "
+        },
+        "city": {
+            "old": "Bucelas",
+            "new": "Lisboa"
+        }
+    },
+    "CNT-1704PL0001": {
+        "street": {
+            "old": "Parque Coberto - Piso -1",
+            "new": "Rua Ponte da Pedra 240-302"
+        },
+        "city": {
+            "old": "Leça do Balio",
+            "new": "Matosinhos"
+        }
+    },
+    "CNT-1704PR0002": {
+        "street": {
+            "old": "Parque Coberto - Piso -1",
+            "new": "Rua Ponte da Pedra 240-302"
+        },
+        "city": {
+            "old": "Leça do Balio",
+            "new": "Matosinhos"
+        }
+    },
+    "CNT-1704PR0003": {
+        "street": {
+            "old": "N§A",
+            "new": "Rua Ponte da Pedra 240-302"
+        },
+        "city": {
+            "old": "Leça do Balio",
+            "new": "Matosinhos"
+        }
+    },
+    "CNT-1704PR0004": {
+        "street": {
+            "old": "Parque Coberto - Piso -1",
+            "new": "Rua Ponte da Pedra 240-302"
+        },
+        "city": {
+            "old": "Leça do Balio",
+            "new": "Matosinhos"
+        }
+    },
+    "CNT-1943PL0001": {
+        "postcode": {
+            "old": null,
+            "new": "4560-232"
+        },
+        "street": {
+            "old": "N§A",
+            "new": "Rua da Capela de Chãos"
+        }
+    },
+    "CNT-1943PR0002": {
+        "postcode": {
+            "old": null,
+            "new": "4560-232"
+        },
+        "street": {
+            "old": "N§A",
+            "new": "Rua da Capela de Chãos"
+        }
+    },
+    "CNT-2608PL0001": {
+        "street": {
+            "old": "N§A",
+            "new": "Tv. Dom Duarte"
+        },
+        "city": {
+            "old": "Gafanha da Nazaré",
+            "new": "Aveiro"
+        }
+    },
+    "CNT-2608PR0002": {
+        "city": {
+            "old": "Gafanha da Nazaré",
+            "new": "Aveiro"
+        }
+    },
+    "EDP-BJA-00068": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-CTM-00012": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-FLG-00006": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "200.0",
+                                    "new": "250.0"
+                                },
+                                "max_power": {
+                                    "old": "90000.0",
+                                    "new": "120000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-LLE-00255": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-MTA-00027": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-PLM-00073": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-PRT-00074": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "connector_type": {
+                                    "old": "iec62196T2COMBO",
+                                    "new": "chademo"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-PTM-00063": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "11.0",
+                                    "new": "32.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "11.0",
+                                    "new": "32.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-SNT-00227": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-SNT-00231": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-STB-00120": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "120.0",
+                                    "new": "200.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-VCT-00028": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "200.0",
+                                    "new": "250.0"
+                                },
+                                "max_power": {
+                                    "old": "90000.0",
+                                    "new": "120000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "125.0",
+                                    "new": "250.0"
+                                },
+                                "max_power": {
+                                    "old": "60000.0",
+                                    "new": "120000.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                },
+                                "connector_type": {
+                                    "old": "chademo",
+                                    "new": "iec62196T2COMBO"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "EDP-VFX-00022": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "200.0",
+                                    "new": "250.0"
+                                },
+                                "max_power": {
+                                    "old": "90000.0",
+                                    "new": "120000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "125.0",
+                                    "new": "250.0"
+                                },
+                                "max_power": {
+                                    "old": "60000.0",
+                                    "new": "120000.0"
+                                },
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "1000.0"
+                                },
+                                "connector_type": {
+                                    "old": "chademo",
+                                    "new": "iec62196T2COMBO"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLG-ACH-00003": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_power": {
+                                    "old": "43000.0",
+                                    "new": "50000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_power": {
+                                    "old": "43000.0",
+                                    "new": "50000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLG-AVR-00039": {
+        "opc_name": {
+            "old": "Galpgeste",
+            "new": "Galp Gest"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLG-AVR-00040": {
+        "opc_name": {
+            "old": "Galpgeste",
+            "new": "Galp Gest"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "500.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLG-MGL-00006": {
+        "opc_name": {
+            "old": "Galpgeste",
+            "new": "Galp Gest"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLG-VCT-00024": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "2": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "63.0",
+                                    "new": "32.0"
+                                },
+                                "max_power": {
+                                    "old": "43000.0",
+                                    "new": "22000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-ACB-00039": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-ACN-00012": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-ALM-90027": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "240.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "240.0",
+                                    "new": "400.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-BRG-00038": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-BRG-00039": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-EPS-00020": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-EPS-00023": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-EPS-00025": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-EVR-80003": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode2AC1p",
+                                    "new": "mode3AC3p"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode2AC1p",
+                                    "new": "mode3AC3p"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LLE-00234": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LLE-00236": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LSB-00467": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "195.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "195.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-LSB-00655": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "2": {
+                        "connectors": {
+                            "0": {
+                                "max_power": {
+                                    "old": "50000.0",
+                                    "new": "43000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-MCN-00020": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "2": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-PNF-00024": {
+        "opc_name": {
+            "old": "Galp Power OPC",
+            "new": "Galp Power"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "550.0",
+                                    "new": "950.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-SLV-00033": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-SNT-00204": {
+        "opc_name": {
+            "old": "Galp Power",
+            "new": "Galp Power OPC"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "500.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-SXL-00030": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "90.0",
+                                    "new": "200.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-SXL-00060": {
+        "latitude": {
+            "old": "38.602528",
+            "new": "38.60253"
+        },
+        "longitude": {
+            "old": "-9.061348",
+            "new": "-9.06122"
+        },
+        "latlon": {
+            "old": "38.602528 -9.061348",
+            "new": "38.60253 -9.06122"
+        }
+    },
+    "GLP-VCT-90002": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode3AC3p",
+                                    "new": "mode2AC1p"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode3AC3p",
+                                    "new": "mode2AC1p"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFR-00075": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_power": {
+                                    "old": "49000.0",
+                                    "new": "50000.0"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_power": {
+                                    "old": "49000.0",
+                                    "new": "50000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VFR-00097": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode2AC1p",
+                                    "new": "mode3AC3p"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VIS-00060": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "connector_format": {
+                                    "old": "socket",
+                                    "new": "cableMode3"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VIZ-00015": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode2AC1p",
+                                    "new": "mode3AC3p"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VNG-00199": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode4DC",
+                                    "new": "mode3AC3p"
+                                },
+                                "max_current": {
+                                    "old": "125.0",
+                                    "new": "32.0"
+                                },
+                                "max_power": {
+                                    "old": "50000.0",
+                                    "new": "22000.0"
+                                },
+                                "connector_type": {
+                                    "old": "iec62196T2COMBO",
+                                    "new": "iec62196T2"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "connector_type": {
+                                    "old": "chademo",
+                                    "new": "iec62196T2COMBO"
+                                }
+                            }
+                        }
+                    },
+                    "2": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode3AC3p",
+                                    "new": "mode4DC"
+                                },
+                                "max_current": {
+                                    "old": "32.0",
+                                    "new": "125.0"
+                                },
+                                "max_power": {
+                                    "old": "22000.0",
+                                    "new": "50000.0"
+                                },
+                                "connector_type": {
+                                    "old": "iec62196T2",
+                                    "new": "chademo"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "GLP-VNG-90010": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "charging_mode": {
+                                    "old": "mode3AC3p",
+                                    "new": "mode2AC1p"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "HLX-STB-00014": {
+        "name": {
+            "old": "STB-00014",
+            "new": "Leroy Merlin Setúbal"
+        }
+    },
+    "MLT-AMD-00047": {
+        "opc_name": {
+            "old": "Galp | Mobiletric",
+            "new": "Mobiletric"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "connector_format": {
+                                    "old": "cableMode3",
+                                    "new": "socket"
+                                }
+                            }
+                        }
+                    },
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "connector_format": {
+                                    "old": "cableMode3",
+                                    "new": "socket"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "MLT-LSB-00296": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "16.0",
+                                    "new": "32.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "MLT-LSB-00351": {
+        "stations": {
+            "0": {
+                "evses": {
+                    "1": {
+                        "connectors": {
+                            "0": {
+                                "max_current": {
+                                    "old": "200.0",
+                                    "new": "120.0"
+                                },
+                                "max_power": {
+                                    "old": "100000.0",
+                                    "new": "50000.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "MLT-TVD-00017": {
+        "opc_name": {
+            "old": "Galp | Mobiletric",
+            "new": "Mobiletric"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "MLT-TVD-00018": {
+        "opc_name": {
+            "old": "Galp | Mobiletric",
+            "new": "Mobiletric"
+        },
+        "stations": {
+            "0": {
+                "evses": {
+                    "0": {
+                        "connectors": {
+                            "0": {
+                                "voltage": {
+                                    "old": "400.0",
+                                    "new": "240.0"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
