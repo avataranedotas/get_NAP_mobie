@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-25T07:10:27Z",
-    "timestamp_areas_base": "2026-12-25T04:11:52Z",
+    "timestamp_osm_base": "2026-12-25T19:09:05Z",
+    "timestamp_areas_base": "2026-12-25T17:39:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -77158,9 +77158,9 @@
     "brand:wikidata": "Q135275372",
     "capacity": "2",
     "charge_point:output": "200 kW",
+    "disused:man_made": "charge_point",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
-    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -84884,9 +84884,9 @@
     "brand:wikidata": "Q135275372",
     "capacity": "2",
     "charge_point:output": "93 kW",
+    "disused:man_made": "charge_point",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
-    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -412239,8 +412239,8 @@
     "brand": "edp Charge",
     "brand:wikidata": "Q1341222",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
     "model": "Jupiter V3",
@@ -442083,8 +442083,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "120 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
     "network": "Mobi.E",
@@ -442387,12 +442387,12 @@
   "lon": -9.3373099,
   "tags": {
     "access": "customers",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "KLC",
     "brand:wikidata": "Q127504745",
     "capacity": "1",
-    "construction:amenity": "charging_station",
     "email": "apoio.cliente@kmlowcost.com",
     "fee": "yes",
     "fixme": "Verificar se o acesso é público",
@@ -444937,12 +444937,12 @@
   "lon": -9.0719355,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Atlante",
     "brand:wikidata": "Q126913632",
     "capacity": "2",
-    "construction:amenity": "charging_station",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -445202,6 +445202,324 @@
     "motorcar": "yes",
     "opening_hours": "24/7",
     "parking:fee": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239555,
+  "lat": 40.0119845,
+  "lon": -8.5997467,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00051",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00051*01;PT*GLP*EPBL*00051*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239556,
+  "lat": 40.0119419,
+  "lon": -8.5997615,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00050",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00050*01;PT*GLP*EPBL*00050*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239567,
+  "lat": 40.0119041,
+  "lon": -8.5997995,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00049",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00049*01;PT*GLP*EPBL*00049*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239572,
+  "lat": 40.0146467,
+  "lon": -8.6004641,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00054",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00054*01;PT*GLP*EPBL*00054*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239573,
+  "lat": 40.0146048,
+  "lon": -8.6004831,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00053",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00053*01;PT*GLP*EPBL*00053*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521239574,
+  "lat": 40.0146812,
+  "lon": -8.6004184,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Galp electric",
+    "brand:wikidata": "Q135275372",
+    "capacity": "2",
+    "charge_point:output": "400 kW",
+    "construction:man_made": "charge_point",
+    "email": "veiculoeletrico@galp.com",
+    "fee": "yes",
+    "manufacturer": "Siemens",
+    "maxstay": "unlimited",
+    "model": "SICHARGE D 400",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Galp Power",
+    "operator:wikidata": "Q135275372",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 249 249",
+    "ref": "PBL-00052",
+    "ref:EU:EVSE": "PT*GLP*EPBL*00052*01;PT*GLP*EPBL*00052*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "400 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.galp.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521287928,
+  "lat": 37.0866764,
+  "lon": -8.2705090,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Prio",
+    "brand:wikidata": "Q62530421",
+    "capacity": "2",
+    "charge_point:output": "60 kW",
+    "construction:man_made": "charge_point",
+    "email": "electric@prioenergy.com",
+    "fee": "yes",
+    "manufacturer": "Hellonext",
+    "maxstay": "unlimited",
+    "model": "H2 60",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Prio.E",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 100 303",
+    "ref": "ABF-00207",
+    "ref:EU:EVSE": "PT*PRI*E*ABF*00207*01;PT*PRI*E*ABF*00207*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "150",
+    "socket:type2_combo:output": "60 kW",
+    "socket:type2_combo:voltage": "950",
+    "website": "https://www.prio.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14521287929,
+  "lat": 37.0867322,
+  "lon": -8.2705399,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Prio",
+    "brand:wikidata": "Q62530421",
+    "capacity": "2",
+    "charge_point:output": "150 kW",
+    "construction:man_made": "charge_point",
+    "email": "electric@prioenergy.com",
+    "fee": "yes",
+    "manufacturer": "Hellonext",
+    "maxstay": "unlimited",
+    "model": "H2 150",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Prio.E",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 100 303",
+    "ref": "ABF-00208",
+    "ref:EU:EVSE": "PT*PRI*E*ABF*00208*01;PT*PRI*E*ABF*00208*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "300",
+    "socket:type2_combo:output": "150 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://www.prio.pt/"
   }
 },
 {
@@ -476091,9 +476409,12 @@
   "type": "way",
   "id": 1447959690,
   "nodes": [
-    13285186485,
+    14521239559,
+    14521239560,
+    14521239557,
     13285186480,
-    13527325245,
+    14521239568,
+    14521239571,
     13527325242,
     13527325243,
     13285186481,
@@ -476101,27 +476422,29 @@
     13527325252,
     13527325241,
     13527325244,
-    13285186485
+    13285186485,
+    14521239558,
+    14521239559
   ],
   "tags": {
     "access": "yes",
     "amenity": "charging_station",
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
-    "capacity": "12",
+    "capacity": "18",
     "charging_station:output": "2400 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "PBL-00029…34",
+    "name": "PBL-00029…34/49…51",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
     "phone": "+351 800 249 249",
-    "ref": "PBL-00029;PBL-00030;PBL-00031;PBL-00032;PBL-00033;PBL-00034",
+    "ref": "PBL-00029;PBL-00030;PBL-00031;PBL-00032;PBL-00033;PBL-00034;PBL-00049;PBL-00050;PBL-00051",
     "website": "https://www.galp.com/"
   }
 },
@@ -478201,8 +478524,8 @@
     13310906637,
     13310906638,
     11285175797,
-    13310906641,
-    13310906640,
+    11285175798,
+    11285175793,
     11285175794
   ],
   "tags": {
@@ -488343,8 +488666,12 @@
   "id": 1474547235,
   "nodes": [
     13527325209,
-    13527325210,
-    13527325219,
+    14521239580,
+    14521239576,
+    14521239577,
+    14521239575,
+    14521239587,
+    14521239586,
     13527325206,
     13527325207,
     13527325211,
@@ -488359,20 +488686,20 @@
     "amenity": "charging_station",
     "brand": "Galp electric",
     "brand:wikidata": "Q135275372",
-    "capacity": "12",
+    "capacity": "18",
     "charging_station:output": "2400 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "PBL-00035…40",
+    "name": "PBL-00035…40/52…54",
     "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
     "phone": "+351 800 249 249",
-    "ref": "PBL-00035;PBL-00036;PBL-00037;PBL-00038;PBL-00039;PBL-00040",
+    "ref": "PBL-00035;PBL-00036;PBL-00037;PBL-00038;PBL-00039;PBL-00040;PBL-00052;PBL-00053;PBL-00054",
     "website": "https://www.galp.com/"
   }
 },
@@ -508914,6 +509241,36 @@
   }
 },
 {
+  "type": "way",
+  "id": 1597527000,
+  "nodes": [
+    14521287934,
+    14521287932,
+    14521287927,
+    14521287926,
+    14521287934
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Prio",
+    "brand:wikidata": "Q62530421",
+    "capacity": "4",
+    "email": "electric@prioenergy.com",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "ABF-00207/208",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Prio.E",
+    "parking:fee": "no",
+    "phone": "+351 800 100 303",
+    "ref": "ABF-00207;ABF-00208",
+    "website": "https://www.prio.pt/"
+  }
+},
+{
   "type": "node",
   "id": 13788249400,
   "lat": 39.0737779,
@@ -511804,6 +512161,30 @@
   "id": 12300370900,
   "lat": 37.0856630,
   "lon": -8.2663254
+},
+{
+  "type": "node",
+  "id": 14521287926,
+  "lat": 37.0866470,
+  "lon": -8.2704962
+},
+{
+  "type": "node",
+  "id": 14521287927,
+  "lat": 37.0867594,
+  "lon": -8.2705582
+},
+{
+  "type": "node",
+  "id": 14521287932,
+  "lat": 37.0867870,
+  "lon": -8.2704794
+},
+{
+  "type": "node",
+  "id": 14521287934,
+  "lat": 37.0866747,
+  "lon": -8.2704174
 },
 {
   "type": "node",
@@ -538273,15 +538654,27 @@
 },
 {
   "type": "node",
+  "id": 11285175793,
+  "lat": 39.5876666,
+  "lon": -9.0735233
+},
+{
+  "type": "node",
   "id": 11285175794,
-  "lat": 39.5876384,
-  "lon": -9.0735261
+  "lat": 39.5876366,
+  "lon": -9.0735227
 },
 {
   "type": "node",
   "id": 11285175797,
   "lat": 39.5877849,
   "lon": -9.0737802
+},
+{
+  "type": "node",
+  "id": 11285175798,
+  "lat": 39.5878069,
+  "lon": -9.0737589
 },
 {
   "type": "node",
@@ -538306,18 +538699,6 @@
   "id": 13310906638,
   "lat": 39.5877585,
   "lon": -9.0737344
-},
-{
-  "type": "node",
-  "id": 13310906640,
-  "lat": 39.5876764,
-  "lon": -9.0735330
-},
-{
-  "type": "node",
-  "id": 13310906641,
-  "lat": 39.5878069,
-  "lon": -9.0737589
 },
 {
   "type": "node",
@@ -544028,8 +544409,8 @@
 {
   "type": "node",
   "id": 13527325242,
-  "lat": 40.0119498,
-  "lon": -8.5999099
+  "lat": 40.0119079,
+  "lon": -8.5999249
 },
 {
   "type": "node",
@@ -544045,15 +544426,45 @@
 },
 {
   "type": "node",
-  "id": 13527325245,
-  "lat": 40.0119367,
-  "lon": -8.5998459
-},
-{
-  "type": "node",
   "id": 13527325252,
   "lat": 40.0120617,
   "lon": -8.5998707
+},
+{
+  "type": "node",
+  "id": 14521239557,
+  "lat": 40.0119202,
+  "lon": -8.5997671
+},
+{
+  "type": "node",
+  "id": 14521239558,
+  "lat": 40.0120054,
+  "lon": -8.5997371
+},
+{
+  "type": "node",
+  "id": 14521239559,
+  "lat": 40.0119939,
+  "lon": -8.5996816
+},
+{
+  "type": "node",
+  "id": 14521239560,
+  "lat": 40.0119087,
+  "lon": -8.5997116
+},
+{
+  "type": "node",
+  "id": 14521239568,
+  "lat": 40.0118826,
+  "lon": -8.5998054
+},
+{
+  "type": "node",
+  "id": 14521239571,
+  "lat": 40.0118941,
+  "lon": -8.5998609
 },
 {
   "type": "node",
@@ -544064,8 +544475,8 @@
 {
   "type": "node",
   "id": 13527325206,
-  "lat": 40.0146301,
-  "lon": -8.6003129
+  "lat": 40.0146714,
+  "lon": -8.6002939
 },
 {
   "type": "node",
@@ -544087,12 +544498,6 @@
 },
 {
   "type": "node",
-  "id": 13527325210,
-  "lat": 40.0146609,
-  "lon": -8.6004299
-},
-{
-  "type": "node",
   "id": 13527325211,
   "lat": 40.0146728,
   "lon": -8.6002324
@@ -544105,15 +544510,45 @@
 },
 {
   "type": "node",
-  "id": 13527325219,
-  "lat": 40.0146465,
-  "lon": -8.6003755
-},
-{
-  "type": "node",
   "id": 13527325240,
   "lat": 40.0145205,
   "lon": -8.6003621
+},
+{
+  "type": "node",
+  "id": 14521239575,
+  "lat": 40.0146609,
+  "lon": -8.6004301
+},
+{
+  "type": "node",
+  "id": 14521239576,
+  "lat": 40.0146824,
+  "lon": -8.6005112
+},
+{
+  "type": "node",
+  "id": 14521239577,
+  "lat": 40.0146680,
+  "lon": -8.6004568
+},
+{
+  "type": "node",
+  "id": 14521239580,
+  "lat": 40.0145990,
+  "lon": -8.6005489
+},
+{
+  "type": "node",
+  "id": 14521239586,
+  "lat": 40.0146882,
+  "lon": -8.6003566
+},
+{
+  "type": "node",
+  "id": 14521239587,
+  "lat": 40.0147026,
+  "lon": -8.6004110
 },
 {
   "type": "node",
