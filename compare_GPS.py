@@ -2,6 +2,8 @@ import json
 import urllib.request
 from pathlib import Path
 import csv
+import time
+import urllib.error
 
 from math import radians, sin, cos, sqrt, atan2
 
@@ -12,11 +14,53 @@ LATEST_FILE = Path("LATEST_static_filtered.json")
 
 EARTH_RADIUS = 6371000.0  # metros
 
-def download_todos():
-    """Descarrega o ficheiro Todos.json."""
+
+
+
+def download_todos(retries: int = 5, base_delay: float = 3.0) -> None:
+    """Descarrega o ficheiro Todos.json com retry e validação básica."""
     print("Downloading Todos.json...")
-    urllib.request.urlretrieve(TODOS_URL, TODOS_FILE)
-    print("Done.\n")
+    tmp_file = TODOS_FILE.with_suffix(".json.tmp")
+    req = urllib.request.Request(
+        TODOS_URL,
+        headers={
+            "User-Agent": "get_NAP_mobie/1.0",
+            "Accept": "application/json",
+        },
+    )
+
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                payload = resp.read()
+
+            # Garante que o corpo é JSON válido antes de substituir TODOS_FILE
+            parsed = json.loads(payload.decode("utf-8"))
+            if not isinstance(parsed, dict) or "elements" not in parsed:
+                raise ValueError("Estrutura inesperada em Todos.json")
+
+            tmp_file.write_bytes(payload)
+            tmp_file.replace(TODOS_FILE)
+            print("Done.\n")
+            return
+        except urllib.error.HTTPError as exc:
+            if exc.code in (429, 500, 502, 503, 504) and attempt < retries:
+                wait = base_delay * (2 ** (attempt - 1))
+                print(f"HTTP {exc.code} (tentativa {attempt}/{retries}); a aguardar {wait:.1f}s...")
+                time.sleep(wait)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError) as exc:
+            if attempt < retries:
+                wait = base_delay * (2 ** (attempt - 1))
+                print(f"Falha {exc} (tentativa {attempt}/{retries}); a aguardar {wait:.1f}s...")
+                time.sleep(wait)
+                continue
+            raise
+        finally:
+            if tmp_file.exists():
+                tmp_file.unlink(missing_ok=True)
+
 
 
 def load_nap():
