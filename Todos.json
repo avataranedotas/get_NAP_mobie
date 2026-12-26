@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-25T19:09:05Z",
-    "timestamp_areas_base": "2026-12-25T17:39:36Z",
+    "timestamp_osm_base": "2026-12-26T06:51:07Z",
+    "timestamp_areas_base": "2026-12-26T06:16:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -109273,43 +109273,6 @@
 },
 {
   "type": "node",
-  "id": 10075901096,
-  "lat": 40.1673594,
-  "lon": -8.8365291,
-  "tags": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "2",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "man_made": "charge_point",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 180 292",
-    "ref": "FIG-00017",
-    "ref:EU:EVSE": "PT*HRZ*E*FIG*00017*01;PT*HRZ*E*FIG*00017*02",
-    "socket:type2_combo": "2",
-    "socket:type2_combo:current": "200",
-    "socket:type2_combo:output": "100 kW",
-    "socket:type2_combo:voltage": "500",
-    "website": "https://powerdot.eu/"
-  }
-},
-{
-  "type": "node",
   "id": 10075901097,
   "lat": 37.1276681,
   "lon": -8.2803793,
@@ -156897,12 +156860,12 @@
   "lon": -7.2982841,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "High Green Power",
     "capacity": "1",
-    "disused:amenity": "charging_station",
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
@@ -325148,9 +325111,9 @@
 },
 {
   "type": "node",
-  "id": 13184932085,
-  "lat": 40.1672958,
-  "lon": -8.8365262,
+  "id": 13184932095,
+  "lat": 40.1672944,
+  "lon": -8.8365316,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -325181,6 +325144,43 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
+    "socket:type2_combo:current": "200",
+    "socket:type2_combo:output": "100 kW",
+    "socket:type2_combo:voltage": "500",
+    "website": "https://powerdot.eu/"
+  }
+},
+{
+  "type": "node",
+  "id": 13184932097,
+  "lat": 40.1673581,
+  "lon": -8.8365376,
+  "tags": {
+    "access": "yes",
+    "authentication:app": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Powerdot",
+    "brand:wikidata": "Q123574541",
+    "capacity": "2",
+    "email": "ajuda@powerdot.pt",
+    "fee": "yes",
+    "man_made": "charge_point",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Powerdot",
+    "operator:wikidata": "Q123574541",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "no",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 180 292",
+    "ref": "FIG-00017",
+    "ref:EU:EVSE": "PT*HRZ*E*FIG*00017*01;PT*HRZ*E*FIG*00017*02",
+    "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "500",
@@ -409472,9 +409472,9 @@
     "brand": "REMO",
     "capacity": "2",
     "charge_point:output": "200 kW",
-    "construction:man_made": "charge_point",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Kempower",
     "maxstay": "unlimited",
     "model": "Satellite",
@@ -412198,8 +412198,8 @@
     "brand": "edp Charge",
     "brand:wikidata": "Q1341222",
     "capacity": "2",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
     "model": "Jupiter V3",
@@ -425497,8 +425497,8 @@
     "brand:wikidata": "Q2995683",
     "capacity": "2",
     "charge_point:output": "50 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_50",
@@ -470565,6 +470565,9 @@
   "id": 1434480979,
   "nodes": [
     13184932094,
+    13184932099,
+    13184932089,
+    13184932098,
     13184932091,
     13184932087,
     13184932086,
@@ -544091,26 +544094,44 @@
 {
   "type": "node",
   "id": 13184932086,
-  "lat": 40.1673809,
-  "lon": -8.8365239
+  "lat": 40.1673794,
+  "lon": -8.8365396
 },
 {
   "type": "node",
   "id": 13184932087,
-  "lat": 40.1672744,
-  "lon": -8.8365186
+  "lat": 40.1672731,
+  "lon": -8.8365297
+},
+{
+  "type": "node",
+  "id": 13184932089,
+  "lat": 40.1673334,
+  "lon": -8.8365988
 },
 {
   "type": "node",
   "id": 13184932091,
-  "lat": 40.1672724,
-  "lon": -8.8365881
+  "lat": 40.1672697,
+  "lon": -8.8365929
 },
 {
   "type": "node",
   "id": 13184932094,
-  "lat": 40.1673788,
-  "lon": -8.8365935
+  "lat": 40.1673759,
+  "lon": -8.8366028
+},
+{
+  "type": "node",
+  "id": 13184932098,
+  "lat": 40.1673122,
+  "lon": -8.8365969
+},
+{
+  "type": "node",
+  "id": 13184932099,
+  "lat": 40.1673547,
+  "lon": -8.8366008
 },
 {
   "type": "node",
