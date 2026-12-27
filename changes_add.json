@@ -1,0 +1,108 @@
+{
+    "FCT-MTJ-00143": {
+        "name": "Montijo - Afonseiro #1",
+        "lastUpdated": "2026-12-27T00:02:16.000Z",
+        "city": "Montijo",
+        "street": "5 Rua do Laboratorio",
+        "postcode": "2870-803",
+        "latitude": "38.693974",
+        "longitude": "-8.947379",
+        "latlon": "38.693974 -8.947379",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-MTJ-00143",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "933",
+                        "evse_id": "PT*FCT*E*MTJ*00143*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "934",
+                        "evse_id": "PT*FCT*E*MTJ*00143*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "50000.0",
+                                "voltage": "1000.0",
+                                "max_current": "150.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "FCT-MTJ-00144": {
+        "name": "Montijo - Afonseiro #2",
+        "lastUpdated": "2026-12-27T00:02:16.000Z",
+        "city": "Montijo",
+        "street": "5 Rua do Laboratório",
+        "postcode": "2870-803",
+        "latitude": "38.693974",
+        "longitude": "-8.947379",
+        "latlon": "38.693974 -8.947379",
+        "opc": "FCTO",
+        "opc_name": "Iberdrola | bp pulse",
+        "stations": [
+            {
+                "station_id": "FCT-MTJ-00144",
+                "payment": [
+                    "apps",
+                    "rfid",
+                    "creditCard",
+                    "debitCard"
+                ],
+                "evses": [
+                    {
+                        "evse_code": "935",
+                        "evse_id": "PT*FCT*E*MTJ*00144*01",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "165000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    },
+                    {
+                        "evse_code": "936",
+                        "evse_id": "PT*FCT*E*MTJ*00144*02",
+                        "connectors": [
+                            {
+                                "connector_type": "iec62196T2COMBO",
+                                "charging_mode": "mode4DC",
+                                "connector_format": "cableMode3",
+                                "max_power": "165000.0",
+                                "voltage": "1000.0",
+                                "max_current": "500.0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
