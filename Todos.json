@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-30T07:27:17Z",
-    "timestamp_areas_base": "2026-12-30T07:27:17Z",
+    "timestamp_osm_base": "2026-12-30T20:00:36Z",
+    "timestamp_areas_base": "2026-12-30T20:00:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1997,9 +1997,13 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
+    "name": "GMR-00175",
     "network": "Mobi.E",
+    "old_ref": "GMR-90001",
+    "old_ref:EU:EVSE": "PT*GLP*EGMR*90001*01;PT*GLP*EGMR*90001*02",
     "opening_hours": "24/7",
     "operator": "Galp Power",
+    "operator:ref": "GLP-GMR-00175",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
     "payment:app": "yes",
@@ -2007,8 +2011,8 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
-    "ref": "GMR-90001",
-    "ref:EU:EVSE": "PT*GLP*EGMR*90001*01;PT*GLP*EGMR*90001*02",
+    "ref": "GMR-00175",
+    "ref:EU:EVSE": "PT*GLP*EGMR*00175*01;PT*GLP*EGMR*00175*02",
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
@@ -5239,8 +5243,7 @@
     "fixme": "Verificar se ainda existe",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "TND-00002",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Mobi.E",
     "parking:fee": "no",
@@ -5270,8 +5273,7 @@
     "fixme": "Verificar se ainda existe",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "TND-00001",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Mobi.E",
     "parking:fee": "no",
@@ -8672,8 +8674,7 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "VIS-00053",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "EDP",
     "operator:wikidata": "Q1341222",
@@ -12209,6 +12210,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 222 222",
     "ref": "LRS-90015",
+    "ref:EU:EVSE": "PT*EDP*ELRS*90015*1;PT*EDP*ELRS*90015*2",
     "socket:type2": "2",
     "socket:type2:current": "16",
     "socket:type2:output": "3.7 kW",
@@ -12306,39 +12308,9 @@
   "lat": 37.8794348,
   "lon": -8.1636802,
   "tags": {
-    "access": "yes",
-    "addr:city": "Aljustrel",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "2",
-    "description": "Parking grátis durante 2h",
-    "description:en": "Free parking for 2 hours",
-    "disused:amenity": "charging_station",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "indoor": "yes",
-    "location": "underground",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "AJT-00003",
-    "network": "Mobi.E",
-    "opening_hours": "07:00-21:00",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "yes",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 180 292",
-    "ref": "AJT-00003",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "7.4 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://powerdot.eu/"
+    "old_operator": "Powerdot",
+    "old_ref": "AJT-00003",
+    "removed:amenity": "charging_station"
   }
 },
 {
@@ -15988,7 +15960,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -23744,6 +23716,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 301 303",
     "ref": "AGD-00002",
+    "ref:EU:EVSE": "PT*EVC*E*AGD*00002*01;PT*EVC*E*AGD*00002*02",
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
@@ -27300,32 +27273,9 @@
   "lat": 32.7530826,
   "lon": -17.2101742,
   "tags": {
-    "access": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Factor Energia",
-    "capacity": "1",
-    "disused:amenity": "charging_station",
-    "email": "info@factorenergia.pt",
-    "fee": "yes",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "CLT-00003",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Factor Energia",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 100 013",
-    "ref": "CLT-00003",
-    "socket:type2": "1",
-    "socket:type2:current": "16",
-    "socket:type2:output": "11 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.factorenergia.pt/"
+    "old_operator": "Factor Energia",
+    "old_ref": "CLT-00003",
+    "removed:amenity": "charging_station"
   }
 },
 {
@@ -28925,6 +28875,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 180 292",
     "ref": "SNT-90025",
+    "ref:EU:EVSE": "PT*HRZ*E*SNT*90025*01;PT*HRZ*E*SNT*90025*02",
     "socket:type2": "2",
     "socket:type2:current": "16",
     "socket:type2:output": "3.7 kW",
@@ -29321,35 +29272,9 @@
   "lat": 38.7479659,
   "lon": -9.2141806,
   "tags": {
-    "access": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Prio",
-    "brand:wikidata": "Q62530421",
-    "capacity": "2",
-    "disused:amenity": "charging_station",
-    "email": "electric@prioenergy.com",
-    "fee": "yes",
-    "fixme": "Verificar se ainda existe (subterrâneo)",
-    "location": "underground",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "AMD-00002",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Prio.E",
-    "parking:fee": "yes",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 100 303",
-    "ref": "AMD-00002",
-    "socket:type2": "2",
-    "socket:type2:current": "16",
-    "socket:type2:output": "3.7 kW",
-    "socket:type2:voltage": "230",
-    "website": "https://www.prio.pt/"
+    "old_operator": "Prio.E",
+    "old_ref": "AMD-00002",
+    "removed:amenity": "charging_station"
   }
 },
 {
@@ -29405,13 +29330,13 @@
   "lon": -9.1240991,
   "tags": {
     "access": "yes",
-    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "Atlante",
     "brand:wikidata": "Q126913632",
     "capacity": "2",
+    "disused:amenity": "charging_station",
     "email": "support.portugal@atlante.energy",
     "fee": "yes",
     "manufacturer": "Efacec",
@@ -29570,10 +29495,13 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "LRS-90025",
+    "name": "LRS-00249",
     "network": "Mobi.E",
+    "old_ref": "LRS-90025",
+    "old_ref:EU:EVSE": "PT*GLP*ELRS*90025*01;PT*GLP*ELRS*90025*02",
     "opening_hours": "24/7",
     "operator": "Galp Power",
+    "operator:ref": "GLP-LRS-00249",
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
     "payment:app": "yes",
@@ -29581,12 +29509,12 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
-    "ref": "LRS-90025",
-    "ref:EU:EVSE": "PT*GLP*ELRS*90025*01;PT*GLP*ELRS*90025*02",
+    "ref": "LRS-00249",
+    "ref:EU:EVSE": "PT*GLP*ELRS*00249*01;PT*GLP*ELRS*00249*02",
     "socket:type2": "2",
-    "socket:type2:current": "16",
-    "socket:type2:output": "3.7 kW",
-    "socket:type2:voltage": "230",
+    "socket:type2:current": "32",
+    "socket:type2:output": "22 kW",
+    "socket:type2:voltage": "400",
     "website": "https://www.galp.com/"
   }
 },
@@ -30335,6 +30263,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 100 303",
     "ref": "ARV-00002",
+    "ref:EU:EVSE": "PT*PRI*E*ARV*00002*01;PT*PRI*E*ARV*00002*02",
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "7.4 kW",
@@ -30372,6 +30301,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 180 292",
     "ref": "STR-90010",
+    "ref:EU:EVSE": "PT*HRZ*E*STR*90010*01;PT*HRZ*E*STR*90010*02",
     "socket:type2": "2",
     "socket:type2:current": "16",
     "socket:type2:output": "3.7 kW",
@@ -36730,7 +36660,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E425801",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -36772,7 +36702,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E425706",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -43594,7 +43524,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "BCL-00027",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E423801",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -43636,7 +43566,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "BCL-00028",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E423701",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -55699,7 +55629,7 @@
     "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Petroassist",
     "parking:fee": "no",
@@ -55729,7 +55659,7 @@
     "man_made": "charge_point",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Petroassist",
     "parking:fee": "no",
@@ -56377,7 +56307,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ETZ-00025",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E424001",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -56418,7 +56348,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ETZ-00026",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E423901",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -60553,7 +60483,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E423501",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -60595,7 +60525,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E423601",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -63270,38 +63200,9 @@
   "lat": 40.3501834,
   "lon": -8.5868650,
   "tags": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "2",
-    "disused:man_made": "charge_point",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "fixme": "Verificar se continuam a existir",
-    "indoor": "yes",
-    "location": "underground",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 180 292",
-    "ref": "CNT-00005",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "start_date": "2021-03-21",
-    "website": "https://powerdot.eu/"
+    "old_operator": "Powerdot",
+    "old_ref": "CNT-00005",
+    "removed:man_made": "charge_point"
   }
 },
 {
@@ -65017,7 +64918,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -72031,7 +71932,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -73115,7 +73016,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -79047,7 +78948,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E434701",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -86756,6 +86657,7 @@
     "charging_station:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "fixme": "Confirmar a tensão CCS na chapa",
     "manufacturer": "Hellonext",
     "maxstay": "unlimited",
     "model": "H2 60",
@@ -86779,7 +86681,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "50 kW",
-    "socket:type2_combo:voltage": "500",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -102188,7 +102090,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00038",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E426901",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -103608,7 +103510,7 @@
     "ref": "FAR-00099",
     "ref:EU:EVSE": "PT*ATL*EFAR*00099*1;PT*ATL*EFAR*00099*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -104471,6 +104373,7 @@
     "payment:membership_card": "yes",
     "phone": "+351 800 210 432",
     "ref": "OER-00130",
+    "ref:EU:EVSE": "PT*GRN*E*OER*00130*1",
     "socket:type2": "1",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
@@ -106583,6 +106486,7 @@
   "lon": -8.7805614,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -106590,7 +106494,6 @@
     "brand:wikidata": "Q123574541",
     "capacity": "3",
     "charging_station:output": "72 kW",
-    "disused:amenity": "charging_station",
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
     "manufacturer": "Kempower",
@@ -110311,7 +110214,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -114582,7 +114485,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "90 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -116635,7 +116538,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -120818,7 +120721,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -124461,8 +124364,8 @@
 {
   "type": "node",
   "id": 10759838503,
-  "lat": 39.8877985,
-  "lon": -7.4881621,
+  "lat": 39.8878023,
+  "lon": -7.4881358,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -124491,7 +124394,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00037",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E426801",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -125733,11 +125636,7 @@
     "phone": "+351 800 296 929;+351 234 246 050",
     "ref": "LLE-00178",
     "ref:EU:EVSE": "PT*ATL*ELLE*00178*1;PT*ATL*ELLE*00178*2",
-    "socket:chademo": "1",
-    "socket:chademo:current": "120",
-    "socket:chademo:output": "50 kW",
-    "socket:chademo:voltage": "500",
-    "socket:type2_combo": "1",
+    "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
@@ -126730,10 +126629,11 @@
 {
   "type": "node",
   "id": 10809116536,
-  "lat": 41.1733662,
-  "lon": -8.5546456,
+  "lat": 41.1733167,
+  "lon": -8.5545437,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:app": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
@@ -126741,7 +126641,7 @@
     "brand:wikidata": "Q135275372",
     "capacity": "2",
     "charging_station:output": "200 kW",
-    "disused:amenity": "charging_station",
+    "covered": "yes",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
     "manufacturer": "Siemens",
@@ -126758,7 +126658,7 @@
     "operator:wikidata": "Q135275372",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 249 249",
@@ -132752,7 +132652,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -134199,9 +134099,9 @@
     "socket:chademo:output": "50 kW",
     "socket:chademo:voltage": "500",
     "socket:type2_combo": "1",
-    "socket:type2_combo:current": "200",
+    "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "180 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -136381,9 +136281,9 @@
     "ref": "VFR-00064",
     "ref:EU:EVSE": "PT*GLP*EVFR*00064*01;PT*GLP*EVFR*00064*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "200",
+    "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "180 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -136651,7 +136551,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -136672,7 +136572,9 @@
     "charging_station:output": "120 kW",
     "email": "veiculoeletrico@galp.com",
     "fee": "yes",
+    "manufacturer": "Hellonext",
     "maxstay": "unlimited",
+    "model": "H2 120",
     "motorcar": "yes",
     "name": "SJM-00018",
     "network": "Mobi.E",
@@ -136690,7 +136592,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -136881,7 +136783,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -138598,22 +138500,18 @@
 {
   "type": "node",
   "id": 11055410323,
-  "lat": 38.5406442,
-  "lon": -28.6240727,
+  "lat": 38.5406321,
+  "lon": -28.6240600,
   "tags": {
     "access": "yes",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
-    "brand": "SEGMA",
     "capacity": "2",
     "disused:amenity": "charging_station",
-    "email": "segma@segma.pt",
     "fee": "yes",
     "fixme": "Verificar se o posto ainda existe",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "HRT-?????",
-    "network": "Mobi.E",
     "opening_hours": "24/7",
     "operator": "SEGMA",
     "parking:fee": "no",
@@ -138621,13 +138519,10 @@
     "payment:cards": "no",
     "payment:cash": "no",
     "payment:membership_card": "yes",
-    "phone": "+351 296 20 22 09",
-    "ref": "HRT-?????",
     "socket:type2": "2",
     "socket:type2:current": "32",
     "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "website": "https://www.segma.pt/"
+    "socket:type2:voltage": "400"
   }
 },
 {
@@ -142483,6 +142378,7 @@
     "charge_point:output": "60 kW",
     "email": "electric@prioenergy.com",
     "fee": "yes",
+    "fixme": "Confirmar a tensão CCS na chapa",
     "man_made": "charge_point",
     "manufacturer": "Hellonext",
     "maxstay": "unlimited",
@@ -142506,7 +142402,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "125",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "500",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -147575,7 +147471,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -147894,7 +147790,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -151080,7 +150976,7 @@
     "ref": "BNV-00021",
     "ref:EU:EVSE": "PT*ATL*EBNV*00021*1;PT*ATL*EBNV*00021*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "600",
+    "socket:type2_combo:current": "500",
     "socket:type2_combo:output": "60 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -152861,6 +152757,7 @@
     "disused:man_made": "charge_point",
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
+    "fixme": "Confirmar a corrente máxima na chapa de características 250A ou 300A",
     "manufacturer": "i-charging",
     "maxstay": "unlimited",
     "model": "blueberry PLUS",
@@ -152879,7 +152776,7 @@
     "ref": "PTM-00042",
     "ref:EU:EVSE": "PT*HRZ*E*PTM*00042*01;PT*HRZ*E*PTM*00042*02",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "200 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://powerdot.eu/"
@@ -155458,7 +155355,9 @@
     "capacity": "2",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "Public Charger G2",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -158403,7 +158302,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -159758,7 +159657,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -168210,7 +168109,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -169249,7 +169148,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -170422,8 +170321,8 @@
 {
   "type": "node",
   "id": 11831693362,
-  "lat": 40.5525907,
-  "lon": -7.2484706,
+  "lat": 40.5525922,
+  "lon": -7.2484840,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -170451,7 +170350,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E477901",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -170903,7 +170802,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E434806",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -171876,7 +171775,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -171916,7 +171815,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -174047,7 +173946,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -174401,7 +174300,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -174442,7 +174341,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -174675,7 +174574,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -176649,7 +176548,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -177366,7 +177265,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -177407,7 +177306,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -177715,7 +177614,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -179014,7 +178913,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -180272,7 +180171,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "150",
     "socket:type2_combo:output": "60 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -180455,7 +180354,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -189069,7 +188968,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -193133,8 +193032,9 @@
     "location": "underground",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "SXL-00058",
-    "network": "Mobi.E",
+    "no:network": "yes",
+    "note": "Posto existe mas está abandonado",
+    "old_ref": "SXL-00058",
     "opening_hours": "08:00-21:00",
     "operator": "KLC Serviços",
     "operator:wikidata": "Q127504745",
@@ -193144,7 +193044,6 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 202 060",
-    "ref": "SXL-00058",
     "socket:chademo": "1",
     "socket:chademo:current": "120",
     "socket:chademo:output": "49 kW",
@@ -194808,7 +194707,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -195194,7 +195093,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -199625,8 +199524,8 @@
 {
   "type": "node",
   "id": 12304899497,
-  "lat": 40.5527203,
-  "lon": -7.2484636,
+  "lat": 40.5527218,
+  "lon": -7.2484770,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -199654,7 +199553,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "71;72",
     "ref:EU:EVSE": "PT*IOY*E477971;PT*IOY*E477972",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "500",
@@ -209670,7 +209569,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -209711,7 +209610,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -209752,7 +209651,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -209793,7 +209692,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -209821,6 +209720,7 @@
     "capacity": "1",
     "charge_point:output": "350 kW",
     "fee": "yes",
+    "fixme": "Verificar se aceita pagamento com cartão bancário",
     "man_made": "charge_point",
     "manufacturer": "ABB",
     "maxstay": "unlimited",
@@ -209834,7 +209734,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -209880,7 +209780,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E425702",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -209922,7 +209822,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E425703",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -209964,7 +209864,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E425704",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210006,7 +209906,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E425705",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210031,6 +209931,7 @@
     "charge_point:output": "350 kW",
     "check_date": "2026-06-28",
     "fee": "yes",
+    "fixme": "Verificar se aceita pagamento com cartão bancário",
     "man_made": "charge_point",
     "manufacturer": "ABB",
     "maxstay": "unlimited",
@@ -210048,7 +209949,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00017",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E425701",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210089,7 +209990,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E425806",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210130,7 +210031,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E425805",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210171,7 +210072,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E425804",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210212,7 +210113,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E425803",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210253,7 +210154,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ADV-00018",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E425802",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210294,7 +210195,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E434801",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210335,7 +210236,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E434802",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210376,7 +210277,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E434803",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210417,7 +210318,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E434804",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210458,7 +210359,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "PLM-00036",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E434805",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210499,7 +210400,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ETZ-00025",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E424002",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210540,7 +210441,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ETZ-00026",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E423902",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210582,7 +210483,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E423606",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210624,7 +210525,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E423605",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210666,7 +210567,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E423603",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210708,7 +210609,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E423604",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210750,7 +210651,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00115",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E423602",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210792,7 +210693,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E423504",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210834,7 +210735,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E423506",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210876,7 +210777,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E423505",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210918,7 +210819,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E423502",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210960,7 +210861,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "LRA-00116",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E423503",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -210972,8 +210873,8 @@
 {
   "type": "node",
   "id": 12460681818,
-  "lat": 39.8876817,
-  "lon": -7.4881881,
+  "lat": 39.8876897,
+  "lon": -7.4881579,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211002,7 +210903,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00037",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E426804",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211014,8 +210915,8 @@
 {
   "type": "node",
   "id": 12460681819,
-  "lat": 39.8877201,
-  "lon": -7.4881796,
+  "lat": 39.8877260,
+  "lon": -7.4881508,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211044,7 +210945,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00037",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E426803",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211056,8 +210957,8 @@
 {
   "type": "node",
   "id": 12460681820,
-  "lat": 39.8877592,
-  "lon": -7.4881708,
+  "lat": 39.8877645,
+  "lon": -7.4881432,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211086,7 +210987,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00037",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E426802",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211128,7 +211029,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00038",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E426904",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211170,7 +211071,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00038",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E426903",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211212,7 +211113,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "CTB-00038",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E426902",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211224,8 +211125,8 @@
 {
   "type": "node",
   "id": 12460808592,
-  "lat": 40.5527217,
-  "lon": -7.2484032,
+  "lat": 40.5527232,
+  "lon": -7.2484166,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211253,7 +211154,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "73;74",
     "ref:EU:EVSE": "PT*IOY*E477973;PT*IOY*E477974",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "500",
@@ -211265,8 +211166,8 @@
 {
   "type": "node",
   "id": 12460808593,
-  "lat": 40.5525935,
-  "lon": -7.2483810,
+  "lat": 40.5525950,
+  "lon": -7.2483944,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211294,7 +211195,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E477904",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211306,8 +211207,8 @@
 {
   "type": "node",
   "id": 12460808594,
-  "lat": 40.5525927,
-  "lon": -7.2484102,
+  "lat": 40.5525942,
+  "lon": -7.2484236,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211335,7 +211236,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E477903",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211347,8 +211248,8 @@
 {
   "type": "node",
   "id": 12460808595,
-  "lat": 40.5525918,
-  "lon": -7.2484440,
+  "lat": 40.5525933,
+  "lon": -7.2484574,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -211376,7 +211277,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "GRD-00034",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E477902",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211417,7 +211318,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "5",
     "ref:EU:EVSE": "PT*IOY*E434706",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211458,7 +211359,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "6",
     "ref:EU:EVSE": "PT*IOY*E434705",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211499,7 +211400,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "3",
     "ref:EU:EVSE": "PT*IOY*E434704",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211540,7 +211441,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "4",
     "ref:EU:EVSE": "PT*IOY*E434703",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211582,7 +211483,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "ALB-00019",
+    "ref": "1",
     "ref:EU:EVSE": "PT*IOY*E434702",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211624,7 +211525,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "BCL-00028",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E423702",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -211694,7 +211595,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "BCL-00027",
+    "ref": "2",
     "ref:EU:EVSE": "PT*IOY*E423802",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "500",
@@ -242350,7 +242251,7 @@
     "charging_station:output": "300 kW",
     "email": "suporte@chargingtogether.pt",
     "fee": "yes",
-    "fixme": "Verificar se aceita pagamento com cartão bancário",
+    "fixme": "Verificar se aceita pagamento com cartão bancário, confirmar a quantidade e tipo de fichas",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
     "model": "HYC_300",
@@ -264729,9 +264630,9 @@
     "brand:wikidata": "Q123574541",
     "capacity": "2",
     "charge_point:output": "320 kW",
-    "disused:man_made": "charge_point",
     "email": "ajuda@powerdot.pt",
     "fee": "yes",
+    "man_made": "charge_point",
     "manufacturer": "Starcharge",
     "maxstay": "unlimited",
     "model": "Aries Pro",
@@ -267131,7 +267032,9 @@
     "fee": "yes",
     "location": "underground",
     "man_made": "charge_point",
+    "manufacturer": "Starcharge",
     "maxstay": "unlimited",
+    "model": "Titan V3",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -267139,7 +267042,7 @@
     "operator:wikidata": "Q123574541",
     "parking:fee": "yes",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 800 180 292",
@@ -270258,7 +270161,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.repsol.pt/"
   }
 },
@@ -270300,7 +270203,7 @@
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.repsol.pt/"
   }
 },
@@ -275297,8 +275200,8 @@
 {
   "type": "node",
   "id": 12801323419,
-  "lat": 40.7807380,
-  "lon": -8.5663270,
+  "lat": 40.7807517,
+  "lon": -8.5663538,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -275322,7 +275225,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -275338,8 +275241,8 @@
 {
   "type": "node",
   "id": 12801323420,
-  "lat": 40.7806860,
-  "lon": -8.5663480,
+  "lat": 40.7806997,
+  "lon": -8.5663748,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -275350,7 +275253,7 @@
     "capacity": "2",
     "charge_point:output": "400 kW",
     "fee": "yes",
-    "fixme": "Verificar se o TPA funciona",
+    "fixme": "Verificar se aceita pagamento com cartão bancário",
     "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
@@ -275364,7 +275267,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -275380,8 +275283,8 @@
 {
   "type": "node",
   "id": 12801323421,
-  "lat": 40.7806372,
-  "lon": -8.5663676,
+  "lat": 40.7806509,
+  "lon": -8.5663944,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -275405,7 +275308,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -282773,7 +282676,9 @@
     "capacity": "2",
     "fee": "yes",
     "man_made": "charge_point",
+    "manufacturer": "Efacec",
     "maxstay": "unlimited",
+    "model": "Public Charger G2",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -294041,7 +293946,7 @@
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -294072,7 +293977,7 @@
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -294098,13 +294003,13 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "2",
-    "fee": "yes",
+    "fee": "no",
     "man_made": "charge_point",
     "manufacturer": "enelion",
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -294129,13 +294034,13 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "2",
-    "fee": "yes",
+    "fee": "no",
     "man_made": "charge_point",
     "manufacturer": "enelion",
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "yes",
@@ -294160,13 +294065,13 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "1",
-    "fee": "yes",
+    "fee": "no",
     "man_made": "charge_point",
     "manufacturer": "enelion",
     "maxstay": "unlimited",
     "model": "Wallbox",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "no",
@@ -294191,13 +294096,13 @@
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "capacity": "2",
-    "fee": "yes",
+    "fee": "no",
     "man_made": "charge_point",
     "manufacturer": "enelion",
     "maxstay": "unlimited",
     "model": "Wallbox Duo",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "GAPREI",
     "parking:fee": "no",
@@ -296039,7 +295944,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -296079,7 +295984,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "200",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -304917,38 +304822,9 @@
   "lat": 40.3502230,
   "lon": -8.5868879,
   "tags": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "2",
-    "disused:man_made": "charge_point",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "fixme": "Verificar se continuam a existir",
-    "indoor": "yes",
-    "location": "underground",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "no",
-    "payment:app": "yes",
-    "payment:cards": "no",
-    "payment:cash": "no",
-    "payment:membership_card": "yes",
-    "phone": "+351 800 180 292",
-    "ref": "CNT-00006",
-    "socket:type2": "2",
-    "socket:type2:current": "32",
-    "socket:type2:output": "22 kW",
-    "socket:type2:voltage": "400",
-    "start_date": "2021-03-21",
-    "website": "https://powerdot.eu/"
+    "old_operator": "Powerdot",
+    "old_ref": "CNT-00006",
+    "removed:man_made": "charge_point"
   }
 },
 {
@@ -306467,7 +306343,7 @@
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
     "ref": "2A",
-    "ref:EU:EVSE": "PT*TSL*E20MJ4J",
+    "ref:EU:EVSE": "PT*TSL*E20MJ4M",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -306539,7 +306415,7 @@
     "payment:membership_card": "no",
     "phone": "+351 300 527 476",
     "ref": "2C",
-    "ref:EU:EVSE": "PT*TSL*E20MJ5I",
+    "ref:EU:EVSE": "PT*TSL*E20MJ8J",
     "socket:type2_combo": "1",
     "socket:type2_combo:current": "615",
     "socket:type2_combo:output": "250 kW",
@@ -311765,19 +311641,12 @@
   "lat": 39.8874437,
   "lon": -8.8363163,
   "tags": {
-    "access": "yes",
-    "authentication:app": "yes",
-    "authentication:membership_card": "yes",
-    "authentication:none": "no",
-    "brand": "High Green Power",
-    "capacity": "1",
     "disused:amenity": "charging_station",
     "fee": "yes",
     "fixme": "Verificar se ainda existe",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "name": "LRA-00033",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "High Green Power",
     "parking:fee": "no",
@@ -317280,7 +317149,6 @@
     "capacity": "2",
     "charge_point:output": "400 kW",
     "fee": "yes",
-    "fixme": "Verificar se aceita pagamento com cartão bancário",
     "man_made": "charge_point",
     "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
@@ -339521,8 +339389,8 @@
 {
   "type": "node",
   "id": 13284001348,
-  "lat": 38.6952425,
-  "lon": -8.9469491,
+  "lat": 38.6952302,
+  "lon": -8.9469568,
   "tags": {
     "access": "yes",
     "authentication:membership_card": "yes",
@@ -339537,7 +339405,6 @@
     "maxstay": "unlimited",
     "model": "HYC_400",
     "motorcar": "yes",
-    "name": "MTJ-00125",
     "network": "Mobi.E;Ionity",
     "opening_hours": "24/7",
     "operator": "IONITY",
@@ -339549,7 +339416,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "MTJ-00125",
+    "ref": "75;76",
     "ref:EU:EVSE": "PT*IOY*E479175;PT*IOY*E479176",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "500",
@@ -339561,8 +339428,8 @@
 {
   "type": "node",
   "id": 13284001349,
-  "lat": 38.6951888,
-  "lon": -8.9469806,
+  "lat": 38.6952129,
+  "lon": -8.9470319,
   "tags": {
     "access": "yes",
     "authentication:membership_card": "yes",
@@ -339577,7 +339444,6 @@
     "maxstay": "unlimited",
     "model": "HYC_400",
     "motorcar": "yes",
-    "name": "MTJ-00125",
     "network": "Mobi.E;Ionity",
     "opening_hours": "24/7",
     "operator": "IONITY",
@@ -339589,7 +339455,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "MTJ-00125",
+    "ref": "73;74",
     "ref:EU:EVSE": "PT*IOY*E479173;PT*IOY*E479174",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "500",
@@ -339601,8 +339467,8 @@
 {
   "type": "node",
   "id": 13284001350,
-  "lat": 38.6952210,
-  "lon": -8.9470185,
+  "lat": 38.6951794,
+  "lon": -8.9469924,
   "tags": {
     "access": "yes",
     "authentication:membership_card": "yes",
@@ -339617,7 +339483,6 @@
     "maxstay": "unlimited",
     "model": "HYC_400",
     "motorcar": "yes",
-    "name": "MTJ-00125",
     "network": "Mobi.E;Ionity",
     "opening_hours": "24/7",
     "operator": "IONITY",
@@ -339629,7 +339494,7 @@
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
-    "ref": "MTJ-00125",
+    "ref": "71;72",
     "ref:EU:EVSE": "PT*IOY*E479171;PT*IOY*E479172",
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "500",
@@ -344145,7 +344010,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -344190,7 +344055,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -374042,8 +373907,8 @@
 {
   "type": "node",
   "id": 13689698325,
-  "lat": 39.4823908,
-  "lon": -8.1869153,
+  "lat": 39.4823957,
+  "lon": -8.1869119,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -374068,7 +373933,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -374084,8 +373949,8 @@
 {
   "type": "node",
   "id": 13689725434,
-  "lat": 39.4824202,
-  "lon": -8.1869820,
+  "lat": 39.4824368,
+  "lon": -8.1869699,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -374109,7 +373974,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -374125,8 +373990,8 @@
 {
   "type": "node",
   "id": 13689725435,
-  "lat": 39.4824370,
-  "lon": -8.1869703,
+  "lat": 39.4824204,
+  "lon": -8.1869824,
   "tags": {
     "access": "yes",
     "authentication:app": "yes",
@@ -374150,7 +374015,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -377531,7 +377396,7 @@
     "ref": "SXL-00094",
     "ref:EU:EVSE": "PT*ATL*ESXL*00094*1;PT*ATL*ESXL*00094*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -377571,7 +377436,7 @@
     "ref": "SXL-00093",
     "ref:EU:EVSE": "PT*ATL*ESXL*00093*1;PT*ATL*ESXL*00093*2",
     "socket:type2_combo": "2",
-    "socket:type2_combo:current": "300",
+    "socket:type2_combo:current": "250",
     "socket:type2_combo:output": "100 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://atlante.energy/"
@@ -383635,7 +383500,7 @@
     "fee": "yes",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Galp Power",
     "operator:wikidata": "Q135275372",
@@ -391773,7 +391638,7 @@
     "location": "underground",
     "maxstay": "unlimited",
     "motorcar": "yes",
-    "network": "Mobi.E",
+    "no:network": "yes",
     "opening_hours": "24/7",
     "operator": "Bluecharge",
     "parking:fee": "yes",
@@ -419755,7 +419620,10 @@
     "charge_point:output": "120 kW",
     "construction:man_made": "charge_point",
     "fee": "yes",
+    "fixme": "Confirmar se a corrente máxima é 200 ou 300A",
+    "manufacturer": "Starcharge",
     "maxstay": "unlimited",
+    "model": "Titan V3",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -422923,7 +422791,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -422967,7 +422835,7 @@
     "operator:wikidata": "Q2995683",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "no",
     "phone": "+351 210 19 19 19",
@@ -429124,7 +428992,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -429165,7 +429033,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -429206,7 +429074,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -429247,7 +429115,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -429288,7 +429156,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -429329,7 +429197,7 @@
     "operator:wikipedia": "en:IONITY",
     "parking:fee": "no",
     "payment:app": "yes",
-    "payment:cards": "no",
+    "payment:cards": "yes",
     "payment:cash": "no",
     "payment:membership_card": "yes",
     "phone": "+351 308 803 137",
@@ -435504,7 +435372,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -436225,7 +436093,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "120 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.galp.com/"
   }
 },
@@ -442041,9 +441909,11 @@
     "brand:wikidata": "Q1341222",
     "capacity": "2",
     "charge_point:output": "200 kW",
-    "construction:man_made": "charge_point",
     "fee": "yes",
+    "man_made": "charge_point",
+    "manufacturer": "Alpitronic",
     "maxstay": "unlimited",
+    "model": "HYC_200",
     "motorcar": "yes",
     "network": "Mobi.E",
     "opening_hours": "24/7",
@@ -444809,11 +444679,11 @@
   "lon": -9.1668530,
   "tags": {
     "access": "yes",
+    "amenity": "charging_station",
     "authentication:membership_card": "yes",
     "authentication:none": "no",
     "brand": "REMO",
     "capacity": "2",
-    "construction:amenity": "charging_station",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -445685,7 +445555,7 @@
     "socket:type2_combo": "2",
     "socket:type2_combo:current": "300",
     "socket:type2_combo:output": "150 kW",
-    "socket:type2_combo:voltage": "1000",
+    "socket:type2_combo:voltage": "950",
     "website": "https://www.prio.pt/"
   }
 },
@@ -446213,6 +446083,78 @@
     "socket:type2_combo:output": "200 kW",
     "socket:type2_combo:voltage": "1000",
     "website": "https://www.edp.pt/"
+  }
+},
+{
+  "type": "node",
+  "id": 14534187701,
+  "lat": 38.9715812,
+  "lon": -8.8164611,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Renewing",
+    "capacity": "2",
+    "charge_point:output": "300 kW",
+    "construction:man_made": "charge_point",
+    "email": "renewing.charging@mota-engil.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Mota Engil II",
+    "operator:wikidata": "Q1949595",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 020 940",
+    "ref": "BNV-00023",
+    "ref:EU:EVSE": "PT*MOT*E*BNV*00023*01;PT*MOT*E*BNV*00023*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "300 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://me-remo.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14534187704,
+  "lat": 38.9715548,
+  "lon": -8.8164151,
+  "tags": {
+    "access": "yes",
+    "authentication:membership_card": "yes",
+    "authentication:none": "no",
+    "brand": "Renewing",
+    "capacity": "2",
+    "charge_point:output": "300 kW",
+    "construction:man_made": "charge_point",
+    "email": "renewing.charging@mota-engil.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Mota Engil II",
+    "operator:wikidata": "Q1949595",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "no",
+    "payment:membership_card": "yes",
+    "phone": "+351 800 020 940",
+    "ref": "BNV-00022",
+    "ref:EU:EVSE": "PT*MOT*E*BNV*00022*01;PT*MOT*E*BNV*00022*02",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:current": "500",
+    "socket:type2_combo:output": "300 kW",
+    "socket:type2_combo:voltage": "1000",
+    "website": "https://me-remo.com/"
   }
 },
 {
@@ -447778,33 +447720,24 @@
   "type": "way",
   "id": 1346917039,
   "nodes": [
-    12459253798,
-    12459253797,
-    12459253795,
-    12459253794,
-    12459256901,
-    12459253799,
-    12459256903,
-    12459253771,
-    12459253773,
-    12459253775,
-    12459253777,
-    12459253779,
-    12459253782,
-    12459253781,
-    12459253784,
-    12459253783,
-    12459253780,
-    12459253778,
-    12459253776,
-    12459253774,
-    12459253772,
-    12459256904,
-    12459253800,
-    12459256902,
-    12459253793,
-    12459253796,
-    12459253798
+    14534957958,
+    14534957957,
+    14534957961,
+    14534957960,
+    14534957954,
+    14534957959,
+    14534957955,
+    14534957953,
+    14534957950,
+    14534957952,
+    14534957949,
+    14534957948,
+    14534957951,
+    12459256906,
+    12459256907,
+    12459256908,
+    14534957956,
+    14534957958
   ],
   "tags": {
     "access": "yes",
@@ -448229,28 +448162,28 @@
   "type": "way",
   "id": 1347077837,
   "nodes": [
-    12460840804,
-    12460840808,
-    12460840809,
-    12460840806,
-    12460840810,
-    12460840816,
-    12460840819,
-    12460840824,
-    12460840823,
-    12460840846,
-    12460840845,
-    12460840844,
-    12460840848,
-    12460840847,
-    12460840825,
-    12460840821,
-    12460840820,
-    12460840817,
-    12460840812,
-    12460840815,
-    12460840807,
-    12460840804
+    14535064457,
+    14535064466,
+    14535064467,
+    14535064458,
+    14535064468,
+    14535064473,
+    14535064475,
+    14535064476,
+    14535064471,
+    14535064463,
+    14535064462,
+    14535064461,
+    14535064472,
+    14535064465,
+    14535064477,
+    14535064470,
+    14535064469,
+    14535064474,
+    14535064460,
+    14535064464,
+    14535064459,
+    14535064457
   ],
   "tags": {
     "access": "yes",
@@ -466244,41 +466177,6 @@
 },
 {
   "type": "way",
-  "id": 1420814870,
-  "nodes": [
-    13056872232,
-    13056872233,
-    13056872231,
-    13056872230,
-    13056872232
-  ],
-  "tags": {
-    "access": "yes",
-    "amenity": "charging_station",
-    "brand": "Powerdot",
-    "brand:wikidata": "Q123574541",
-    "capacity": "4",
-    "charging_station:output": "88 kW",
-    "email": "ajuda@powerdot.pt",
-    "fee": "yes",
-    "indoor": "yes",
-    "location": "underground",
-    "maxstay": "unlimited",
-    "motorcar": "yes",
-    "name": "CNT-00005/6",
-    "network": "Mobi.E",
-    "opening_hours": "24/7",
-    "operator": "Powerdot",
-    "operator:wikidata": "Q123574541",
-    "parking:fee": "no",
-    "phone": "+351 800 180 292",
-    "ref": "CNT-00005;CNT-00006",
-    "start_date": "2021-03-21",
-    "website": "https://powerdot.eu/"
-  }
-},
-{
-  "type": "way",
   "id": 1420815885,
   "nodes": [
     13056876693,
@@ -473328,8 +473226,8 @@
   "nodes": [
     13228550091,
     13228550092,
-    13228550090,
-    13228550089,
+    14535063741,
+    14535063742,
     13228550091
   ],
   "tags": {
@@ -485169,11 +485067,13 @@
   "type": "way",
   "id": 1459663980,
   "nodes": [
-    13387425411,
-    13387425417,
+    14535050921,
+    14535050920,
     13387425406,
     13387425405,
-    13387425411
+    14535050919,
+    14535050918,
+    14535050921
   ],
   "tags": {
     "access": "yes",
@@ -493798,8 +493698,8 @@
   "id": 1494065188,
   "nodes": [
     13986489172,
-    13986489173,
-    13689725439,
+    14534937494,
+    14534937495,
     13689725441,
     13986489172
   ],
@@ -503233,7 +503133,7 @@
     "amenity": "charging_station",
     "brand": "REMO",
     "capacity": "4",
-    "charge_point:output": "200 kW",
+    "charging_station:output": "200 kW",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -508928,7 +508828,7 @@
     "amenity": "charging_station",
     "brand": "REMO",
     "capacity": "4",
-    "charge_point:output": "200 kW",
+    "charging_station:output": "200 kW",
     "email": "renewing.charging@mota-engil.pt",
     "fee": "yes",
     "maxstay": "unlimited",
@@ -510026,6 +509926,36 @@
     "parking:fee": "no",
     "phone": "+351 210 19 19 19",
     "website": "https://plugcharge.continente.pt/"
+  }
+},
+{
+  "type": "way",
+  "id": 1598696056,
+  "nodes": [
+    14534187711,
+    14534187713,
+    14534187703,
+    14534187702,
+    14534187711
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Renewing",
+    "capacity": "4",
+    "email": "renewing.charging@mota-engil.pt",
+    "fee": "yes",
+    "maxstay": "unlimited",
+    "motorcar": "yes",
+    "name": "BNV-00022/23",
+    "network": "Mobi.E",
+    "opening_hours": "24/7",
+    "operator": "Mota Engil II",
+    "operator:wikidata": "Q1949595",
+    "parking:fee": "no",
+    "phone": "+351 800 020 940",
+    "ref": "BNV-00022;BNV-00023",
+    "website": "https://me-remo.com/"
   }
 },
 {
@@ -533551,86 +533481,86 @@
 {
   "type": "node",
   "id": 12690607685,
-  "lat": 38.6952087,
-  "lon": -8.9469001
+  "lat": 38.6952010,
+  "lon": -8.9469134
 },
 {
   "type": "node",
   "id": 12690607686,
-  "lat": 38.6952737,
-  "lon": -8.9469773
+  "lat": 38.6952655,
+  "lon": -8.9469912
 },
 {
   "type": "node",
   "id": 12690607687,
-  "lat": 38.6951970,
-  "lon": -8.9470832
+  "lat": 38.6951957,
+  "lon": -8.9470862
 },
 {
   "type": "node",
   "id": 12690607688,
-  "lat": 38.6951321,
-  "lon": -8.9470061
+  "lat": 38.6951312,
+  "lon": -8.9470083
 },
 {
   "type": "node",
   "id": 13284001351,
-  "lat": 38.6952674,
-  "lon": -8.9469859
+  "lat": 38.6952593,
+  "lon": -8.9469996
 },
 {
   "type": "node",
   "id": 13284001352,
-  "lat": 38.6952523,
-  "lon": -8.9470067
+  "lat": 38.6952443,
+  "lon": -8.9470201
 },
 {
   "type": "node",
   "id": 13284001354,
-  "lat": 38.6951881,
-  "lon": -8.9469286
+  "lat": 38.6951797,
+  "lon": -8.9469423
 },
 {
   "type": "node",
   "id": 13284001355,
-  "lat": 38.6952029,
-  "lon": -8.9469082
+  "lat": 38.6951948,
+  "lon": -8.9469217
 },
 {
   "type": "node",
   "id": 13284001357,
-  "lat": 38.6951725,
-  "lon": -8.9469502
+  "lat": 38.6951642,
+  "lon": -8.9469634
 },
 {
   "type": "node",
   "id": 13284001358,
-  "lat": 38.6952370,
-  "lon": -8.9470279
+  "lat": 38.6952287,
+  "lon": -8.9470413
 },
 {
   "type": "node",
   "id": 13284001360,
-  "lat": 38.6951506,
-  "lon": -8.9469791
+  "lat": 38.6951422,
+  "lon": -8.9469934
 },
 {
   "type": "node",
   "id": 13284001361,
-  "lat": 38.6951651,
-  "lon": -8.9469600
+  "lat": 38.6951567,
+  "lon": -8.9469736
 },
 {
   "type": "node",
   "id": 13284001362,
-  "lat": 38.6952291,
-  "lon": -8.9470388
+  "lat": 38.6952212,
+  "lon": -8.9470515
 },
 {
   "type": "node",
   "id": 13284001363,
-  "lat": 38.6952143,
-  "lon": -8.9470585
+  "lat": 38.6952067,
+  "lon": -8.9470712
 },
 {
   "type": "node",
@@ -535974,6 +535904,30 @@
 },
 {
   "type": "node",
+  "id": 14534187702,
+  "lat": 38.9715922,
+  "lon": -8.8164875
+},
+{
+  "type": "node",
+  "id": 14534187703,
+  "lat": 38.9715393,
+  "lon": -8.8163946
+},
+{
+  "type": "node",
+  "id": 14534187711,
+  "lat": 38.9716336,
+  "lon": -8.8164485
+},
+{
+  "type": "node",
+  "id": 14534187713,
+  "lat": 38.9715807,
+  "lon": -8.8163556
+},
+{
+  "type": "node",
   "id": 12994477767,
   "lat": 38.6356128,
   "lon": -8.6943674
@@ -537852,159 +537806,21 @@
 },
 {
   "type": "node",
-  "id": 12459253771,
-  "lat": 39.3752495,
-  "lon": -9.1391581
+  "id": 12459256906,
+  "lat": 39.3754813,
+  "lon": -9.1394100
 },
 {
   "type": "node",
-  "id": 12459253772,
-  "lat": 39.3752514,
-  "lon": -9.1392397
+  "id": 12459256907,
+  "lat": 39.3754321,
+  "lon": -9.1392618
 },
 {
   "type": "node",
-  "id": 12459253773,
-  "lat": 39.3752180,
-  "lon": -9.1391593
-},
-{
-  "type": "node",
-  "id": 12459253774,
-  "lat": 39.3752199,
-  "lon": -9.1392408
-},
-{
-  "type": "node",
-  "id": 12459253775,
-  "lat": 39.3751865,
-  "lon": -9.1391605
-},
-{
-  "type": "node",
-  "id": 12459253776,
-  "lat": 39.3751883,
-  "lon": -9.1392420
-},
-{
-  "type": "node",
-  "id": 12459253777,
-  "lat": 39.3751550,
-  "lon": -9.1391617
-},
-{
-  "type": "node",
-  "id": 12459253778,
-  "lat": 39.3751568,
-  "lon": -9.1392432
-},
-{
-  "type": "node",
-  "id": 12459253779,
-  "lat": 39.3751234,
-  "lon": -9.1391629
-},
-{
-  "type": "node",
-  "id": 12459253780,
-  "lat": 39.3751253,
-  "lon": -9.1392444
-},
-{
-  "type": "node",
-  "id": 12459253781,
-  "lat": 39.3750604,
-  "lon": -9.1391653
-},
-{
-  "type": "node",
-  "id": 12459253782,
-  "lat": 39.3750919,
-  "lon": -9.1391641
-},
-{
-  "type": "node",
-  "id": 12459253783,
-  "lat": 39.3750938,
-  "lon": -9.1392456
-},
-{
-  "type": "node",
-  "id": 12459253784,
-  "lat": 39.3750622,
-  "lon": -9.1392468
-},
-{
-  "type": "node",
-  "id": 12459253793,
-  "lat": 39.3753775,
-  "lon": -9.1392349
-},
-{
-  "type": "node",
-  "id": 12459253794,
-  "lat": 39.3753756,
-  "lon": -9.1391534
-},
-{
-  "type": "node",
-  "id": 12459253795,
-  "lat": 39.3754071,
-  "lon": -9.1391522
-},
-{
-  "type": "node",
-  "id": 12459253796,
-  "lat": 39.3754090,
-  "lon": -9.1392337
-},
-{
-  "type": "node",
-  "id": 12459253797,
-  "lat": 39.3754387,
-  "lon": -9.1391510
-},
-{
-  "type": "node",
-  "id": 12459253798,
-  "lat": 39.3754405,
-  "lon": -9.1392325
-},
-{
-  "type": "node",
-  "id": 12459253799,
-  "lat": 39.3753126,
-  "lon": -9.1391558
-},
-{
-  "type": "node",
-  "id": 12459253800,
-  "lat": 39.3753144,
-  "lon": -9.1392373
-},
-{
-  "type": "node",
-  "id": 12459256901,
-  "lat": 39.3753441,
-  "lon": -9.1391546
-},
-{
-  "type": "node",
-  "id": 12459256902,
-  "lat": 39.3753459,
-  "lon": -9.1392361
-},
-{
-  "type": "node",
-  "id": 12459256903,
-  "lat": 39.3752810,
-  "lon": -9.1391570
-},
-{
-  "type": "node",
-  "id": 12459256904,
-  "lat": 39.3752829,
-  "lon": -9.1392385
+  "id": 12459256908,
+  "lat": 39.3754767,
+  "lon": -9.1392383
 },
 {
   "type": "node",
@@ -538029,6 +537845,90 @@
   "id": 13104206634,
   "lat": 39.3754004,
   "lon": -9.1385121
+},
+{
+  "type": "node",
+  "id": 14534957948,
+  "lat": 39.3751523,
+  "lon": -9.1393743
+},
+{
+  "type": "node",
+  "id": 14534957949,
+  "lat": 39.3751237,
+  "lon": -9.1393706
+},
+{
+  "type": "node",
+  "id": 14534957950,
+  "lat": 39.3750576,
+  "lon": -9.1393463
+},
+{
+  "type": "node",
+  "id": 14534957951,
+  "lat": 39.3753233,
+  "lon": -9.1393978
+},
+{
+  "type": "node",
+  "id": 14534957952,
+  "lat": 39.3750856,
+  "lon": -9.1393631
+},
+{
+  "type": "node",
+  "id": 14534957953,
+  "lat": 39.3750279,
+  "lon": -9.1393242
+},
+{
+  "type": "node",
+  "id": 14534957954,
+  "lat": 39.3749997,
+  "lon": -9.1391896
+},
+{
+  "type": "node",
+  "id": 14534957955,
+  "lat": 39.3750096,
+  "lon": -9.1392880
+},
+{
+  "type": "node",
+  "id": 14534957956,
+  "lat": 39.3754071,
+  "lon": -9.1390299
+},
+{
+  "type": "node",
+  "id": 14534957957,
+  "lat": 39.3750799,
+  "lon": -9.1390656
+},
+{
+  "type": "node",
+  "id": 14534957958,
+  "lat": 39.3753205,
+  "lon": -9.1389353
+},
+{
+  "type": "node",
+  "id": 14534957959,
+  "lat": 39.3749996,
+  "lon": -9.1392455
+},
+{
+  "type": "node",
+  "id": 14534957960,
+  "lat": 39.3750111,
+  "lon": -9.1391418
+},
+{
+  "type": "node",
+  "id": 14534957961,
+  "lat": 39.3750324,
+  "lon": -9.1390993
 },
 {
   "type": "node",
@@ -543900,27 +543800,27 @@
 },
 {
   "type": "node",
-  "id": 13689725439,
-  "lat": 39.4824071,
-  "lon": -8.1870387
-},
-{
-  "type": "node",
   "id": 13689725441,
-  "lat": 39.4823565,
-  "lon": -8.1869340
+  "lat": 39.4822837,
+  "lon": -8.1869216
 },
 {
   "type": "node",
   "id": 13986489172,
-  "lat": 39.4824318,
-  "lon": -8.1868729
+  "lat": 39.4824411,
+  "lon": -8.1867913
 },
 {
   "type": "node",
-  "id": 13986489173,
-  "lat": 39.4824824,
-  "lon": -8.1869776
+  "id": 14534937494,
+  "lat": 39.4825490,
+  "lon": -8.1870101
+},
+{
+  "type": "node",
+  "id": 14534937495,
+  "lat": 39.4823916,
+  "lon": -8.1871404
 },
 {
   "type": "node",
@@ -546588,30 +546488,6 @@
 },
 {
   "type": "node",
-  "id": 13056872230,
-  "lat": 40.3501608,
-  "lon": -8.5868567
-},
-{
-  "type": "node",
-  "id": 13056872231,
-  "lat": 40.3502406,
-  "lon": -8.5869049
-},
-{
-  "type": "node",
-  "id": 13056872232,
-  "lat": 40.3501829,
-  "lon": -8.5867939
-},
-{
-  "type": "node",
-  "id": 13056872233,
-  "lat": 40.3502626,
-  "lon": -8.5868421
-},
-{
-  "type": "node",
   "id": 13205770580,
   "lat": 40.3479953,
   "lon": -8.5853517
@@ -548815,26 +548691,38 @@
 {
   "type": "node",
   "id": 13387425405,
-  "lat": 40.7806136,
-  "lon": -8.5663805
+  "lat": 40.7806191,
+  "lon": -8.5664119
 },
 {
   "type": "node",
   "id": 13387425406,
-  "lat": 40.7807649,
-  "lon": -8.5663199
+  "lat": 40.7808283,
+  "lon": -8.5663342
 },
 {
   "type": "node",
-  "id": 13387425411,
-  "lat": 40.7805957,
-  "lon": -8.5663027
+  "id": 14535050918,
+  "lat": 40.7805860,
+  "lon": -8.5663300
 },
 {
   "type": "node",
-  "id": 13387425417,
-  "lat": 40.7807470,
-  "lon": -8.5662421
+  "id": 14535050919,
+  "lat": 40.7806005,
+  "lon": -8.5663246
+},
+{
+  "type": "node",
+  "id": 14535050920,
+  "lat": 40.7807911,
+  "lon": -8.5661596
+},
+{
+  "type": "node",
+  "id": 14535050921,
+  "lat": 40.7805674,
+  "lon": -8.5662427
 },
 {
   "type": "node",
@@ -556494,27 +556382,27 @@
 },
 {
   "type": "node",
-  "id": 13228550090,
-  "lat": 41.1336526,
-  "lon": -8.5403043
-},
-{
-  "type": "node",
   "id": 13228550092,
-  "lat": 41.1336533,
-  "lon": -8.5403721
+  "lat": 41.1336478,
+  "lon": -8.5403751
 },
 {
   "type": "node",
-  "id": 13228550089,
-  "lat": 41.1337827,
-  "lon": -8.5403020
+  "id": 14535063741,
+  "lat": 41.1336466,
+  "lon": -8.5402593
 },
 {
   "type": "node",
   "id": 13228550091,
-  "lat": 41.1337834,
-  "lon": -8.5403698
+  "lat": 41.1337889,
+  "lon": -8.5403725
+},
+{
+  "type": "node",
+  "id": 14535063742,
+  "lat": 41.1337877,
+  "lon": -8.5402568
 },
 {
   "type": "node",
@@ -560911,80 +560799,80 @@
 {
   "type": "node",
   "id": 12460681821,
-  "lat": 39.8875698,
-  "lon": -7.4881797
+  "lat": 39.8875949,
+  "lon": -7.4881563
 },
 {
   "type": "node",
   "id": 12460681822,
-  "lat": 39.8876099,
-  "lon": -7.4882159
+  "lat": 39.8876215,
+  "lon": -7.4881796
 },
 {
   "type": "node",
   "id": 12460681823,
-  "lat": 39.8878162,
-  "lon": -7.4881710
+  "lat": 39.8878226,
+  "lon": -7.4881418
 },
 {
   "type": "node",
   "id": 12460681824,
-  "lat": 39.8876415,
-  "lon": -7.4881351
+  "lat": 39.8876550,
+  "lon": -7.4881190
 },
 {
   "type": "node",
   "id": 12460681825,
-  "lat": 39.8876156,
-  "lon": -7.4881133
+  "lat": 39.8876304,
+  "lon": -7.4880951
 },
 {
   "type": "node",
   "id": 12460681826,
-  "lat": 39.8875780,
-  "lon": -7.4881677
+  "lat": 39.8875992,
+  "lon": -7.4881487
 },
 {
   "type": "node",
   "id": 12460681828,
-  "lat": 39.8876554,
-  "lon": -7.4881110
+  "lat": 39.8876686,
+  "lon": -7.4880929
 },
 {
   "type": "node",
   "id": 12460681830,
-  "lat": 39.8876955,
-  "lon": -7.4881023
+  "lat": 39.8877071,
+  "lon": -7.4880845
 },
 {
   "type": "node",
   "id": 12460681832,
-  "lat": 39.8877348,
-  "lon": -7.4880937
+  "lat": 39.8877449,
+  "lon": -7.4880762
 },
 {
   "type": "node",
   "id": 12460681834,
-  "lat": 39.8877731,
-  "lon": -7.4880853
+  "lat": 39.8877817,
+  "lon": -7.4880682
 },
 {
   "type": "node",
   "id": 12460681837,
-  "lat": 39.8878103,
-  "lon": -7.4880772
+  "lat": 39.8878174,
+  "lon": -7.4880604
 },
 {
   "type": "node",
   "id": 12460681838,
-  "lat": 39.8878507,
-  "lon": -7.4880684
+  "lat": 39.8878562,
+  "lon": -7.4880519
 },
 {
   "type": "node",
   "id": 12460681839,
-  "lat": 39.8878137,
-  "lon": -7.4881408
+  "lat": 39.8878206,
+  "lon": -7.4881215
 },
 {
   "type": "node",
@@ -561660,129 +561548,129 @@
 },
 {
   "type": "node",
-  "id": 12460840804,
-  "lat": 40.5527520,
-  "lon": -7.2484987
+  "id": 14535064457,
+  "lat": 40.5527647,
+  "lon": -7.2485195
 },
 {
   "type": "node",
-  "id": 12460840806,
-  "lat": 40.5527269,
-  "lon": -7.2483719
+  "id": 14535064458,
+  "lat": 40.5527368,
+  "lon": -7.2483783
 },
 {
   "type": "node",
-  "id": 12460840807,
-  "lat": 40.5527229,
-  "lon": -7.2484971
+  "id": 14535064459,
+  "lat": 40.5527323,
+  "lon": -7.2485178
 },
 {
   "type": "node",
-  "id": 12460840808,
-  "lat": 40.5527540,
-  "lon": -7.2484361
+  "id": 14535064460,
+  "lat": 40.5526918,
+  "lon": -7.2485155
 },
 {
   "type": "node",
-  "id": 12460840809,
-  "lat": 40.5527560,
-  "lon": -7.2483735
+  "id": 14535064461,
+  "lat": 40.5525494,
+  "lon": -7.2484382
 },
 {
   "type": "node",
-  "id": 12460840810,
-  "lat": 40.5526905,
+  "id": 14535064462,
+  "lat": 40.5525516,
+  "lon": -7.2483680
+},
+{
+  "type": "node",
+  "id": 14535064463,
+  "lat": 40.5525840,
   "lon": -7.2483699
 },
 {
   "type": "node",
-  "id": 12460840812,
-  "lat": 40.5526865,
-  "lon": -7.2484951
+  "id": 14535064464,
+  "lat": 40.5527242,
+  "lon": -7.2485173
 },
 {
   "type": "node",
-  "id": 12460840815,
-  "lat": 40.5527156,
-  "lon": -7.2484967
+  "id": 14535064465,
+  "lat": 40.5525795,
+  "lon": -7.2485094
 },
 {
   "type": "node",
-  "id": 12460840816,
-  "lat": 40.5526613,
-  "lon": -7.2483683
+  "id": 14535064466,
+  "lat": 40.5527670,
+  "lon": -7.2484498
 },
 {
   "type": "node",
-  "id": 12460840817,
-  "lat": 40.5526574,
-  "lon": -7.2484935
+  "id": 14535064467,
+  "lat": 40.5527692,
+  "lon": -7.2483801
 },
 {
   "type": "node",
-  "id": 12460840819,
-  "lat": 40.5526568,
-  "lon": -7.2483681
+  "id": 14535064468,
+  "lat": 40.5526962,
+  "lon": -7.2483760
 },
 {
   "type": "node",
-  "id": 12460840820,
-  "lat": 40.5526527,
-  "lon": -7.2484932
+  "id": 14535064469,
+  "lat": 40.5526541,
+  "lon": -7.2485134
 },
 {
   "type": "node",
-  "id": 12460840821,
-  "lat": 40.5526237,
-  "lon": -7.2484916
+  "id": 14535064470,
+  "lat": 40.5526218,
+  "lon": -7.2485116
 },
 {
   "type": "node",
-  "id": 12460840823,
-  "lat": 40.5525986,
-  "lon": -7.2483648
+  "id": 14535064471,
+  "lat": 40.5525938,
+  "lon": -7.2483704
 },
 {
   "type": "node",
-  "id": 12460840824,
-  "lat": 40.5526277,
-  "lon": -7.2483665
+  "id": 14535064472,
+  "lat": 40.5525470,
+  "lon": -7.2485076
 },
 {
   "type": "node",
-  "id": 12460840825,
-  "lat": 40.5525946,
-  "lon": -7.2484900
+  "id": 14535064473,
+  "lat": 40.5526637,
+  "lon": -7.2483743
 },
 {
   "type": "node",
-  "id": 12460840844,
-  "lat": 40.5525587,
-  "lon": -7.2484257
+  "id": 14535064474,
+  "lat": 40.5526593,
+  "lon": -7.2485137
 },
 {
   "type": "node",
-  "id": 12460840845,
-  "lat": 40.5525607,
-  "lon": -7.2483627
+  "id": 14535064475,
+  "lat": 40.5526587,
+  "lon": -7.2483740
 },
 {
   "type": "node",
-  "id": 12460840846,
-  "lat": 40.5525898,
-  "lon": -7.2483644
+  "id": 14535064476,
+  "lat": 40.5526263,
+  "lon": -7.2483723
 },
 {
   "type": "node",
-  "id": 12460840847,
-  "lat": 40.5525857,
-  "lon": -7.2484896
-},
-{
-  "type": "node",
-  "id": 12460840848,
-  "lat": 40.5525566,
-  "lon": -7.2484880
+  "id": 14535064477,
+  "lat": 40.5525894,
+  "lon": -7.2485098
 },
 {
   "type": "node",
